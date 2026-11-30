@@ -3,35 +3,30 @@
   "name": "Kotak Mahindra Bank",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-11-27",
-    "close": 500.0,
-    "prev_close": 509.95,
-    "change_pct": -1.9511716834983799,
-    "ema20": 487.69513925178506,
-    "ema50": 460.73723027136435,
-    "ema200": 420.96466789237155,
-    "rsi14": 62.81346795690018,
-    "macd": 16.498680869171153,
-    "macd_signal": 16.541604306461316,
-    "atr14": 10.776760431597806,
-    "adx14": 58.10207471567937,
-    "adx_pos": 29.095850278124058,
-    "adx_neg": 6.860104878453857,
-    "bb_high": 521.9350564538875,
-    "bb_low": 452.5199435461125,
-    "bb_mid": 487.22749999999996,
-    "vwap20": 484.77527000767014,
+    "date": "2026-11-30",
+    "close": 511.55,
+    "prev_close": 500.0,
+    "change_pct": 2.3100000000000023,
+    "ema20": 489.9670307516151,
+    "ema50": 462.7298884981555,
+    "ema200": 421.8702409785942,
+    "rsi14": 67.59750842907498,
+    "macd": 16.39770116043576,
+    "macd_signal": 16.51282367724369,
+    "atr14": 11.306991829407503,
+    "adx14": 58.801649815100454,
+    "adx_pos": 31.75195350695301,
+    "adx_neg": 6.071377294471527,
+    "bb_high": 523.8809292070906,
+    "bb_low": 455.56907079290943,
+    "bb_mid": 489.725,
+    "vwap20": 488.08761252132894,
     "high_52w": 521.5,
     "low_52w": 345.5,
-    "volume": 10623892.0,
-    "avg_volume20": 18060585.7
+    "volume": 26861287.0,
+    "avg_volume20": 18367052.95
   },
   "price_history": [
-    {
-      "date": "2026-06-08",
-      "close": 377.1,
-      "ema50": 383.03
-    },
     {
       "date": "2026-06-09",
       "close": 381.7,
@@ -626,6 +621,11 @@
       "date": "2026-11-27",
       "close": 500.0,
       "ema50": 460.74
+    },
+    {
+      "date": "2026-11-30",
+      "close": 511.55,
+      "ema50": 462.73
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 500.00 vs EMA20 487.70",
-      "ema20_above_ema50": "EMA20 487.70 vs EMA50 460.74",
-      "ema50_above_ema200": "EMA50 460.74 vs EMA200 420.96",
-      "rsi_above_50": "RSI(14) 62.81 vs 50",
-      "macd_bullish": "MACD 16.50 vs signal 16.54",
-      "adx_trending_up": "ADX(14) 58.10 vs 20, +DI 29.10 vs -DI 6.86",
-      "price_above_vwap20": "Close 500.00 vs 20d VWAP 484.78",
-      "price_above_bb_mid": "Close 500.00 vs BB mid 487.23"
+      "price_above_ema20": "Close 511.55 vs EMA20 489.97",
+      "ema20_above_ema50": "EMA20 489.97 vs EMA50 462.73",
+      "ema50_above_ema200": "EMA50 462.73 vs EMA200 421.87",
+      "rsi_above_50": "RSI(14) 67.60 vs 50",
+      "macd_bullish": "MACD 16.40 vs signal 16.51",
+      "adx_trending_up": "ADX(14) 58.80 vs 20, +DI 31.75 vs -DI 6.07",
+      "price_above_vwap20": "Close 511.55 vs 20d VWAP 488.09",
+      "price_above_bb_mid": "Close 511.55 vs BB mid 489.73"
     },
     "flags_on": [
       "price_above_ema20",
@@ -663,11 +663,12 @@
   },
   "decision": {
     "attention": {
-      "tier": 3,
-      "label": "Potential setup",
-      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
+      "tier": 5,
+      "label": "Immediate attention",
+      "rule": "\u22657/8 flags and (breakout or volume \u22651.4\u00d7 20d avg)",
       "reasons": [
-        "7/8 bullish flags"
+        "7/8 bullish flags",
+        "patterns: volume surge"
       ]
     },
     "risk": {
@@ -680,12 +681,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 10.78 = 2.2% of price",
-        "rsi_extreme": "RSI(14) 62.8",
-        "below_ema200": "Close 500.00 vs EMA200 420.96",
-        "extended_above_ema20": "Close 500.00 vs EMA20 487.70 (+2.5%)",
-        "large_day_move": "Day change -2.0%",
-        "near_52w_low": "Close 500.00 vs 52w low 345.50"
+        "atr_high": "ATR 11.31 = 2.2% of price",
+        "rsi_extreme": "RSI(14) 67.6",
+        "below_ema200": "Close 511.55 vs EMA200 421.87",
+        "extended_above_ema20": "Close 511.55 vs EMA20 489.97 (+4.4%)",
+        "large_day_move": "Day change +2.3%",
+        "near_52w_low": "Close 511.55 vs 52w low 345.50"
       },
       "conditions_on": [],
       "condition_count": 0,
@@ -694,7 +695,7 @@
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": false,
+      "volume_surge": true,
       "silent_accumulation": false,
       "near_buy_zone": false
     },
@@ -708,5 +709,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-11-27T19:29:36.268122+00:00"
+  "updated_at": "2026-11-30T23:24:19.855405+00:00"
 }

@@ -3,35 +3,30 @@
   "name": "Punjab National Bank",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-11-27",
-    "close": 146.5,
-    "prev_close": 147.5,
-    "change_pct": -0.6779661016949152,
-    "ema20": 140.51250608390797,
-    "ema50": 129.96753810846428,
-    "ema200": 118.27755708722803,
-    "rsi14": 65.92099433744715,
-    "macd": 7.697281436382326,
-    "macd_signal": 7.5086581478422465,
-    "atr14": 4.478067188204764,
-    "adx14": 49.741214355742336,
-    "adx_pos": 31.514233350560282,
-    "adx_neg": 13.657946364565346,
-    "bb_high": 162.13314992767536,
-    "bb_low": 114.81185007232469,
-    "bb_mid": 138.47250000000003,
-    "vwap20": 141.2718970403395,
+    "date": "2026-11-30",
+    "close": 149.5,
+    "prev_close": 146.5,
+    "change_pct": 2.04778156996587,
+    "ema20": 141.36845788544056,
+    "ema50": 130.73352106806655,
+    "ema200": 118.62585970054232,
+    "rsi14": 69.07161727019871,
+    "macd": 7.465520254344597,
+    "macd_signal": 7.500030569075553,
+    "atr14": 4.401062389062657,
+    "adx14": 49.011798325707055,
+    "adx_pos": 29.77523126585918,
+    "adx_neg": 12.904280649445873,
+    "bb_high": 162.78831525259147,
+    "bb_low": 116.82168474740855,
+    "bb_mid": 139.805,
+    "vwap20": 142.25308899206033,
     "high_52w": 156.49,
     "low_52w": 98.5,
-    "volume": 23599214.0,
-    "avg_volume20": 36992521.3
+    "volume": 47687457.0,
+    "avg_volume20": 38264782.5
   },
   "price_history": [
-    {
-      "date": "2026-06-08",
-      "close": 105.71,
-      "ema50": 108.33
-    },
     {
       "date": "2026-06-09",
       "close": 109.65,
@@ -40,7 +35,7 @@
     {
       "date": "2026-06-10",
       "close": 107.17,
-      "ema50": 108.33
+      "ema50": 108.34
     },
     {
       "date": "2026-06-11",
@@ -626,6 +621,11 @@
       "date": "2026-11-27",
       "close": 146.5,
       "ema50": 129.97
+    },
+    {
+      "date": "2026-11-30",
+      "close": 149.5,
+      "ema50": 130.73
     }
   ],
   "flags": {
@@ -634,32 +634,31 @@
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
       "rsi_above_50": true,
-      "macd_bullish": true,
+      "macd_bullish": false,
       "adx_trending_up": true,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 146.50 vs EMA20 140.51",
-      "ema20_above_ema50": "EMA20 140.51 vs EMA50 129.97",
-      "ema50_above_ema200": "EMA50 129.97 vs EMA200 118.28",
-      "rsi_above_50": "RSI(14) 65.92 vs 50",
-      "macd_bullish": "MACD 7.70 vs signal 7.51",
-      "adx_trending_up": "ADX(14) 49.74 vs 20, +DI 31.51 vs -DI 13.66",
-      "price_above_vwap20": "Close 146.50 vs 20d VWAP 141.27",
-      "price_above_bb_mid": "Close 146.50 vs BB mid 138.47"
+      "price_above_ema20": "Close 149.50 vs EMA20 141.37",
+      "ema20_above_ema50": "EMA20 141.37 vs EMA50 130.73",
+      "ema50_above_ema200": "EMA50 130.73 vs EMA200 118.63",
+      "rsi_above_50": "RSI(14) 69.07 vs 50",
+      "macd_bullish": "MACD 7.47 vs signal 7.50",
+      "adx_trending_up": "ADX(14) 49.01 vs 20, +DI 29.78 vs -DI 12.90",
+      "price_above_vwap20": "Close 149.50 vs 20d VWAP 142.25",
+      "price_above_bb_mid": "Close 149.50 vs BB mid 139.81"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "ema50_above_ema200",
       "rsi_above_50",
-      "macd_bullish",
       "adx_trending_up",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 8,
+    "flag_count": 7,
     "flag_total": 8
   },
   "decision": {
@@ -668,7 +667,7 @@
       "label": "Potential setup",
       "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "8/8 bullish flags"
+        "7/8 bullish flags"
       ]
     },
     "risk": {
@@ -681,12 +680,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 4.48 = 3.1% of price",
-        "rsi_extreme": "RSI(14) 65.9",
-        "below_ema200": "Close 146.50 vs EMA200 118.28",
-        "extended_above_ema20": "Close 146.50 vs EMA20 140.51 (+4.3%)",
-        "large_day_move": "Day change -0.7%",
-        "near_52w_low": "Close 146.50 vs 52w low 98.50"
+        "atr_high": "ATR 4.40 = 2.9% of price",
+        "rsi_extreme": "RSI(14) 69.1",
+        "below_ema200": "Close 149.50 vs EMA200 118.63",
+        "extended_above_ema20": "Close 149.50 vs EMA20 141.37 (+5.8%)",
+        "large_day_move": "Day change +2.0%",
+        "near_52w_low": "Close 149.50 vs 52w low 98.50"
       },
       "conditions_on": [
         "atr_high"
@@ -711,5 +710,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-11-27T19:30:35.165672+00:00"
+  "updated_at": "2026-11-30T23:25:16.482372+00:00"
 }
