@@ -3,45 +3,30 @@
   "name": "Tata Motors Ltd (Commercial Vehicles)",
   "sector": "Auto",
   "indicators": {
-    "date": "2026-11-30",
-    "close": 429.0,
-    "prev_close": 424.95,
-    "change_pct": 0.9530533003882837,
-    "ema20": 433.07889641269884,
-    "ema50": 430.06286087781325,
-    "ema200": 420.11502893573015,
-    "rsi14": 48.78264934570057,
-    "macd": 4.159274666857755,
-    "macd_signal": 5.431680149241689,
-    "atr14": 15.516342361333392,
-    "adx14": 23.43642914463243,
-    "adx_pos": 24.145783753955254,
-    "adx_neg": 19.117973122128387,
-    "bb_high": 464.92127984845825,
-    "bb_low": 401.31872015154187,
-    "bb_mid": 433.12000000000006,
-    "vwap20": 433.9708505243183,
+    "date": "2026-12-03",
+    "close": 412.95,
+    "prev_close": 420.25,
+    "change_pct": -1.7370612730517578,
+    "ema20": 429.76181303257766,
+    "ema50": 428.99442536742174,
+    "ema200": 420.1346477823361,
+    "rsi14": 41.3123715819505,
+    "macd": 0.23024029538396462,
+    "macd_signal": 3.5637941508981608,
+    "atr14": 15.524782860003446,
+    "adx14": 20.482518978327345,
+    "adx_pos": 22.416321311688463,
+    "adx_neg": 22.789911213942755,
+    "bb_high": 459.21515818672356,
+    "bb_low": 412.4348418132764,
+    "bb_mid": 435.825,
+    "vwap20": 436.6736877278747,
     "high_52w": 509.0,
-    "low_52w": 310.05,
-    "volume": 15472303.0,
-    "avg_volume20": 8511910.45
+    "low_52w": 322.0,
+    "volume": 6872266.0,
+    "avg_volume20": 8563593.15
   },
   "price_history": [
-    {
-      "date": "2026-06-09",
-      "close": 363.3,
-      "ema50": 400.6
-    },
-    {
-      "date": "2026-06-10",
-      "close": 364.9,
-      "ema50": 399.2
-    },
-    {
-      "date": "2026-06-11",
-      "close": 358.35,
-      "ema50": 397.6
-    },
     {
       "date": "2026-06-12",
       "close": 390.3,
@@ -626,6 +611,21 @@
       "date": "2026-11-30",
       "close": 429.0,
       "ema50": 430.06
+    },
+    {
+      "date": "2026-12-01",
+      "close": 429.3,
+      "ema50": 430.03
+    },
+    {
+      "date": "2026-12-02",
+      "close": 420.25,
+      "ema50": 429.65
+    },
+    {
+      "date": "2026-12-03",
+      "close": 412.95,
+      "ema50": 428.99
     }
   ],
   "flags": {
@@ -635,71 +635,70 @@
       "ema50_above_ema200": true,
       "rsi_above_50": false,
       "macd_bullish": false,
-      "adx_trending_up": true,
+      "adx_trending_up": false,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 429.00 vs EMA20 433.08",
-      "ema20_above_ema50": "EMA20 433.08 vs EMA50 430.06",
-      "ema50_above_ema200": "EMA50 430.06 vs EMA200 420.12",
-      "rsi_above_50": "RSI(14) 48.78 vs 50",
-      "macd_bullish": "MACD 4.16 vs signal 5.43",
-      "adx_trending_up": "ADX(14) 23.44 vs 20, +DI 24.15 vs -DI 19.12",
-      "price_above_vwap20": "Close 429.00 vs 20d VWAP 433.97",
-      "price_above_bb_mid": "Close 429.00 vs BB mid 433.12"
+      "price_above_ema20": "Close 412.95 vs EMA20 429.76",
+      "ema20_above_ema50": "EMA20 429.76 vs EMA50 428.99",
+      "ema50_above_ema200": "EMA50 428.99 vs EMA200 420.13",
+      "rsi_above_50": "RSI(14) 41.31 vs 50",
+      "macd_bullish": "MACD 0.23 vs signal 3.56",
+      "adx_trending_up": "ADX(14) 20.48 vs 20, +DI 22.42 vs -DI 22.79",
+      "price_above_vwap20": "Close 412.95 vs 20d VWAP 436.67",
+      "price_above_bb_mid": "Close 412.95 vs BB mid 435.82"
     },
     "flags_on": [
       "ema20_above_ema50",
-      "ema50_above_ema200",
-      "adx_trending_up"
+      "ema50_above_ema200"
     ],
-    "flag_count": 3,
+    "flag_count": 2,
     "flag_total": 8
   },
   "decision": {
     "attention": {
-      "tier": 2,
-      "label": "Monitor",
-      "rule": "3\u20134/8 flags",
+      "tier": 1,
+      "label": "Quiet today",
+      "rule": "\u22642/8 flags",
       "reasons": [
-        "3/8 bullish flags",
-        "patterns: volume surge, near buy zone"
+        "2/8 bullish flags"
       ]
     },
     "risk": {
       "conditions": {
         "atr_high": true,
         "rsi_extreme": false,
-        "below_ema200": false,
+        "below_ema200": true,
         "extended_above_ema20": false,
         "large_day_move": false,
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 15.52 = 3.6% of price",
-        "rsi_extreme": "RSI(14) 48.8",
-        "below_ema200": "Close 429.00 vs EMA200 420.12",
-        "extended_above_ema20": "Close 429.00 vs EMA20 433.08 (-0.9%)",
-        "large_day_move": "Day change +1.0%",
-        "near_52w_low": "Close 429.00 vs 52w low 310.05"
+        "atr_high": "ATR 15.52 = 3.8% of price",
+        "rsi_extreme": "RSI(14) 41.3",
+        "below_ema200": "Close 412.95 vs EMA200 420.13",
+        "extended_above_ema20": "Close 412.95 vs EMA20 429.76 (-3.9%)",
+        "large_day_move": "Day change -1.7%",
+        "near_52w_low": "Close 412.95 vs 52w low 322.00"
       },
       "conditions_on": [
-        "atr_high"
+        "atr_high",
+        "below_ema200"
       ],
-      "condition_count": 1,
+      "condition_count": 2,
       "condition_total": 6,
-      "level": "low"
+      "level": "elevated"
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": true,
+      "volume_surge": false,
       "silent_accumulation": false,
-      "near_buy_zone": true
+      "near_buy_zone": false
     },
     "trend": {
       "daily": "neutral",
-      "weekly": "bullish",
+      "weekly": "neutral",
       "intraday": null
     }
   },
@@ -707,5 +706,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-11-30T23:26:11.018657+00:00"
+  "updated_at": "2026-12-03T12:36:57.377579+00:00"
 }
