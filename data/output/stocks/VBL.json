@@ -3,35 +3,30 @@
   "name": "Varun Beverages",
   "sector": "FMCG",
   "indicators": {
-    "date": "2026-12-03",
-    "close": 427.2,
-    "prev_close": 425.55,
-    "change_pct": 0.38773352132533834,
-    "ema20": 428.1419769589148,
-    "ema50": 427.9528652333771,
-    "ema200": 447.9375864204543,
-    "rsi14": 49.86249550793583,
-    "macd": 1.6498238960658114,
-    "macd_signal": 1.9931193379288148,
-    "atr14": 10.917839498495516,
-    "adx14": 14.694981816958334,
-    "adx_pos": 22.304435941022167,
-    "adx_neg": 18.368970872807527,
-    "bb_high": 441.60019304839193,
-    "bb_low": 420.879806951608,
-    "bb_mid": 431.23999999999995,
-    "vwap20": 431.1344027207171,
+    "date": "2026-12-04",
+    "close": 432.9,
+    "prev_close": 427.2,
+    "change_pct": 1.3342696629213457,
+    "ema20": 428.59512201044663,
+    "ema50": 428.14686474272384,
+    "ema200": 447.7334973160929,
+    "rsi14": 53.0549813922925,
+    "macd": 1.8260267827090502,
+    "macd_signal": 1.9597008269782799,
+    "atr14": 11.034422391568143,
+    "adx14": 14.685331450621621,
+    "adx_pos": 22.628611941907135,
+    "adx_neg": 16.876688836219248,
+    "bb_high": 441.5657430859244,
+    "bb_low": 420.87425691407554,
+    "bb_mid": 431.21999999999997,
+    "vwap20": 430.6093957908578,
     "high_52w": 555.8,
     "low_52w": 381.0,
-    "volume": 3064933.0,
-    "avg_volume20": 4222477.5
+    "volume": 3310301.0,
+    "avg_volume20": 3820997.85
   },
   "price_history": [
-    {
-      "date": "2026-06-12",
-      "close": 522.2,
-      "ema50": 499.99
-    },
     {
       "date": "2026-06-15",
       "close": 541.0,
@@ -75,7 +70,7 @@
     {
       "date": "2026-06-25",
       "close": 507.65,
-      "ema50": 506.9
+      "ema50": 506.89
     },
     {
       "date": "2026-06-29",
@@ -626,42 +621,51 @@
       "date": "2026-12-03",
       "close": 427.2,
       "ema50": 427.95
+    },
+    {
+      "date": "2026-12-04",
+      "close": 432.9,
+      "ema50": 428.15
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": false,
+      "price_above_ema20": true,
       "ema20_above_ema50": true,
       "ema50_above_ema200": false,
-      "rsi_above_50": false,
+      "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": false,
-      "price_above_vwap20": false,
-      "price_above_bb_mid": false
+      "price_above_vwap20": true,
+      "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 427.20 vs EMA20 428.14",
-      "ema20_above_ema50": "EMA20 428.14 vs EMA50 427.95",
-      "ema50_above_ema200": "EMA50 427.95 vs EMA200 447.94",
-      "rsi_above_50": "RSI(14) 49.86 vs 50",
-      "macd_bullish": "MACD 1.65 vs signal 1.99",
-      "adx_trending_up": "ADX(14) 14.69 vs 20, +DI 22.30 vs -DI 18.37",
-      "price_above_vwap20": "Close 427.20 vs 20d VWAP 431.13",
-      "price_above_bb_mid": "Close 427.20 vs BB mid 431.24"
+      "price_above_ema20": "Close 432.90 vs EMA20 428.60",
+      "ema20_above_ema50": "EMA20 428.60 vs EMA50 428.15",
+      "ema50_above_ema200": "EMA50 428.15 vs EMA200 447.73",
+      "rsi_above_50": "RSI(14) 53.05 vs 50",
+      "macd_bullish": "MACD 1.83 vs signal 1.96",
+      "adx_trending_up": "ADX(14) 14.69 vs 20, +DI 22.63 vs -DI 16.88",
+      "price_above_vwap20": "Close 432.90 vs 20d VWAP 430.61",
+      "price_above_bb_mid": "Close 432.90 vs BB mid 431.22"
     },
     "flags_on": [
-      "ema20_above_ema50"
+      "price_above_ema20",
+      "ema20_above_ema50",
+      "rsi_above_50",
+      "price_above_vwap20",
+      "price_above_bb_mid"
     ],
-    "flag_count": 1,
+    "flag_count": 5,
     "flag_total": 8
   },
   "decision": {
     "attention": {
-      "tier": 1,
-      "label": "Quiet today",
-      "rule": "\u22642/8 flags",
+      "tier": 3,
+      "label": "Potential setup",
+      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "1/8 bullish flags"
+        "5/8 bullish flags"
       ]
     },
     "risk": {
@@ -674,12 +678,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 10.92 = 2.6% of price",
-        "rsi_extreme": "RSI(14) 49.9",
-        "below_ema200": "Close 427.20 vs EMA200 447.94",
-        "extended_above_ema20": "Close 427.20 vs EMA20 428.14 (-0.2%)",
-        "large_day_move": "Day change +0.4%",
-        "near_52w_low": "Close 427.20 vs 52w low 381.00"
+        "atr_high": "ATR 11.03 = 2.5% of price",
+        "rsi_extreme": "RSI(14) 53.1",
+        "below_ema200": "Close 432.90 vs EMA200 447.73",
+        "extended_above_ema20": "Close 432.90 vs EMA20 428.60 (+1.0%)",
+        "large_day_move": "Day change +1.3%",
+        "near_52w_low": "Close 432.90 vs 52w low 381.00"
       },
       "conditions_on": [
         "atr_high",
@@ -696,7 +700,7 @@
       "near_buy_zone": false
     },
     "trend": {
-      "daily": "bearish",
+      "daily": "neutral",
       "weekly": "bullish",
       "intraday": null
     }
@@ -705,5 +709,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-03T12:37:02.158898+00:00"
+  "updated_at": "2026-12-04T19:04:49.577833+00:00"
 }

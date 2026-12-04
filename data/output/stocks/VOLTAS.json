@@ -3,35 +3,30 @@
   "name": "Voltas Ltd",
   "sector": "Consumer Durables",
   "indicators": {
-    "date": "2026-12-03",
-    "close": 1214.3,
-    "prev_close": 1187.4,
-    "change_pct": 2.2654539329627643,
-    "ema20": 1161.476361300065,
-    "ema50": 1135.3309288513979,
-    "ema200": 1229.3875939873255,
-    "rsi14": 61.86961870652254,
-    "macd": 34.295370560864285,
-    "macd_signal": 33.96438235672959,
-    "atr14": 40.56988881977425,
-    "adx14": 23.176356465699882,
-    "adx_pos": 33.390992749467365,
-    "adx_neg": 18.744625616863893,
-    "bb_high": 1266.5472174635363,
-    "bb_low": 1057.7027825364637,
-    "bb_mid": 1162.125,
-    "vwap20": 1168.790159571824,
+    "date": "2026-12-04",
+    "close": 1194.5,
+    "prev_close": 1214.3,
+    "change_pct": -1.6305690521287948,
+    "ema20": 1164.621469747678,
+    "ema50": 1137.6512865916266,
+    "ema200": 1229.059396836919,
+    "rsi14": 57.805025693510565,
+    "macd": 32.642384865517215,
+    "macd_signal": 33.69998285845472,
+    "atr14": 39.77918247514533,
+    "adx14": 23.278296361557384,
+    "adx_pos": 31.622238655694453,
+    "adx_neg": 19.1343368939944,
+    "bb_high": 1269.1062801424807,
+    "bb_low": 1063.0537198575196,
+    "bb_mid": 1166.0800000000002,
+    "vwap20": 1173.0637290991488,
     "high_52w": 1582.5,
     "low_52w": 930.5,
-    "volume": 2143834.0,
-    "avg_volume20": 1487093.15
+    "volume": 843503.0,
+    "avg_volume20": 1457961.95
   },
   "price_history": [
-    {
-      "date": "2026-06-12",
-      "close": 1285.4,
-      "ema50": 1322.49
-    },
     {
       "date": "2026-06-15",
       "close": 1326.4,
@@ -626,6 +621,11 @@
       "date": "2026-12-03",
       "close": 1214.3,
       "ema50": 1135.33
+    },
+    {
+      "date": "2026-12-04",
+      "close": 1194.5,
+      "ema50": 1137.65
     }
   ],
   "flags": {
@@ -634,41 +634,39 @@
       "ema20_above_ema50": true,
       "ema50_above_ema200": false,
       "rsi_above_50": true,
-      "macd_bullish": true,
+      "macd_bullish": false,
       "adx_trending_up": true,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,214.30 vs EMA20 1,161.48",
-      "ema20_above_ema50": "EMA20 1,161.48 vs EMA50 1,135.33",
-      "ema50_above_ema200": "EMA50 1,135.33 vs EMA200 1,229.39",
-      "rsi_above_50": "RSI(14) 61.87 vs 50",
-      "macd_bullish": "MACD 34.30 vs signal 33.96",
-      "adx_trending_up": "ADX(14) 23.18 vs 20, +DI 33.39 vs -DI 18.74",
-      "price_above_vwap20": "Close 1,214.30 vs 20d VWAP 1,168.79",
-      "price_above_bb_mid": "Close 1,214.30 vs BB mid 1,162.12"
+      "price_above_ema20": "Close 1,194.50 vs EMA20 1,164.62",
+      "ema20_above_ema50": "EMA20 1,164.62 vs EMA50 1,137.65",
+      "ema50_above_ema200": "EMA50 1,137.65 vs EMA200 1,229.06",
+      "rsi_above_50": "RSI(14) 57.81 vs 50",
+      "macd_bullish": "MACD 32.64 vs signal 33.70",
+      "adx_trending_up": "ADX(14) 23.28 vs 20, +DI 31.62 vs -DI 19.13",
+      "price_above_vwap20": "Close 1,194.50 vs 20d VWAP 1,173.06",
+      "price_above_bb_mid": "Close 1,194.50 vs BB mid 1,166.08"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "rsi_above_50",
-      "macd_bullish",
       "adx_trending_up",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 7,
+    "flag_count": 6,
     "flag_total": 8
   },
   "decision": {
     "attention": {
-      "tier": 5,
-      "label": "Immediate attention",
-      "rule": "\u22657/8 flags and (breakout or volume \u22651.4\u00d7 20d avg)",
+      "tier": 3,
+      "label": "Potential setup",
+      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "7/8 bullish flags",
-        "patterns: volume surge"
+        "6/8 bullish flags"
       ]
     },
     "risk": {
@@ -681,12 +679,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 40.57 = 3.3% of price",
-        "rsi_extreme": "RSI(14) 61.9",
-        "below_ema200": "Close 1,214.30 vs EMA200 1,229.39",
-        "extended_above_ema20": "Close 1,214.30 vs EMA20 1,161.48 (+4.5%)",
-        "large_day_move": "Day change +2.3%",
-        "near_52w_low": "Close 1,214.30 vs 52w low 930.50"
+        "atr_high": "ATR 39.78 = 3.3% of price",
+        "rsi_extreme": "RSI(14) 57.8",
+        "below_ema200": "Close 1,194.50 vs EMA200 1,229.06",
+        "extended_above_ema20": "Close 1,194.50 vs EMA20 1,164.62 (+2.6%)",
+        "large_day_move": "Day change -1.6%",
+        "near_52w_low": "Close 1,194.50 vs 52w low 930.50"
       },
       "conditions_on": [
         "atr_high",
@@ -698,7 +696,7 @@
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": true,
+      "volume_surge": false,
       "silent_accumulation": false,
       "near_buy_zone": false
     },
@@ -712,5 +710,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-03T12:37:03.876157+00:00"
+  "updated_at": "2026-12-04T19:04:50.781832+00:00"
 }

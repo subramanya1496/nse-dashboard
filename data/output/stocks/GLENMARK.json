@@ -3,35 +3,30 @@
   "name": "Glenmark Pharmaceuticals",
   "sector": "Pharma",
   "indicators": {
-    "date": "2026-12-03",
-    "close": 2932.0,
-    "prev_close": 2912.4,
-    "change_pct": 0.672984480153822,
-    "ema20": 2698.7629774702186,
-    "ema50": 2541.78783597153,
-    "ema200": 2328.188331533742,
-    "rsi14": 76.30811865374513,
-    "macd": 125.18063223137233,
-    "macd_signal": 104.67027102862883,
-    "atr14": 76.2201134598178,
-    "adx14": 52.45951290125998,
-    "adx_pos": 37.119537779691655,
-    "adx_neg": 5.733648631673966,
-    "bb_high": 2932.825141196337,
-    "bb_low": 2462.7348588036634,
-    "bb_mid": 2697.78,
-    "vwap20": 2665.5852687365705,
-    "high_52w": 2956.4,
+    "date": "2026-12-04",
+    "close": 3015.6,
+    "prev_close": 2932.0,
+    "change_pct": 2.8512960436562045,
+    "ema20": 2728.9379319968643,
+    "ema50": 2560.368689077831,
+    "ema200": 2334.876703926725,
+    "rsi14": 79.4692500732253,
+    "macd": 134.8496766432172,
+    "macd_signal": 110.70615215180534,
+    "atr14": 80.82581964195322,
+    "adx14": 54.26142396479313,
+    "adx_pos": 39.9804349613818,
+    "adx_neg": 5.020718419455968,
+    "bb_high": 2976.003759960778,
+    "bb_low": 2472.9362400392224,
+    "bb_mid": 2724.4700000000003,
+    "vwap20": 2687.593096863387,
+    "high_52w": 3041.0,
     "low_52w": 1842.0,
-    "volume": 507411.0,
-    "avg_volume20": 922466.25
+    "volume": 775409.0,
+    "avg_volume20": 916143.2
   },
   "price_history": [
-    {
-      "date": "2026-06-12",
-      "close": 2173.8,
-      "ema50": 2237.24
-    },
     {
       "date": "2026-06-15",
       "close": 2156.6,
@@ -150,7 +145,7 @@
     {
       "date": "2026-07-17",
       "close": 2235.5,
-      "ema50": 2232.82
+      "ema50": 2232.81
     },
     {
       "date": "2026-07-20",
@@ -175,7 +170,7 @@
     {
       "date": "2026-07-24",
       "close": 2192.0,
-      "ema50": 2229.53
+      "ema50": 2229.52
     },
     {
       "date": "2026-07-27",
@@ -626,6 +621,11 @@
       "date": "2026-12-03",
       "close": 2932.0,
       "ema50": 2541.79
+    },
+    {
+      "date": "2026-12-04",
+      "close": 3015.6,
+      "ema50": 2560.37
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 2,932.00 vs EMA20 2,698.76",
-      "ema20_above_ema50": "EMA20 2,698.76 vs EMA50 2,541.79",
-      "ema50_above_ema200": "EMA50 2,541.79 vs EMA200 2,328.19",
-      "rsi_above_50": "RSI(14) 76.31 vs 50",
-      "macd_bullish": "MACD 125.18 vs signal 104.67",
-      "adx_trending_up": "ADX(14) 52.46 vs 20, +DI 37.12 vs -DI 5.73",
-      "price_above_vwap20": "Close 2,932.00 vs 20d VWAP 2,665.59",
-      "price_above_bb_mid": "Close 2,932.00 vs BB mid 2,697.78"
+      "price_above_ema20": "Close 3,015.60 vs EMA20 2,728.94",
+      "ema20_above_ema50": "EMA20 2,728.94 vs EMA50 2,560.37",
+      "ema50_above_ema200": "EMA50 2,560.37 vs EMA200 2,334.88",
+      "rsi_above_50": "RSI(14) 79.47 vs 50",
+      "macd_bullish": "MACD 134.85 vs signal 110.71",
+      "adx_trending_up": "ADX(14) 54.26 vs 20, +DI 39.98 vs -DI 5.02",
+      "price_above_vwap20": "Close 3,015.60 vs 20d VWAP 2,687.59",
+      "price_above_bb_mid": "Close 3,015.60 vs BB mid 2,724.47"
     },
     "flags_on": [
       "price_above_ema20",
@@ -664,11 +664,12 @@
   },
   "decision": {
     "attention": {
-      "tier": 3,
-      "label": "Potential setup",
-      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
+      "tier": 5,
+      "label": "Immediate attention",
+      "rule": "\u22657/8 flags and (breakout or volume \u22651.4\u00d7 20d avg)",
       "reasons": [
-        "8/8 bullish flags"
+        "8/8 bullish flags",
+        "patterns: breakout"
       ]
     },
     "risk": {
@@ -681,12 +682,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 76.22 = 2.6% of price",
-        "rsi_extreme": "RSI(14) 76.3",
-        "below_ema200": "Close 2,932.00 vs EMA200 2,328.19",
-        "extended_above_ema20": "Close 2,932.00 vs EMA20 2,698.76 (+8.6%)",
-        "large_day_move": "Day change +0.7%",
-        "near_52w_low": "Close 2,932.00 vs 52w low 1,842.00"
+        "atr_high": "ATR 80.83 = 2.7% of price",
+        "rsi_extreme": "RSI(14) 79.5",
+        "below_ema200": "Close 3,015.60 vs EMA200 2,334.88",
+        "extended_above_ema20": "Close 3,015.60 vs EMA20 2,728.94 (+10.5%)",
+        "large_day_move": "Day change +2.9%",
+        "near_52w_low": "Close 3,015.60 vs 52w low 1,842.00"
       },
       "conditions_on": [
         "atr_high",
@@ -698,7 +699,7 @@
       "level": "elevated"
     },
     "patterns": {
-      "breakout": false,
+      "breakout": true,
       "volume_surge": false,
       "silent_accumulation": false,
       "near_buy_zone": false
@@ -713,5 +714,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-03T12:34:02.186217+00:00"
+  "updated_at": "2026-12-04T19:01:50.188120+00:00"
 }
