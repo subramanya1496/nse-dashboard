@@ -3,35 +3,30 @@
   "name": "Vishal Mega Mart",
   "sector": "Retail",
   "indicators": {
-    "date": "2026-12-04",
-    "close": 88.85,
-    "prev_close": 90.84,
-    "change_pct": -2.190664905328059,
-    "ema20": 93.65824880605315,
-    "ema50": 95.70669204807929,
-    "ema200": 109.08236972574149,
-    "rsi14": 39.552089123373136,
-    "macd": -0.348098300122615,
-    "macd_signal": -0.03261994994758773,
-    "atr14": 3.1020784121281535,
-    "adx14": 17.904907907111717,
-    "adx_pos": 21.23756160569641,
-    "adx_neg": 31.66329629542155,
-    "bb_high": 99.37776547149379,
-    "bb_low": 88.94323452850621,
-    "bb_mid": 94.1605,
-    "vwap20": 94.11231267683893,
+    "date": "2026-12-07",
+    "close": 87.92,
+    "prev_close": 88.85,
+    "change_pct": -1.0467079347214323,
+    "ema20": 93.11174891976238,
+    "ema50": 95.40133112872542,
+    "ema200": 108.87076129645722,
+    "rsi14": 38.08583832494861,
+    "macd": -0.7677107886931225,
+    "macd_signal": -0.17963811768252969,
+    "atr14": 2.9790728113326175,
+    "adx14": 18.033704687709243,
+    "adx_pos": 20.534854113651395,
+    "adx_neg": 30.615622556450518,
+    "bb_high": 99.74154978738852,
+    "bb_low": 87.97145021261147,
+    "bb_mid": 93.8565,
+    "vwap20": 93.94392554959866,
     "high_52w": 139.5,
     "low_52w": 84.16,
-    "volume": 19043491.0,
-    "avg_volume20": 7230343.45
+    "volume": 4705761.0,
+    "avg_volume20": 7259124.05
   },
   "price_history": [
-    {
-      "date": "2026-06-15",
-      "close": 120.7,
-      "ema50": 119.56
-    },
     {
       "date": "2026-06-16",
       "close": 116.95,
@@ -626,6 +621,11 @@
       "date": "2026-12-04",
       "close": 88.85,
       "ema50": 95.71
+    },
+    {
+      "date": "2026-12-07",
+      "close": 87.92,
+      "ema50": 95.4
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 88.85 vs EMA20 93.66",
-      "ema20_above_ema50": "EMA20 93.66 vs EMA50 95.71",
-      "ema50_above_ema200": "EMA50 95.71 vs EMA200 109.08",
-      "rsi_above_50": "RSI(14) 39.55 vs 50",
-      "macd_bullish": "MACD -0.35 vs signal -0.03",
-      "adx_trending_up": "ADX(14) 17.90 vs 20, +DI 21.24 vs -DI 31.66",
-      "price_above_vwap20": "Close 88.85 vs 20d VWAP 94.11",
-      "price_above_bb_mid": "Close 88.85 vs BB mid 94.16"
+      "price_above_ema20": "Close 87.92 vs EMA20 93.11",
+      "ema20_above_ema50": "EMA20 93.11 vs EMA50 95.40",
+      "ema50_above_ema200": "EMA50 95.40 vs EMA200 108.87",
+      "rsi_above_50": "RSI(14) 38.09 vs 50",
+      "macd_bullish": "MACD -0.77 vs signal -0.18",
+      "adx_trending_up": "ADX(14) 18.03 vs 20, +DI 20.53 vs -DI 30.62",
+      "price_above_vwap20": "Close 87.92 vs 20d VWAP 93.94",
+      "price_above_bb_mid": "Close 87.92 vs BB mid 93.86"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -659,8 +659,7 @@
       "label": "Quiet today",
       "rule": "\u22642/8 flags",
       "reasons": [
-        "0/8 bullish flags",
-        "patterns: volume surge"
+        "0/8 bullish flags"
       ]
     },
     "risk": {
@@ -670,27 +669,28 @@
         "below_ema200": true,
         "extended_above_ema20": false,
         "large_day_move": false,
-        "near_52w_low": false
+        "near_52w_low": true
       },
       "conditions_detail": {
-        "atr_high": "ATR 3.10 = 3.5% of price",
-        "rsi_extreme": "RSI(14) 39.6",
-        "below_ema200": "Close 88.85 vs EMA200 109.08",
-        "extended_above_ema20": "Close 88.85 vs EMA20 93.66 (-5.1%)",
-        "large_day_move": "Day change -2.2%",
-        "near_52w_low": "Close 88.85 vs 52w low 84.16"
+        "atr_high": "ATR 2.98 = 3.4% of price",
+        "rsi_extreme": "RSI(14) 38.1",
+        "below_ema200": "Close 87.92 vs EMA200 108.87",
+        "extended_above_ema20": "Close 87.92 vs EMA20 93.11 (-5.6%)",
+        "large_day_move": "Day change -1.0%",
+        "near_52w_low": "Close 87.92 vs 52w low 84.16"
       },
       "conditions_on": [
         "atr_high",
-        "below_ema200"
+        "below_ema200",
+        "near_52w_low"
       ],
-      "condition_count": 2,
+      "condition_count": 3,
       "condition_total": 6,
       "level": "elevated"
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": true,
+      "volume_surge": false,
       "silent_accumulation": false,
       "near_buy_zone": false
     },
@@ -704,5 +704,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-04T19:04:50.460126+00:00"
+  "updated_at": "2026-12-07T23:51:56.257494+00:00"
 }

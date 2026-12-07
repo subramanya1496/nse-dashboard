@@ -3,35 +3,30 @@
   "name": "HDFC Bank",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-12-04",
-    "close": 862.1,
-    "prev_close": 862.0,
-    "change_pct": 0.011600928074248578,
-    "ema20": 826.576599111335,
-    "ema50": 782.9501940765246,
-    "ema200": 792.5234131340198,
-    "rsi14": 67.49978281067065,
-    "macd": 32.79981416339422,
-    "macd_signal": 32.44719765334348,
-    "atr14": 19.72770313621199,
-    "adx14": 51.529770064567685,
-    "adx_pos": 32.79427828825055,
-    "adx_neg": 12.002722579287012,
-    "bb_high": 887.0748629009302,
-    "bb_low": 773.7901370990701,
-    "bb_mid": 830.4325000000001,
-    "vwap20": 828.4427885105065,
+    "date": "2026-12-07",
+    "close": 869.0,
+    "prev_close": 862.1,
+    "change_pct": 0.8003711866372785,
+    "ema20": 830.6169230054936,
+    "ema50": 786.3246924516463,
+    "ema200": 793.248736917603,
+    "rsi14": 68.9894331692439,
+    "macd": 32.16234971712902,
+    "macd_signal": 32.39022806616299,
+    "atr14": 19.115010055247122,
+    "adx14": 51.16427431166132,
+    "adx_pos": 31.427901805167625,
+    "adx_neg": 11.502628090427216,
+    "bb_high": 890.0107003917009,
+    "bb_low": 778.9292996082992,
+    "bb_mid": 834.47,
+    "vwap20": 834.3516427994905,
     "high_52w": 1017.5,
     "low_52w": 669.2,
-    "volume": 31061292.0,
-    "avg_volume20": 40259514.5
+    "volume": 16619975.0,
+    "avg_volume20": 37416369.35
   },
   "price_history": [
-    {
-      "date": "2026-06-15",
-      "close": 777.35,
-      "ema50": 779.4
-    },
     {
       "date": "2026-06-16",
       "close": 784.9,
@@ -626,6 +621,11 @@
       "date": "2026-12-04",
       "close": 862.1,
       "ema50": 782.95
+    },
+    {
+      "date": "2026-12-07",
+      "close": 869.0,
+      "ema50": 786.32
     }
   ],
   "flags": {
@@ -634,31 +634,30 @@
       "ema20_above_ema50": true,
       "ema50_above_ema200": false,
       "rsi_above_50": true,
-      "macd_bullish": true,
+      "macd_bullish": false,
       "adx_trending_up": true,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 862.10 vs EMA20 826.58",
-      "ema20_above_ema50": "EMA20 826.58 vs EMA50 782.95",
-      "ema50_above_ema200": "EMA50 782.95 vs EMA200 792.52",
-      "rsi_above_50": "RSI(14) 67.50 vs 50",
-      "macd_bullish": "MACD 32.80 vs signal 32.45",
-      "adx_trending_up": "ADX(14) 51.53 vs 20, +DI 32.79 vs -DI 12.00",
-      "price_above_vwap20": "Close 862.10 vs 20d VWAP 828.44",
-      "price_above_bb_mid": "Close 862.10 vs BB mid 830.43"
+      "price_above_ema20": "Close 869.00 vs EMA20 830.62",
+      "ema20_above_ema50": "EMA20 830.62 vs EMA50 786.32",
+      "ema50_above_ema200": "EMA50 786.32 vs EMA200 793.25",
+      "rsi_above_50": "RSI(14) 68.99 vs 50",
+      "macd_bullish": "MACD 32.16 vs signal 32.39",
+      "adx_trending_up": "ADX(14) 51.16 vs 20, +DI 31.43 vs -DI 11.50",
+      "price_above_vwap20": "Close 869.00 vs 20d VWAP 834.35",
+      "price_above_bb_mid": "Close 869.00 vs BB mid 834.47"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "rsi_above_50",
-      "macd_bullish",
       "adx_trending_up",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 7,
+    "flag_count": 6,
     "flag_total": 8
   },
   "decision": {
@@ -667,7 +666,7 @@
       "label": "Potential setup",
       "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "7/8 bullish flags"
+        "6/8 bullish flags"
       ]
     },
     "risk": {
@@ -680,12 +679,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 19.73 = 2.3% of price",
-        "rsi_extreme": "RSI(14) 67.5",
-        "below_ema200": "Close 862.10 vs EMA200 792.52",
-        "extended_above_ema20": "Close 862.10 vs EMA20 826.58 (+4.3%)",
-        "large_day_move": "Day change +0.0%",
-        "near_52w_low": "Close 862.10 vs 52w low 669.20"
+        "atr_high": "ATR 19.12 = 2.2% of price",
+        "rsi_extreme": "RSI(14) 69.0",
+        "below_ema200": "Close 869.00 vs EMA200 793.25",
+        "extended_above_ema20": "Close 869.00 vs EMA20 830.62 (+4.6%)",
+        "large_day_move": "Day change +0.8%",
+        "near_52w_low": "Close 869.00 vs 52w low 669.20"
       },
       "conditions_on": [],
       "condition_count": 0,
@@ -708,5 +707,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-04T19:01:59.420989+00:00"
+  "updated_at": "2026-12-07T23:49:03.593243+00:00"
 }

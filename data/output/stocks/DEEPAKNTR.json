@@ -3,35 +3,30 @@
   "name": "Deepak Nitrite",
   "sector": "Chemicals",
   "indicators": {
-    "date": "2026-12-04",
-    "close": 1596.4,
-    "prev_close": 1593.7,
-    "change_pct": 0.16941707975152445,
-    "ema20": 1554.0233254657755,
-    "ema50": 1567.019614447974,
-    "ema200": 1621.029491596049,
-    "rsi14": 58.217600259097054,
-    "macd": 3.4892031719762144,
-    "macd_signal": -2.291163247263057,
-    "atr14": 42.189567114964845,
-    "adx14": 19.753617555068807,
-    "adx_pos": 28.364919907335377,
-    "adx_neg": 14.67771298610957,
-    "bb_high": 1624.2957003589236,
-    "bb_low": 1491.9342996410764,
-    "bb_mid": 1558.115,
-    "vwap20": 1564.4461412388055,
+    "date": "2026-12-07",
+    "close": 1613.6,
+    "prev_close": 1596.4,
+    "change_pct": 1.0774242044600237,
+    "ema20": 1559.697294469035,
+    "ema50": 1568.8462815569785,
+    "ema200": 1620.8215368176504,
+    "rsi14": 60.851410781289935,
+    "macd": 7.693385280629627,
+    "macd_signal": -0.2942535414375804,
+    "atr14": 42.09745517909105,
+    "adx14": 20.79291418822623,
+    "adx_pos": 27.92355419877356,
+    "adx_neg": 13.65912671021543,
+    "bb_high": 1631.479292687211,
+    "bb_low": 1492.7507073127895,
+    "bb_mid": 1562.1150000000002,
+    "vwap20": 1568.1605329824927,
     "high_52w": 1897.9,
     "low_52w": 1280.0,
-    "volume": 189006.0,
-    "avg_volume20": 158322.4
+    "volume": 157021.0,
+    "avg_volume20": 158400.45
   },
   "price_history": [
-    {
-      "date": "2026-06-15",
-      "close": 1666.7,
-      "ema50": 1673.17
-    },
     {
       "date": "2026-06-16",
       "close": 1641.3,
@@ -110,7 +105,7 @@
     {
       "date": "2026-07-08",
       "close": 1571.3,
-      "ema50": 1639.62
+      "ema50": 1639.61
     },
     {
       "date": "2026-07-09",
@@ -125,7 +120,7 @@
     {
       "date": "2026-07-13",
       "close": 1667.2,
-      "ema50": 1640.2
+      "ema50": 1640.19
     },
     {
       "date": "2026-07-14",
@@ -626,6 +621,11 @@
       "date": "2026-12-04",
       "close": 1596.4,
       "ema50": 1567.02
+    },
+    {
+      "date": "2026-12-07",
+      "close": 1613.6,
+      "ema50": 1568.85
     }
   ],
   "flags": {
@@ -635,28 +635,29 @@
       "ema50_above_ema200": false,
       "rsi_above_50": true,
       "macd_bullish": true,
-      "adx_trending_up": false,
+      "adx_trending_up": true,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,596.40 vs EMA20 1,554.02",
-      "ema20_above_ema50": "EMA20 1,554.02 vs EMA50 1,567.02",
-      "ema50_above_ema200": "EMA50 1,567.02 vs EMA200 1,621.03",
-      "rsi_above_50": "RSI(14) 58.22 vs 50",
-      "macd_bullish": "MACD 3.49 vs signal -2.29",
-      "adx_trending_up": "ADX(14) 19.75 vs 20, +DI 28.36 vs -DI 14.68",
-      "price_above_vwap20": "Close 1,596.40 vs 20d VWAP 1,564.45",
-      "price_above_bb_mid": "Close 1,596.40 vs BB mid 1,558.12"
+      "price_above_ema20": "Close 1,613.60 vs EMA20 1,559.70",
+      "ema20_above_ema50": "EMA20 1,559.70 vs EMA50 1,568.85",
+      "ema50_above_ema200": "EMA50 1,568.85 vs EMA200 1,620.82",
+      "rsi_above_50": "RSI(14) 60.85 vs 50",
+      "macd_bullish": "MACD 7.69 vs signal -0.29",
+      "adx_trending_up": "ADX(14) 20.79 vs 20, +DI 27.92 vs -DI 13.66",
+      "price_above_vwap20": "Close 1,613.60 vs 20d VWAP 1,568.16",
+      "price_above_bb_mid": "Close 1,613.60 vs BB mid 1,562.12"
     },
     "flags_on": [
       "price_above_ema20",
       "rsi_above_50",
       "macd_bullish",
+      "adx_trending_up",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 5,
+    "flag_count": 6,
     "flag_total": 8
   },
   "decision": {
@@ -665,7 +666,7 @@
       "label": "Potential setup",
       "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "5/8 bullish flags"
+        "6/8 bullish flags"
       ]
     },
     "risk": {
@@ -678,12 +679,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 42.19 = 2.6% of price",
-        "rsi_extreme": "RSI(14) 58.2",
-        "below_ema200": "Close 1,596.40 vs EMA200 1,621.03",
-        "extended_above_ema20": "Close 1,596.40 vs EMA20 1,554.02 (+2.7%)",
-        "large_day_move": "Day change +0.2%",
-        "near_52w_low": "Close 1,596.40 vs 52w low 1,280.00"
+        "atr_high": "ATR 42.10 = 2.6% of price",
+        "rsi_extreme": "RSI(14) 60.9",
+        "below_ema200": "Close 1,613.60 vs EMA200 1,620.82",
+        "extended_above_ema20": "Close 1,613.60 vs EMA20 1,559.70 (+3.5%)",
+        "large_day_move": "Day change +1.1%",
+        "near_52w_low": "Close 1,613.60 vs 52w low 1,280.00"
       },
       "conditions_on": [
         "atr_high",
@@ -701,7 +702,7 @@
     },
     "trend": {
       "daily": "neutral",
-      "weekly": "neutral",
+      "weekly": "bullish",
       "intraday": null
     }
   },
@@ -709,5 +710,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-04T19:01:40.545311+00:00"
+  "updated_at": "2026-12-07T23:48:48.167534+00:00"
 }
