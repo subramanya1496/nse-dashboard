@@ -3,35 +3,30 @@
   "name": "UPL Ltd",
   "sector": "Agri & Fertilizers",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 556.1,
-    "prev_close": 556.0,
-    "change_pct": 0.017985611510795457,
-    "ema20": 555.7096502387508,
-    "ema50": 550.5279498970393,
-    "ema200": 593.6087638688952,
-    "rsi14": 51.84174099808721,
-    "macd": 6.436734436632378,
-    "macd_signal": 7.63674694948619,
-    "atr14": 17.166847429530947,
-    "adx14": 11.557580896562692,
-    "adx_pos": 14.09254891441848,
-    "adx_neg": 19.625867740685713,
-    "bb_high": 576.9814079515015,
-    "bb_low": 540.0335920484983,
-    "bb_mid": 558.5074999999999,
-    "vwap20": 558.9177024921609,
+    "date": "2026-12-08",
+    "close": 565.0,
+    "prev_close": 556.1,
+    "change_pct": 1.6004315770544824,
+    "ema20": 556.5944454541078,
+    "ema50": 551.095481273626,
+    "ema200": 593.3240995517917,
+    "rsi14": 56.18434931681284,
+    "macd": 6.3925144109247185,
+    "macd_signal": 7.387900441773896,
+    "atr14": 17.35492975599302,
+    "adx14": 11.02035728636278,
+    "adx_pos": 16.627717966634222,
+    "adx_neg": 18.026519038835694,
+    "bb_high": 574.8285729623747,
+    "bb_low": 545.3064270376253,
+    "bb_mid": 560.0675,
+    "vwap20": 559.3037809315198,
     "high_52w": 812.2,
     "low_52w": 476.45,
-    "volume": 1076006.0,
-    "avg_volume20": 2441469.0
+    "volume": 3404607.0,
+    "avg_volume20": 2603334.2
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 615.35,
-      "ema50": 638.28
-    },
     {
       "date": "2026-06-17",
       "close": 614.4,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 556.1,
       "ema50": 550.53
+    },
+    {
+      "date": "2026-12-08",
+      "close": 565.0,
+      "ema50": 551.1
     }
   ],
   "flags": {
@@ -636,34 +636,36 @@
       "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": false,
-      "price_above_vwap20": false,
-      "price_above_bb_mid": false
+      "price_above_vwap20": true,
+      "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 556.10 vs EMA20 555.71",
-      "ema20_above_ema50": "EMA20 555.71 vs EMA50 550.53",
-      "ema50_above_ema200": "EMA50 550.53 vs EMA200 593.61",
-      "rsi_above_50": "RSI(14) 51.84 vs 50",
-      "macd_bullish": "MACD 6.44 vs signal 7.64",
-      "adx_trending_up": "ADX(14) 11.56 vs 20, +DI 14.09 vs -DI 19.63",
-      "price_above_vwap20": "Close 556.10 vs 20d VWAP 558.92",
-      "price_above_bb_mid": "Close 556.10 vs BB mid 558.51"
+      "price_above_ema20": "Close 565.00 vs EMA20 556.59",
+      "ema20_above_ema50": "EMA20 556.59 vs EMA50 551.10",
+      "ema50_above_ema200": "EMA50 551.10 vs EMA200 593.32",
+      "rsi_above_50": "RSI(14) 56.18 vs 50",
+      "macd_bullish": "MACD 6.39 vs signal 7.39",
+      "adx_trending_up": "ADX(14) 11.02 vs 20, +DI 16.63 vs -DI 18.03",
+      "price_above_vwap20": "Close 565.00 vs 20d VWAP 559.30",
+      "price_above_bb_mid": "Close 565.00 vs BB mid 560.07"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
-      "rsi_above_50"
+      "rsi_above_50",
+      "price_above_vwap20",
+      "price_above_bb_mid"
     ],
-    "flag_count": 3,
+    "flag_count": 5,
     "flag_total": 8
   },
   "decision": {
     "attention": {
-      "tier": 2,
-      "label": "Monitor",
-      "rule": "3\u20134/8 flags",
+      "tier": 3,
+      "label": "Potential setup",
+      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "3/8 bullish flags"
+        "5/8 bullish flags"
       ]
     },
     "risk": {
@@ -676,12 +678,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 17.17 = 3.1% of price",
-        "rsi_extreme": "RSI(14) 51.8",
-        "below_ema200": "Close 556.10 vs EMA200 593.61",
-        "extended_above_ema20": "Close 556.10 vs EMA20 555.71 (+0.1%)",
-        "large_day_move": "Day change +0.0%",
-        "near_52w_low": "Close 556.10 vs 52w low 476.45"
+        "atr_high": "ATR 17.35 = 3.1% of price",
+        "rsi_extreme": "RSI(14) 56.2",
+        "below_ema200": "Close 565.00 vs EMA200 593.32",
+        "extended_above_ema20": "Close 565.00 vs EMA20 556.59 (+1.5%)",
+        "large_day_move": "Day change +1.6%",
+        "near_52w_low": "Close 565.00 vs 52w low 476.45"
       },
       "conditions_on": [
         "atr_high",
@@ -707,5 +709,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-07T23:51:54.455480+00:00"
+  "updated_at": "2026-12-08T22:00:13.979946+00:00"
 }

@@ -3,35 +3,30 @@
   "name": "UNO Minda",
   "sector": "Auto Ancillary",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 1419.9,
-    "prev_close": 1409.0,
-    "change_pct": 0.7735982966643073,
-    "ema20": 1356.3918717806187,
-    "ema50": 1282.2170792092345,
-    "ema200": 1211.8430066216285,
-    "rsi14": 64.52431229516618,
-    "macd": 49.93416520447249,
-    "macd_signal": 52.826021078972914,
-    "atr14": 41.39182867499278,
-    "adx14": 43.26448021987345,
-    "adx_pos": 25.974622079109857,
-    "adx_neg": 9.973053058784693,
-    "bb_high": 1428.4262458524245,
-    "bb_low": 1328.5937541475755,
-    "bb_mid": 1378.51,
-    "vwap20": 1385.088696364786,
-    "high_52w": 1446.3,
+    "date": "2026-12-08",
+    "close": 1433.0,
+    "prev_close": 1419.9,
+    "change_pct": 0.9226001831114803,
+    "ema20": 1363.6878839919882,
+    "ema50": 1288.1301349265195,
+    "ema200": 1214.043573719921,
+    "rsi14": 66.00597840666279,
+    "macd": 50.01146409837065,
+    "macd_signal": 52.263109682852466,
+    "atr14": 41.32812662677901,
+    "adx14": 43.72340157385472,
+    "adx_pos": 27.595842095516055,
+    "adx_neg": 9.274966304512645,
+    "bb_high": 1431.0808712890655,
+    "bb_low": 1337.5691287109346,
+    "bb_mid": 1384.325,
+    "vwap20": 1387.2866981330733,
+    "high_52w": 1456.5,
     "low_52w": 994.0,
-    "volume": 842056.0,
-    "avg_volume20": 1097126.7
+    "volume": 918962.0,
+    "avg_volume20": 1139967.05
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 1089.5,
-      "ema50": 1102.39
-    },
     {
       "date": "2026-06-17",
       "close": 1088.0,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 1419.9,
       "ema50": 1282.22
+    },
+    {
+      "date": "2026-12-08",
+      "close": 1433.0,
+      "ema50": 1288.13
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,419.90 vs EMA20 1,356.39",
-      "ema20_above_ema50": "EMA20 1,356.39 vs EMA50 1,282.22",
-      "ema50_above_ema200": "EMA50 1,282.22 vs EMA200 1,211.84",
-      "rsi_above_50": "RSI(14) 64.52 vs 50",
-      "macd_bullish": "MACD 49.93 vs signal 52.83",
-      "adx_trending_up": "ADX(14) 43.26 vs 20, +DI 25.97 vs -DI 9.97",
-      "price_above_vwap20": "Close 1,419.90 vs 20d VWAP 1,385.09",
-      "price_above_bb_mid": "Close 1,419.90 vs BB mid 1,378.51"
+      "price_above_ema20": "Close 1,433.00 vs EMA20 1,363.69",
+      "ema20_above_ema50": "EMA20 1,363.69 vs EMA50 1,288.13",
+      "ema50_above_ema200": "EMA50 1,288.13 vs EMA200 1,214.04",
+      "rsi_above_50": "RSI(14) 66.01 vs 50",
+      "macd_bullish": "MACD 50.01 vs signal 52.26",
+      "adx_trending_up": "ADX(14) 43.72 vs 20, +DI 27.60 vs -DI 9.27",
+      "price_above_vwap20": "Close 1,433.00 vs 20d VWAP 1,387.29",
+      "price_above_bb_mid": "Close 1,433.00 vs BB mid 1,384.33"
     },
     "flags_on": [
       "price_above_ema20",
@@ -663,11 +663,12 @@
   },
   "decision": {
     "attention": {
-      "tier": 3,
-      "label": "Potential setup",
-      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
+      "tier": 5,
+      "label": "Immediate attention",
+      "rule": "\u22657/8 flags and (breakout or volume \u22651.4\u00d7 20d avg)",
       "reasons": [
-        "7/8 bullish flags"
+        "7/8 bullish flags",
+        "patterns: breakout"
       ]
     },
     "risk": {
@@ -680,12 +681,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 41.39 = 2.9% of price",
-        "rsi_extreme": "RSI(14) 64.5",
-        "below_ema200": "Close 1,419.90 vs EMA200 1,211.84",
-        "extended_above_ema20": "Close 1,419.90 vs EMA20 1,356.39 (+4.7%)",
-        "large_day_move": "Day change +0.8%",
-        "near_52w_low": "Close 1,419.90 vs 52w low 994.00"
+        "atr_high": "ATR 41.33 = 2.9% of price",
+        "rsi_extreme": "RSI(14) 66.0",
+        "below_ema200": "Close 1,433.00 vs EMA200 1,214.04",
+        "extended_above_ema20": "Close 1,433.00 vs EMA20 1,363.69 (+5.1%)",
+        "large_day_move": "Day change +0.9%",
+        "near_52w_low": "Close 1,433.00 vs 52w low 994.00"
       },
       "conditions_on": [
         "atr_high"
@@ -695,7 +696,7 @@
       "level": "low"
     },
     "patterns": {
-      "breakout": false,
+      "breakout": true,
       "volume_surge": false,
       "silent_accumulation": false,
       "near_buy_zone": false
@@ -710,5 +711,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-07T23:51:55.452228+00:00"
+  "updated_at": "2026-12-08T22:00:08.738562+00:00"
 }

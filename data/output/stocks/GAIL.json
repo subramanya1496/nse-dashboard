@@ -3,35 +3,30 @@
   "name": "GAIL (India) Ltd",
   "sector": "Energy",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 196.41,
-    "prev_close": 192.28,
-    "change_pct": 2.147909298939045,
-    "ema20": 187.8563075888889,
-    "ema50": 181.74284349228233,
-    "ema200": 173.83149920030414,
-    "rsi14": 68.23252608489356,
-    "macd": 3.8915030712350074,
-    "macd_signal": 3.8730983865477007,
-    "atr14": 4.3035539755103525,
-    "adx14": 30.877254769056556,
-    "adx_pos": 29.878411968845942,
-    "adx_neg": 11.254308196438759,
-    "bb_high": 194.57960366088838,
-    "bb_low": 183.6013963391116,
-    "bb_mid": 189.0905,
-    "vwap20": 189.29649536452263,
-    "high_52w": 198.5,
+    "date": "2026-12-08",
+    "close": 201.0,
+    "prev_close": 196.41,
+    "change_pct": 2.3369482205590364,
+    "ema20": 189.10808781851853,
+    "ema50": 182.49802610042812,
+    "ema200": 174.10183254159466,
+    "rsi14": 72.63118996780284,
+    "macd": 4.469822230212827,
+    "macd_signal": 3.9924431552807262,
+    "atr14": 4.364728691545327,
+    "adx14": 32.28890835636383,
+    "adx_pos": 31.446622585829637,
+    "adx_neg": 10.30395898972255,
+    "bb_high": 197.11746464707664,
+    "bb_low": 182.69153535292332,
+    "bb_mid": 189.90449999999998,
+    "vwap20": 189.8256815320093,
+    "high_52w": 201.0,
     "low_52w": 134.36,
-    "volume": 19418367.0,
-    "avg_volume20": 11051914.6
+    "volume": 12056672.0,
+    "avg_volume20": 11621049.55
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 176.09,
-      "ema50": 163.54
-    },
     {
       "date": "2026-06-17",
       "close": 175.03,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 196.41,
       "ema50": 181.74
+    },
+    {
+      "date": "2026-12-08",
+      "close": 201.0,
+      "ema50": 182.5
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 196.41 vs EMA20 187.86",
-      "ema20_above_ema50": "EMA20 187.86 vs EMA50 181.74",
-      "ema50_above_ema200": "EMA50 181.74 vs EMA200 173.83",
-      "rsi_above_50": "RSI(14) 68.23 vs 50",
-      "macd_bullish": "MACD 3.89 vs signal 3.87",
-      "adx_trending_up": "ADX(14) 30.88 vs 20, +DI 29.88 vs -DI 11.25",
-      "price_above_vwap20": "Close 196.41 vs 20d VWAP 189.30",
-      "price_above_bb_mid": "Close 196.41 vs BB mid 189.09"
+      "price_above_ema20": "Close 201.00 vs EMA20 189.11",
+      "ema20_above_ema50": "EMA20 189.11 vs EMA50 182.50",
+      "ema50_above_ema200": "EMA50 182.50 vs EMA200 174.10",
+      "rsi_above_50": "RSI(14) 72.63 vs 50",
+      "macd_bullish": "MACD 4.47 vs signal 3.99",
+      "adx_trending_up": "ADX(14) 32.29 vs 20, +DI 31.45 vs -DI 10.30",
+      "price_above_vwap20": "Close 201.00 vs 20d VWAP 189.83",
+      "price_above_bb_mid": "Close 201.00 vs BB mid 189.90"
     },
     "flags_on": [
       "price_above_ema20",
@@ -669,7 +669,7 @@
       "rule": "\u22657/8 flags and (breakout or volume \u22651.4\u00d7 20d avg)",
       "reasons": [
         "8/8 bullish flags",
-        "patterns: breakout, volume surge"
+        "patterns: breakout"
       ]
     },
     "risk": {
@@ -682,12 +682,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 4.30 = 2.2% of price",
-        "rsi_extreme": "RSI(14) 68.2",
-        "below_ema200": "Close 196.41 vs EMA200 173.83",
-        "extended_above_ema20": "Close 196.41 vs EMA20 187.86 (+4.6%)",
-        "large_day_move": "Day change +2.1%",
-        "near_52w_low": "Close 196.41 vs 52w low 134.36"
+        "atr_high": "ATR 4.36 = 2.2% of price",
+        "rsi_extreme": "RSI(14) 72.6",
+        "below_ema200": "Close 201.00 vs EMA200 174.10",
+        "extended_above_ema20": "Close 201.00 vs EMA20 189.11 (+6.3%)",
+        "large_day_move": "Day change +2.3%",
+        "near_52w_low": "Close 201.00 vs 52w low 134.36"
       },
       "conditions_on": [],
       "condition_count": 0,
@@ -696,7 +696,7 @@
     },
     "patterns": {
       "breakout": true,
-      "volume_surge": true,
+      "volume_surge": false,
       "silent_accumulation": false,
       "near_buy_zone": false
     },
@@ -710,5 +710,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-07T23:48:56.376027+00:00"
+  "updated_at": "2026-12-08T21:57:12.453660+00:00"
 }

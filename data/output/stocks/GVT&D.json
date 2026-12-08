@@ -3,35 +3,30 @@
   "name": "GE Vernova T&D India",
   "sector": "Capital Goods",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 4145.0,
-    "prev_close": 4268.0,
-    "change_pct": -2.8819119025304594,
-    "ema20": 4251.2186777609295,
-    "ema50": 4226.540964643658,
-    "ema200": 4118.531849661094,
-    "rsi14": 46.17928734045821,
-    "macd": 37.430638109553,
-    "macd_signal": 44.62840869161029,
-    "atr14": 157.04095072135297,
-    "adx14": 11.128425864628042,
-    "adx_pos": 21.13268909601807,
-    "adx_neg": 26.575657574962637,
-    "bb_high": 4498.126894190955,
-    "bb_low": 4030.6431058090457,
-    "bb_mid": 4264.385,
-    "vwap20": 4276.035976389624,
+    "date": "2026-12-08",
+    "close": 4275.0,
+    "prev_close": 4145.0,
+    "change_pct": 3.1363088057901085,
+    "ema20": 4253.483565593222,
+    "ema50": 4228.441318971358,
+    "ema200": 4120.088746679392,
+    "rsi14": 51.51419203543067,
+    "macd": 34.69625899335915,
+    "macd_signal": 42.64197875196007,
+    "atr14": 156.75231138411345,
+    "adx14": 11.238755589866287,
+    "adx_pos": 19.659344937802338,
+    "adx_neg": 25.36534249456267,
+    "bb_high": 4488.470412686968,
+    "bb_low": 4062.299587313032,
+    "bb_mid": 4275.385,
+    "vwap20": 4273.105419429106,
     "high_52w": 5650.0,
     "low_52w": 2523.2,
-    "volume": 608411.0,
-    "avg_volume20": 655364.4
+    "volume": 1140387.0,
+    "avg_volume20": 708250.8
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 4872.5,
-      "ema50": 4523.57
-    },
     {
       "date": "2026-06-17",
       "close": 5152.5,
@@ -626,44 +621,52 @@
       "date": "2026-12-07",
       "close": 4145.0,
       "ema50": 4226.54
+    },
+    {
+      "date": "2026-12-08",
+      "close": 4275.0,
+      "ema50": 4228.44
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": false,
+      "price_above_ema20": true,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
-      "rsi_above_50": false,
+      "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": false,
-      "price_above_vwap20": false,
+      "price_above_vwap20": true,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 4,145.00 vs EMA20 4,251.22",
-      "ema20_above_ema50": "EMA20 4,251.22 vs EMA50 4,226.54",
-      "ema50_above_ema200": "EMA50 4,226.54 vs EMA200 4,118.53",
-      "rsi_above_50": "RSI(14) 46.18 vs 50",
-      "macd_bullish": "MACD 37.43 vs signal 44.63",
-      "adx_trending_up": "ADX(14) 11.13 vs 20, +DI 21.13 vs -DI 26.58",
-      "price_above_vwap20": "Close 4,145.00 vs 20d VWAP 4,276.04",
-      "price_above_bb_mid": "Close 4,145.00 vs BB mid 4,264.39"
+      "price_above_ema20": "Close 4,275.00 vs EMA20 4,253.48",
+      "ema20_above_ema50": "EMA20 4,253.48 vs EMA50 4,228.44",
+      "ema50_above_ema200": "EMA50 4,228.44 vs EMA200 4,120.09",
+      "rsi_above_50": "RSI(14) 51.51 vs 50",
+      "macd_bullish": "MACD 34.70 vs signal 42.64",
+      "adx_trending_up": "ADX(14) 11.24 vs 20, +DI 19.66 vs -DI 25.37",
+      "price_above_vwap20": "Close 4,275.00 vs 20d VWAP 4,273.11",
+      "price_above_bb_mid": "Close 4,275.00 vs BB mid 4,275.39"
     },
     "flags_on": [
+      "price_above_ema20",
       "ema20_above_ema50",
-      "ema50_above_ema200"
+      "ema50_above_ema200",
+      "rsi_above_50",
+      "price_above_vwap20"
     ],
-    "flag_count": 2,
+    "flag_count": 5,
     "flag_total": 8
   },
   "decision": {
     "attention": {
-      "tier": 1,
-      "label": "Quiet today",
-      "rule": "\u22642/8 flags",
+      "tier": 3,
+      "label": "Potential setup",
+      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "2/8 bullish flags",
-        "patterns: near buy zone"
+        "5/8 bullish flags",
+        "patterns: volume surge, near buy zone"
       ]
     },
     "risk": {
@@ -676,12 +679,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 157.04 = 3.8% of price",
-        "rsi_extreme": "RSI(14) 46.2",
-        "below_ema200": "Close 4,145.00 vs EMA200 4,118.53",
-        "extended_above_ema20": "Close 4,145.00 vs EMA20 4,251.22 (-2.5%)",
-        "large_day_move": "Day change -2.9%",
-        "near_52w_low": "Close 4,145.00 vs 52w low 2,523.20"
+        "atr_high": "ATR 156.75 = 3.7% of price",
+        "rsi_extreme": "RSI(14) 51.5",
+        "below_ema200": "Close 4,275.00 vs EMA200 4,120.09",
+        "extended_above_ema20": "Close 4,275.00 vs EMA20 4,253.48 (+0.5%)",
+        "large_day_move": "Day change +3.1%",
+        "near_52w_low": "Close 4,275.00 vs 52w low 2,523.20"
       },
       "conditions_on": [
         "atr_high"
@@ -692,13 +695,13 @@
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": false,
+      "volume_surge": true,
       "silent_accumulation": false,
       "near_buy_zone": true
     },
     "trend": {
-      "daily": "neutral",
-      "weekly": "neutral",
+      "daily": "bullish",
+      "weekly": "bullish",
       "intraday": null
     }
   },
@@ -706,5 +709,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-07T23:49:01.190386+00:00"
+  "updated_at": "2026-12-08T21:57:17.220772+00:00"
 }

@@ -3,35 +3,30 @@
   "name": "Phoenix Mills",
   "sector": "Realty",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 2200.0,
-    "prev_close": 2253.0,
-    "change_pct": -2.3524189968930314,
-    "ema20": 2210.4961025385564,
-    "ema50": 2106.7424736759617,
-    "ema200": 1924.7558546341718,
-    "rsi14": 51.99775165211182,
-    "macd": 53.924616130055256,
-    "macd_signal": 69.80136286550865,
-    "atr14": 83.00260864279298,
-    "adx14": 46.45265882094564,
-    "adx_pos": 29.331818885291877,
-    "adx_neg": 11.313755246452962,
-    "bb_high": 2337.823100493621,
-    "bb_low": 2138.4968995063787,
-    "bb_mid": 2238.16,
-    "vwap20": 2262.5526670929594,
+    "date": "2026-12-08",
+    "close": 2273.0,
+    "prev_close": 2200.0,
+    "change_pct": 3.318181818181818,
+    "ema20": 2216.4488546777416,
+    "ema50": 2113.2623766690613,
+    "ema200": 1928.2209705084588,
+    "rsi14": 58.413243508633855,
+    "macd": 52.63319182608802,
+    "macd_signal": 66.36772865762453,
+    "atr14": 82.83813659687918,
+    "adx14": 46.61423773422878,
+    "adx_pos": 30.524266740123657,
+    "adx_neg": 10.526488409925786,
+    "bb_high": 2332.773862719786,
+    "bb_low": 2157.7961372802138,
+    "bb_mid": 2245.285,
+    "vwap20": 2262.2469023313624,
     "high_52w": 2564.7,
     "low_52w": 1465.6,
-    "volume": 657984.0,
-    "avg_volume20": 714924.15
+    "volume": 492507.0,
+    "avg_volume20": 738136.3
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 1868.2,
-      "ema50": 1749.85
-    },
     {
       "date": "2026-06-17",
       "close": 1869.1,
@@ -626,36 +621,44 @@
       "date": "2026-12-07",
       "close": 2200.0,
       "ema50": 2106.74
+    },
+    {
+      "date": "2026-12-08",
+      "close": 2273.0,
+      "ema50": 2113.26
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": false,
+      "price_above_ema20": true,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
       "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": true,
-      "price_above_vwap20": false,
-      "price_above_bb_mid": false
+      "price_above_vwap20": true,
+      "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 2,200.00 vs EMA20 2,210.50",
-      "ema20_above_ema50": "EMA20 2,210.50 vs EMA50 2,106.74",
-      "ema50_above_ema200": "EMA50 2,106.74 vs EMA200 1,924.76",
-      "rsi_above_50": "RSI(14) 52.00 vs 50",
-      "macd_bullish": "MACD 53.92 vs signal 69.80",
-      "adx_trending_up": "ADX(14) 46.45 vs 20, +DI 29.33 vs -DI 11.31",
-      "price_above_vwap20": "Close 2,200.00 vs 20d VWAP 2,262.55",
-      "price_above_bb_mid": "Close 2,200.00 vs BB mid 2,238.16"
+      "price_above_ema20": "Close 2,273.00 vs EMA20 2,216.45",
+      "ema20_above_ema50": "EMA20 2,216.45 vs EMA50 2,113.26",
+      "ema50_above_ema200": "EMA50 2,113.26 vs EMA200 1,928.22",
+      "rsi_above_50": "RSI(14) 58.41 vs 50",
+      "macd_bullish": "MACD 52.63 vs signal 66.37",
+      "adx_trending_up": "ADX(14) 46.61 vs 20, +DI 30.52 vs -DI 10.53",
+      "price_above_vwap20": "Close 2,273.00 vs 20d VWAP 2,262.25",
+      "price_above_bb_mid": "Close 2,273.00 vs BB mid 2,245.28"
     },
     "flags_on": [
+      "price_above_ema20",
       "ema20_above_ema50",
       "ema50_above_ema200",
       "rsi_above_50",
-      "adx_trending_up"
+      "adx_trending_up",
+      "price_above_vwap20",
+      "price_above_bb_mid"
     ],
-    "flag_count": 4,
+    "flag_count": 7,
     "flag_total": 8
   },
   "decision": {
@@ -664,8 +667,7 @@
       "label": "Potential setup",
       "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "4/8 bullish flags",
-        "patterns: near buy zone"
+        "7/8 bullish flags"
       ]
     },
     "risk": {
@@ -678,12 +680,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 83.00 = 3.8% of price",
-        "rsi_extreme": "RSI(14) 52.0",
-        "below_ema200": "Close 2,200.00 vs EMA200 1,924.76",
-        "extended_above_ema20": "Close 2,200.00 vs EMA20 2,210.50 (-0.5%)",
-        "large_day_move": "Day change -2.4%",
-        "near_52w_low": "Close 2,200.00 vs 52w low 1,465.60"
+        "atr_high": "ATR 82.84 = 3.6% of price",
+        "rsi_extreme": "RSI(14) 58.4",
+        "below_ema200": "Close 2,273.00 vs EMA200 1,928.22",
+        "extended_above_ema20": "Close 2,273.00 vs EMA20 2,216.45 (+2.6%)",
+        "large_day_move": "Day change +3.3%",
+        "near_52w_low": "Close 2,273.00 vs 52w low 1,465.60"
       },
       "conditions_on": [
         "atr_high"
@@ -696,7 +698,7 @@
       "breakout": false,
       "volume_surge": false,
       "silent_accumulation": false,
-      "near_buy_zone": true
+      "near_buy_zone": false
     },
     "trend": {
       "daily": "bullish",
@@ -708,5 +710,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-07T23:50:52.296751+00:00"
+  "updated_at": "2026-12-08T21:59:07.404015+00:00"
 }

@@ -3,35 +3,30 @@
   "name": "Kaynes Technology India",
   "sector": "Electronics",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 2723.0,
-    "prev_close": 2747.0,
-    "change_pct": -0.8736803785948308,
-    "ema20": 2901.343415327396,
-    "ema50": 3113.3008316018886,
-    "ema200": 3693.7995598658554,
-    "rsi14": 38.22149452230708,
-    "macd": -137.1782812069655,
-    "macd_signal": -136.61249095178192,
-    "atr14": 127.10072748178551,
-    "adx14": 25.461826046654267,
-    "adx_pos": 22.178143955308396,
-    "adx_neg": 27.161118967918068,
-    "bb_high": 3470.9782068561285,
-    "bb_low": 2417.8017931438712,
-    "bb_mid": 2944.39,
-    "vwap20": 2899.4090367219655,
-    "high_52w": 5529.0,
+    "date": "2026-12-08",
+    "close": 2743.0,
+    "prev_close": 2723.0,
+    "change_pct": 0.7344840249724568,
+    "ema20": 2886.2630900581203,
+    "ema50": 3098.779230362599,
+    "ema200": 3684.3388677278867,
+    "rsi14": 39.40451802433123,
+    "macd": -133.05889950176106,
+    "macd_signal": -135.90177266177776,
+    "atr14": 123.3078183759437,
+    "adx14": 24.096169219315588,
+    "adx_pos": 22.89575419723418,
+    "adx_neg": 25.9968301464083,
+    "bb_high": 3430.640192386447,
+    "bb_low": 2406.139807613553,
+    "bb_mid": 2918.39,
+    "vwap20": 2894.947643829767,
+    "high_52w": 5458.0,
     "low_52w": 2672.4,
-    "volume": 953300.0,
-    "avg_volume20": 1806503.7
+    "volume": 980505.0,
+    "avg_volume20": 1852216.55
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 3177.6,
-      "ema50": 3504.41
-    },
     {
       "date": "2026-06-17",
       "close": 3248.3,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 2723.0,
       "ema50": 3113.3
+    },
+    {
+      "date": "2026-12-08",
+      "close": 2743.0,
+      "ema50": 3098.78
     }
   ],
   "flags": {
@@ -634,23 +634,25 @@
       "ema20_above_ema50": false,
       "ema50_above_ema200": false,
       "rsi_above_50": false,
-      "macd_bullish": false,
+      "macd_bullish": true,
       "adx_trending_up": false,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 2,723.00 vs EMA20 2,901.34",
-      "ema20_above_ema50": "EMA20 2,901.34 vs EMA50 3,113.30",
-      "ema50_above_ema200": "EMA50 3,113.30 vs EMA200 3,693.80",
-      "rsi_above_50": "RSI(14) 38.22 vs 50",
-      "macd_bullish": "MACD -137.18 vs signal -136.61",
-      "adx_trending_up": "ADX(14) 25.46 vs 20, +DI 22.18 vs -DI 27.16",
-      "price_above_vwap20": "Close 2,723.00 vs 20d VWAP 2,899.41",
-      "price_above_bb_mid": "Close 2,723.00 vs BB mid 2,944.39"
+      "price_above_ema20": "Close 2,743.00 vs EMA20 2,886.26",
+      "ema20_above_ema50": "EMA20 2,886.26 vs EMA50 3,098.78",
+      "ema50_above_ema200": "EMA50 3,098.78 vs EMA200 3,684.34",
+      "rsi_above_50": "RSI(14) 39.40 vs 50",
+      "macd_bullish": "MACD -133.06 vs signal -135.90",
+      "adx_trending_up": "ADX(14) 24.10 vs 20, +DI 22.90 vs -DI 26.00",
+      "price_above_vwap20": "Close 2,743.00 vs 20d VWAP 2,894.95",
+      "price_above_bb_mid": "Close 2,743.00 vs BB mid 2,918.39"
     },
-    "flags_on": [],
-    "flag_count": 0,
+    "flags_on": [
+      "macd_bullish"
+    ],
+    "flag_count": 1,
     "flag_total": 8
   },
   "decision": {
@@ -659,7 +661,7 @@
       "label": "Quiet today",
       "rule": "\u22642/8 flags",
       "reasons": [
-        "0/8 bullish flags"
+        "1/8 bullish flags"
       ]
     },
     "risk": {
@@ -672,12 +674,12 @@
         "near_52w_low": true
       },
       "conditions_detail": {
-        "atr_high": "ATR 127.10 = 4.7% of price",
-        "rsi_extreme": "RSI(14) 38.2",
-        "below_ema200": "Close 2,723.00 vs EMA200 3,693.80",
-        "extended_above_ema20": "Close 2,723.00 vs EMA20 2,901.34 (-6.1%)",
-        "large_day_move": "Day change -0.9%",
-        "near_52w_low": "Close 2,723.00 vs 52w low 2,672.40"
+        "atr_high": "ATR 123.31 = 4.5% of price",
+        "rsi_extreme": "RSI(14) 39.4",
+        "below_ema200": "Close 2,743.00 vs EMA200 3,684.34",
+        "extended_above_ema20": "Close 2,743.00 vs EMA20 2,886.26 (-5.0%)",
+        "large_day_move": "Day change +0.7%",
+        "near_52w_low": "Close 2,743.00 vs 52w low 2,672.40"
       },
       "conditions_on": [
         "atr_high",
@@ -704,5 +706,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-07T23:49:54.592123+00:00"
+  "updated_at": "2026-12-08T21:58:09.722140+00:00"
 }

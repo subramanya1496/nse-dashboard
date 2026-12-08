@@ -3,35 +3,30 @@
   "name": "Zensar Technologies",
   "sector": "IT",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 570.0,
-    "prev_close": 558.45,
-    "change_pct": 2.068224550094002,
-    "ema20": 540.2356214676638,
-    "ema50": 519.7584711713972,
-    "ema200": 536.376167389681,
-    "rsi14": 62.18812659743732,
-    "macd": 9.88392602700901,
-    "macd_signal": 9.182258838703863,
-    "atr14": 19.363921331683933,
-    "adx14": 29.056119376029695,
-    "adx_pos": 31.429337544718866,
-    "adx_neg": 13.59869590999282,
-    "bb_high": 575.8827173905695,
-    "bb_low": 511.2522826094305,
-    "bb_mid": 543.5675,
-    "vwap20": 543.2680830457377,
+    "date": "2026-12-08",
+    "close": 586.05,
+    "prev_close": 570.0,
+    "change_pct": 2.8157894736842026,
+    "ema20": 544.5988956136006,
+    "ema50": 522.3581389685974,
+    "ema200": 536.8704343808284,
+    "rsi14": 65.98598706155556,
+    "macd": 12.37742688522735,
+    "macd_signal": 9.82129244800856,
+    "atr14": 19.634355522277936,
+    "adx14": 30.178139108518092,
+    "adx_pos": 32.63862761304261,
+    "adx_neg": 12.45343728427841,
+    "bb_high": 579.4643122358577,
+    "bb_low": 509.0556877641423,
+    "bb_mid": 544.26,
+    "vwap20": 545.6185477592786,
     "high_52w": 758.9,
     "low_52w": 416.15,
-    "volume": 1125411.0,
-    "avg_volume20": 593570.5
+    "volume": 953005.0,
+    "avg_volume20": 632010.35
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 464.2,
-      "ema50": 510.05
-    },
     {
       "date": "2026-06-17",
       "close": 461.5,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 570.0,
       "ema50": 519.76
+    },
+    {
+      "date": "2026-12-08",
+      "close": 586.05,
+      "ema50": 522.36
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 570.00 vs EMA20 540.24",
-      "ema20_above_ema50": "EMA20 540.24 vs EMA50 519.76",
-      "ema50_above_ema200": "EMA50 519.76 vs EMA200 536.38",
-      "rsi_above_50": "RSI(14) 62.19 vs 50",
-      "macd_bullish": "MACD 9.88 vs signal 9.18",
-      "adx_trending_up": "ADX(14) 29.06 vs 20, +DI 31.43 vs -DI 13.60",
-      "price_above_vwap20": "Close 570.00 vs 20d VWAP 543.27",
-      "price_above_bb_mid": "Close 570.00 vs BB mid 543.57"
+      "price_above_ema20": "Close 586.05 vs EMA20 544.60",
+      "ema20_above_ema50": "EMA20 544.60 vs EMA50 522.36",
+      "ema50_above_ema200": "EMA50 522.36 vs EMA200 536.87",
+      "rsi_above_50": "RSI(14) 65.99 vs 50",
+      "macd_bullish": "MACD 12.38 vs signal 9.82",
+      "adx_trending_up": "ADX(14) 30.18 vs 20, +DI 32.64 vs -DI 12.45",
+      "price_above_vwap20": "Close 586.05 vs 20d VWAP 545.62",
+      "price_above_bb_mid": "Close 586.05 vs BB mid 544.26"
     },
     "flags_on": [
       "price_above_ema20",
@@ -668,7 +668,7 @@
       "rule": "\u22657/8 flags and (breakout or volume \u22651.4\u00d7 20d avg)",
       "reasons": [
         "7/8 bullish flags",
-        "patterns: volume surge"
+        "patterns: breakout, volume surge"
       ]
     },
     "risk": {
@@ -681,12 +681,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 19.36 = 3.4% of price",
-        "rsi_extreme": "RSI(14) 62.2",
-        "below_ema200": "Close 570.00 vs EMA200 536.38",
-        "extended_above_ema20": "Close 570.00 vs EMA20 540.24 (+5.5%)",
-        "large_day_move": "Day change +2.1%",
-        "near_52w_low": "Close 570.00 vs 52w low 416.15"
+        "atr_high": "ATR 19.63 = 3.4% of price",
+        "rsi_extreme": "RSI(14) 66.0",
+        "below_ema200": "Close 586.05 vs EMA200 536.87",
+        "extended_above_ema20": "Close 586.05 vs EMA20 544.60 (+7.6%)",
+        "large_day_move": "Day change +2.8%",
+        "near_52w_low": "Close 586.05 vs 52w low 416.15"
       },
       "conditions_on": [
         "atr_high"
@@ -696,7 +696,7 @@
       "level": "low"
     },
     "patterns": {
-      "breakout": false,
+      "breakout": true,
       "volume_surge": true,
       "silent_accumulation": false,
       "near_buy_zone": false
@@ -711,5 +711,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-07T23:51:58.249773+00:00"
+  "updated_at": "2026-12-08T22:00:13.532832+00:00"
 }

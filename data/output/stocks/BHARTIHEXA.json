@@ -3,35 +3,30 @@
   "name": "Bharti Hexacom",
   "sector": "Telecom",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 1545.8,
-    "prev_close": 1511.5,
-    "change_pct": 2.269268938140917,
-    "ema20": 1580.8310718076445,
-    "ema50": 1587.2663604474842,
-    "ema200": 1585.4432785075874,
-    "rsi14": 43.39038003537919,
-    "macd": -25.639552119400832,
-    "macd_signal": -13.476198025813863,
-    "atr14": 50.946865117620916,
-    "adx14": 20.85577387750615,
-    "adx_pos": 15.969485362635094,
-    "adx_neg": 25.314351631811604,
-    "bb_high": 1726.5632091174077,
-    "bb_low": 1477.1767908825925,
-    "bb_mid": 1601.8700000000001,
-    "vwap20": 1603.7979118281755,
+    "date": "2026-12-08",
+    "close": 1512.7,
+    "prev_close": 1545.8,
+    "change_pct": -2.141286065467713,
+    "ema20": 1574.3423983021546,
+    "ema50": 1584.3421894495436,
+    "ema200": 1584.719464791094,
+    "rsi14": 39.28428448808176,
+    "macd": -27.627861800995333,
+    "macd_signal": -16.30653078085016,
+    "atr14": 50.92208903779085,
+    "adx14": 21.025026203563755,
+    "adx_pos": 14.836022774957843,
+    "adx_neg": 23.81218821089331,
+    "bb_high": 1712.2717534392077,
+    "bb_low": 1471.8282465607922,
+    "bb_mid": 1592.05,
+    "vwap20": 1597.6083089347153,
     "high_52w": 1850.5,
     "low_52w": 1359.2,
-    "volume": 72023.0,
-    "avg_volume20": 156427.9
+    "volume": 237230.0,
+    "avg_volume20": 166983.5
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 1464.4,
-      "ema50": 1521.83
-    },
     {
       "date": "2026-06-17",
       "close": 1462.6,
@@ -626,13 +621,18 @@
       "date": "2026-12-07",
       "close": 1545.8,
       "ema50": 1587.27
+    },
+    {
+      "date": "2026-12-08",
+      "close": 1512.7,
+      "ema50": 1584.34
     }
   ],
   "flags": {
     "flags": {
       "price_above_ema20": false,
       "ema20_above_ema50": false,
-      "ema50_above_ema200": true,
+      "ema50_above_ema200": false,
       "rsi_above_50": false,
       "macd_bullish": false,
       "adx_trending_up": false,
@@ -640,19 +640,17 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,545.80 vs EMA20 1,580.83",
-      "ema20_above_ema50": "EMA20 1,580.83 vs EMA50 1,587.27",
-      "ema50_above_ema200": "EMA50 1,587.27 vs EMA200 1,585.44",
-      "rsi_above_50": "RSI(14) 43.39 vs 50",
-      "macd_bullish": "MACD -25.64 vs signal -13.48",
-      "adx_trending_up": "ADX(14) 20.86 vs 20, +DI 15.97 vs -DI 25.31",
-      "price_above_vwap20": "Close 1,545.80 vs 20d VWAP 1,603.80",
-      "price_above_bb_mid": "Close 1,545.80 vs BB mid 1,601.87"
+      "price_above_ema20": "Close 1,512.70 vs EMA20 1,574.34",
+      "ema20_above_ema50": "EMA20 1,574.34 vs EMA50 1,584.34",
+      "ema50_above_ema200": "EMA50 1,584.34 vs EMA200 1,584.72",
+      "rsi_above_50": "RSI(14) 39.28 vs 50",
+      "macd_bullish": "MACD -27.63 vs signal -16.31",
+      "adx_trending_up": "ADX(14) 21.03 vs 20, +DI 14.84 vs -DI 23.81",
+      "price_above_vwap20": "Close 1,512.70 vs 20d VWAP 1,597.61",
+      "price_above_bb_mid": "Close 1,512.70 vs BB mid 1,592.05"
     },
-    "flags_on": [
-      "ema50_above_ema200"
-    ],
-    "flag_count": 1,
+    "flags_on": [],
+    "flag_count": 0,
     "flag_total": 8
   },
   "decision": {
@@ -661,7 +659,8 @@
       "label": "Quiet today",
       "rule": "\u22642/8 flags",
       "reasons": [
-        "1/8 bullish flags"
+        "0/8 bullish flags",
+        "patterns: volume surge"
       ]
     },
     "risk": {
@@ -674,12 +673,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 50.95 = 3.3% of price",
-        "rsi_extreme": "RSI(14) 43.4",
-        "below_ema200": "Close 1,545.80 vs EMA200 1,585.44",
-        "extended_above_ema20": "Close 1,545.80 vs EMA20 1,580.83 (-2.2%)",
-        "large_day_move": "Day change +2.3%",
-        "near_52w_low": "Close 1,545.80 vs 52w low 1,359.20"
+        "atr_high": "ATR 50.92 = 3.4% of price",
+        "rsi_extreme": "RSI(14) 39.3",
+        "below_ema200": "Close 1,512.70 vs EMA200 1,584.72",
+        "extended_above_ema20": "Close 1,512.70 vs EMA20 1,574.34 (-3.9%)",
+        "large_day_move": "Day change -2.1%",
+        "near_52w_low": "Close 1,512.70 vs 52w low 1,359.20"
       },
       "conditions_on": [
         "atr_high",
@@ -691,12 +690,12 @@
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": false,
+      "volume_surge": true,
       "silent_accumulation": false,
       "near_buy_zone": false
     },
     "trend": {
-      "daily": "neutral",
+      "daily": "bearish",
       "weekly": "bearish",
       "intraday": null
     }
@@ -705,5 +704,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-07T23:48:05.517979+00:00"
+  "updated_at": "2026-12-08T21:56:21.691773+00:00"
 }

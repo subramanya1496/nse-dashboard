@@ -3,35 +3,30 @@
   "name": "Wipro",
   "sector": "IT",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 200.9,
-    "prev_close": 195.49,
-    "change_pct": 2.7674049823520366,
-    "ema20": 192.42407307610645,
-    "ema50": 187.23037855034787,
-    "ema200": 193.3979787717241,
-    "rsi14": 62.5604343243115,
-    "macd": 2.5160004883556724,
-    "macd_signal": 2.364378032184014,
-    "atr14": 5.262207617941267,
-    "adx14": 23.887411384987832,
-    "adx_pos": 29.0014275879809,
-    "adx_neg": 15.216672826845794,
-    "bb_high": 202.32102072069628,
-    "bb_low": 183.45097927930377,
-    "bb_mid": 192.88600000000002,
-    "vwap20": 193.14382283511836,
+    "date": "2026-12-08",
+    "close": 202.36,
+    "prev_close": 200.9,
+    "change_pct": 0.7267297162767585,
+    "ema20": 193.37035183076298,
+    "ema50": 187.82369703856952,
+    "ema200": 193.487153112304,
+    "rsi14": 63.90633753455817,
+    "macd": 3.014122907273048,
+    "macd_signal": 2.494327007201821,
+    "atr14": 5.338478502374032,
+    "adx14": 24.587969164509307,
+    "adx_pos": 28.08384355831459,
+    "adx_neg": 13.927895523541148,
+    "bb_high": 203.2452455250129,
+    "bb_low": 183.00775447498714,
+    "bb_mid": 193.12650000000002,
+    "vwap20": 193.52333086925097,
     "high_52w": 273.1,
     "low_52w": 156.79,
-    "volume": 21456416.0,
-    "avg_volume20": 11555541.45
+    "volume": 12656209.0,
+    "avg_volume20": 12146238.95
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 182.67,
-      "ema50": 197.12
-    },
     {
       "date": "2026-06-17",
       "close": 184.47,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 200.9,
       "ema50": 187.23
+    },
+    {
+      "date": "2026-12-08",
+      "close": 202.36,
+      "ema50": 187.82
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 200.90 vs EMA20 192.42",
-      "ema20_above_ema50": "EMA20 192.42 vs EMA50 187.23",
-      "ema50_above_ema200": "EMA50 187.23 vs EMA200 193.40",
-      "rsi_above_50": "RSI(14) 62.56 vs 50",
-      "macd_bullish": "MACD 2.52 vs signal 2.36",
-      "adx_trending_up": "ADX(14) 23.89 vs 20, +DI 29.00 vs -DI 15.22",
-      "price_above_vwap20": "Close 200.90 vs 20d VWAP 193.14",
-      "price_above_bb_mid": "Close 200.90 vs BB mid 192.89"
+      "price_above_ema20": "Close 202.36 vs EMA20 193.37",
+      "ema20_above_ema50": "EMA20 193.37 vs EMA50 187.82",
+      "ema50_above_ema200": "EMA50 187.82 vs EMA200 193.49",
+      "rsi_above_50": "RSI(14) 63.91 vs 50",
+      "macd_bullish": "MACD 3.01 vs signal 2.49",
+      "adx_trending_up": "ADX(14) 24.59 vs 20, +DI 28.08 vs -DI 13.93",
+      "price_above_vwap20": "Close 202.36 vs 20d VWAP 193.52",
+      "price_above_bb_mid": "Close 202.36 vs BB mid 193.13"
     },
     "flags_on": [
       "price_above_ema20",
@@ -663,12 +663,11 @@
   },
   "decision": {
     "attention": {
-      "tier": 5,
-      "label": "Immediate attention",
-      "rule": "\u22657/8 flags and (breakout or volume \u22651.4\u00d7 20d avg)",
+      "tier": 3,
+      "label": "Potential setup",
+      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "7/8 bullish flags",
-        "patterns: volume surge"
+        "7/8 bullish flags"
       ]
     },
     "risk": {
@@ -681,12 +680,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 5.26 = 2.6% of price",
-        "rsi_extreme": "RSI(14) 62.6",
-        "below_ema200": "Close 200.90 vs EMA200 193.40",
-        "extended_above_ema20": "Close 200.90 vs EMA20 192.42 (+4.4%)",
-        "large_day_move": "Day change +2.8%",
-        "near_52w_low": "Close 200.90 vs 52w low 156.79"
+        "atr_high": "ATR 5.34 = 2.6% of price",
+        "rsi_extreme": "RSI(14) 63.9",
+        "below_ema200": "Close 202.36 vs EMA200 193.49",
+        "extended_above_ema20": "Close 202.36 vs EMA20 193.37 (+4.6%)",
+        "large_day_move": "Day change +0.7%",
+        "near_52w_low": "Close 202.36 vs 52w low 156.79"
       },
       "conditions_on": [
         "atr_high"
@@ -697,7 +696,7 @@
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": true,
+      "volume_surge": false,
       "silent_accumulation": false,
       "near_buy_zone": false
     },
@@ -711,5 +710,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-07T23:51:57.478143+00:00"
+  "updated_at": "2026-12-08T22:00:12.776661+00:00"
 }

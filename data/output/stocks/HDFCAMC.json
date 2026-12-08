@@ -3,35 +3,30 @@
   "name": "HDFC Asset Management Company",
   "sector": "Capital Markets",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 2630.0,
-    "prev_close": 2612.0,
-    "change_pct": 0.6891271056661562,
-    "ema20": 2617.1395475496834,
-    "ema50": 2547.637562215306,
-    "ema200": 2567.770329903622,
-    "rsi14": 53.82281568593687,
-    "macd": 37.40142588924664,
-    "macd_signal": 55.6798906558185,
-    "atr14": 72.88766941710337,
-    "adx14": 26.02854731547372,
-    "adx_pos": 22.723986257011415,
-    "adx_neg": 16.535765987188764,
-    "bb_high": 2743.9127426755626,
-    "bb_low": 2579.7272573244377,
-    "bb_mid": 2661.82,
-    "vwap20": 2670.538945478685,
+    "date": "2026-12-08",
+    "close": 2611.4,
+    "prev_close": 2630.0,
+    "change_pct": -0.707224334600757,
+    "ema20": 2616.5929239735233,
+    "ema50": 2550.1380499715688,
+    "ema200": 2568.2044559742326,
+    "rsi14": 51.722406215051436,
+    "macd": 32.71167702866569,
+    "macd_signal": 51.08624793038794,
+    "atr14": 70.38140731588167,
+    "adx14": 25.367156148231267,
+    "adx_pos": 22.308934798608508,
+    "adx_neg": 15.901414247605421,
+    "bb_high": 2744.905149943708,
+    "bb_low": 2575.674850056292,
+    "bb_mid": 2660.29,
+    "vwap20": 2669.018939999836,
     "high_52w": 2901.5,
     "low_52w": 2205.6,
-    "volume": 380073.0,
-    "avg_volume20": 712073.8
+    "volume": 526005.0,
+    "avg_volume20": 731948.0
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 2658.6,
-      "ema50": 2610.46
-    },
     {
       "date": "2026-06-17",
       "close": 2711.1,
@@ -626,11 +621,16 @@
       "date": "2026-12-07",
       "close": 2630.0,
       "ema50": 2547.64
+    },
+    {
+      "date": "2026-12-08",
+      "close": 2611.4,
+      "ema50": 2550.14
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": false,
       "rsi_above_50": true,
@@ -640,22 +640,21 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 2,630.00 vs EMA20 2,617.14",
-      "ema20_above_ema50": "EMA20 2,617.14 vs EMA50 2,547.64",
-      "ema50_above_ema200": "EMA50 2,547.64 vs EMA200 2,567.77",
-      "rsi_above_50": "RSI(14) 53.82 vs 50",
-      "macd_bullish": "MACD 37.40 vs signal 55.68",
-      "adx_trending_up": "ADX(14) 26.03 vs 20, +DI 22.72 vs -DI 16.54",
-      "price_above_vwap20": "Close 2,630.00 vs 20d VWAP 2,670.54",
-      "price_above_bb_mid": "Close 2,630.00 vs BB mid 2,661.82"
+      "price_above_ema20": "Close 2,611.40 vs EMA20 2,616.59",
+      "ema20_above_ema50": "EMA20 2,616.59 vs EMA50 2,550.14",
+      "ema50_above_ema200": "EMA50 2,550.14 vs EMA200 2,568.20",
+      "rsi_above_50": "RSI(14) 51.72 vs 50",
+      "macd_bullish": "MACD 32.71 vs signal 51.09",
+      "adx_trending_up": "ADX(14) 25.37 vs 20, +DI 22.31 vs -DI 15.90",
+      "price_above_vwap20": "Close 2,611.40 vs 20d VWAP 2,669.02",
+      "price_above_bb_mid": "Close 2,611.40 vs BB mid 2,660.29"
     },
     "flags_on": [
-      "price_above_ema20",
       "ema20_above_ema50",
       "rsi_above_50",
       "adx_trending_up"
     ],
-    "flag_count": 4,
+    "flag_count": 3,
     "flag_total": 8
   },
   "decision": {
@@ -664,7 +663,7 @@
       "label": "Monitor",
       "rule": "3\u20134/8 flags",
       "reasons": [
-        "4/8 bullish flags"
+        "3/8 bullish flags"
       ]
     },
     "risk": {
@@ -677,12 +676,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 72.89 = 2.8% of price",
-        "rsi_extreme": "RSI(14) 53.8",
-        "below_ema200": "Close 2,630.00 vs EMA200 2,567.77",
-        "extended_above_ema20": "Close 2,630.00 vs EMA20 2,617.14 (+0.5%)",
-        "large_day_move": "Day change +0.7%",
-        "near_52w_low": "Close 2,630.00 vs 52w low 2,205.60"
+        "atr_high": "ATR 70.38 = 2.7% of price",
+        "rsi_extreme": "RSI(14) 51.7",
+        "below_ema200": "Close 2,611.40 vs EMA200 2,568.20",
+        "extended_above_ema20": "Close 2,611.40 vs EMA20 2,616.59 (-0.2%)",
+        "large_day_move": "Day change -0.7%",
+        "near_52w_low": "Close 2,611.40 vs 52w low 2,205.60"
       },
       "conditions_on": [
         "atr_high"
@@ -707,5 +706,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-07T23:49:03.199914+00:00"
+  "updated_at": "2026-12-08T21:57:19.266230+00:00"
 }

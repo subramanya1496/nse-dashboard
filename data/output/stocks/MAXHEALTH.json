@@ -3,35 +3,30 @@
   "name": "Max Healthcare Institute",
   "sector": "Healthcare",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 1088.7,
-    "prev_close": 1087.8,
-    "change_pct": 0.08273579702151967,
-    "ema20": 1033.1970824914547,
-    "ema50": 991.8153054561777,
-    "ema200": 1016.5788483134525,
-    "rsi14": 65.95453110434096,
-    "macd": 42.42224849073136,
-    "macd_signal": 40.30120230481281,
-    "atr14": 31.553546670293457,
-    "adx14": 39.461246524294395,
-    "adx_pos": 37.670510944125404,
-    "adx_neg": 17.332345871182074,
-    "bb_high": 1153.0314250850865,
-    "bb_low": 906.5885749149135,
-    "bb_mid": 1029.81,
-    "vwap20": 1039.6680538874887,
+    "date": "2026-12-08",
+    "close": 1072.2,
+    "prev_close": 1088.7,
+    "change_pct": -1.5155690272802425,
+    "ema20": 1036.9116460636972,
+    "ema50": 994.9676464186806,
+    "ema200": 1017.132292608841,
+    "rsi14": 61.52440503297622,
+    "macd": 40.24315937329868,
+    "macd_signal": 40.28959371850999,
+    "atr14": 31.421150479558214,
+    "adx14": 39.03443442903985,
+    "adx_pos": 35.127150914445004,
+    "adx_neg": 17.503361996300903,
+    "bb_high": 1151.8974124120225,
+    "bb_low": 922.3425875879774,
+    "bb_mid": 1037.12,
+    "vwap20": 1040.7308613990072,
     "high_52w": 1167.9,
     "low_52w": 797.0,
-    "volume": 1201549.0,
-    "avg_volume20": 3265464.85
+    "volume": 1825083.0,
+    "avg_volume20": 3351778.3
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 1024.1,
-      "ema50": 1007.47
-    },
     {
       "date": "2026-06-17",
       "close": 1026.15,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 1088.7,
       "ema50": 991.82
+    },
+    {
+      "date": "2026-12-08",
+      "close": 1072.2,
+      "ema50": 994.97
     }
   ],
   "flags": {
@@ -634,31 +634,30 @@
       "ema20_above_ema50": true,
       "ema50_above_ema200": false,
       "rsi_above_50": true,
-      "macd_bullish": true,
+      "macd_bullish": false,
       "adx_trending_up": true,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,088.70 vs EMA20 1,033.20",
-      "ema20_above_ema50": "EMA20 1,033.20 vs EMA50 991.82",
-      "ema50_above_ema200": "EMA50 991.82 vs EMA200 1,016.58",
-      "rsi_above_50": "RSI(14) 65.95 vs 50",
-      "macd_bullish": "MACD 42.42 vs signal 40.30",
-      "adx_trending_up": "ADX(14) 39.46 vs 20, +DI 37.67 vs -DI 17.33",
-      "price_above_vwap20": "Close 1,088.70 vs 20d VWAP 1,039.67",
-      "price_above_bb_mid": "Close 1,088.70 vs BB mid 1,029.81"
+      "price_above_ema20": "Close 1,072.20 vs EMA20 1,036.91",
+      "ema20_above_ema50": "EMA20 1,036.91 vs EMA50 994.97",
+      "ema50_above_ema200": "EMA50 994.97 vs EMA200 1,017.13",
+      "rsi_above_50": "RSI(14) 61.52 vs 50",
+      "macd_bullish": "MACD 40.24 vs signal 40.29",
+      "adx_trending_up": "ADX(14) 39.03 vs 20, +DI 35.13 vs -DI 17.50",
+      "price_above_vwap20": "Close 1,072.20 vs 20d VWAP 1,040.73",
+      "price_above_bb_mid": "Close 1,072.20 vs BB mid 1,037.12"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "rsi_above_50",
-      "macd_bullish",
       "adx_trending_up",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 7,
+    "flag_count": 6,
     "flag_total": 8
   },
   "decision": {
@@ -667,7 +666,7 @@
       "label": "Potential setup",
       "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "7/8 bullish flags"
+        "6/8 bullish flags"
       ]
     },
     "risk": {
@@ -680,12 +679,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 31.55 = 2.9% of price",
-        "rsi_extreme": "RSI(14) 66.0",
-        "below_ema200": "Close 1,088.70 vs EMA200 1,016.58",
-        "extended_above_ema20": "Close 1,088.70 vs EMA20 1,033.20 (+5.4%)",
-        "large_day_move": "Day change +0.1%",
-        "near_52w_low": "Close 1,088.70 vs 52w low 797.00"
+        "atr_high": "ATR 31.42 = 2.9% of price",
+        "rsi_extreme": "RSI(14) 61.5",
+        "below_ema200": "Close 1,072.20 vs EMA200 1,017.13",
+        "extended_above_ema20": "Close 1,072.20 vs EMA20 1,036.91 (+3.4%)",
+        "large_day_move": "Day change -1.5%",
+        "near_52w_low": "Close 1,072.20 vs 52w low 797.00"
       },
       "conditions_on": [
         "atr_high"
@@ -710,5 +709,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-07T23:50:05.829886+00:00"
+  "updated_at": "2026-12-08T21:58:20.564918+00:00"
 }

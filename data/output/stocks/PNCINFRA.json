@@ -3,35 +3,30 @@
   "name": "PNC Infratech",
   "sector": "Infrastructure",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 113.63,
-    "prev_close": 114.88,
-    "change_pct": -1.0880919220055711,
-    "ema20": 124.28271448083068,
-    "ema50": 136.87576696015986,
-    "ema200": 185.70956083203725,
-    "rsi14": 26.756936279019456,
-    "macd": -5.331720053216799,
-    "macd_signal": -4.4407422030790356,
-    "atr14": 5.124540652108396,
-    "adx14": 22.1281532383485,
-    "adx_pos": 17.82808810177081,
-    "adx_neg": 29.839061847420073,
-    "bb_high": 137.66270293472803,
-    "bb_low": 113.96029706527196,
-    "bb_mid": 125.8115,
-    "vwap20": 124.64978812519027,
+    "date": "2026-12-08",
+    "close": 118.06,
+    "prev_close": 113.63,
+    "change_pct": 3.8986183226260733,
+    "ema20": 123.69007500646585,
+    "ema50": 136.13789374603596,
+    "ema200": 185.03643087350954,
+    "rsi14": 36.6370176641527,
+    "macd": -5.181580434508604,
+    "macd_signal": -4.588909849364949,
+    "atr14": 5.277787748386368,
+    "adx14": 22.32772938181777,
+    "adx_pos": 16.168705064503285,
+    "adx_neg": 26.9031729327419,
+    "bb_high": 137.0900793225473,
+    "bb_low": 113.15292067745271,
+    "bb_mid": 125.1215,
+    "vwap20": 123.46937117367482,
     "high_52w": 262.22,
     "low_52w": 113.26,
-    "volume": 1199513.0,
-    "avg_volume20": 1096426.55
+    "volume": 4246777.0,
+    "avg_volume20": 1304659.65
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 207.14,
-      "ema50": 208.32
-    },
     {
       "date": "2026-06-17",
       "close": 213.14,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 113.63,
       "ema50": 136.88
+    },
+    {
+      "date": "2026-12-08",
+      "close": 118.06,
+      "ema50": 136.14
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 113.63 vs EMA20 124.28",
-      "ema20_above_ema50": "EMA20 124.28 vs EMA50 136.88",
-      "ema50_above_ema200": "EMA50 136.88 vs EMA200 185.71",
-      "rsi_above_50": "RSI(14) 26.76 vs 50",
-      "macd_bullish": "MACD -5.33 vs signal -4.44",
-      "adx_trending_up": "ADX(14) 22.13 vs 20, +DI 17.83 vs -DI 29.84",
-      "price_above_vwap20": "Close 113.63 vs 20d VWAP 124.65",
-      "price_above_bb_mid": "Close 113.63 vs BB mid 125.81"
+      "price_above_ema20": "Close 118.06 vs EMA20 123.69",
+      "ema20_above_ema50": "EMA20 123.69 vs EMA50 136.14",
+      "ema50_above_ema200": "EMA50 136.14 vs EMA200 185.04",
+      "rsi_above_50": "RSI(14) 36.64 vs 50",
+      "macd_bullish": "MACD -5.18 vs signal -4.59",
+      "adx_trending_up": "ADX(14) 22.33 vs 20, +DI 16.17 vs -DI 26.90",
+      "price_above_vwap20": "Close 118.06 vs 20d VWAP 123.47",
+      "price_above_bb_mid": "Close 118.06 vs BB mid 125.12"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -659,7 +659,8 @@
       "label": "Quiet today",
       "rule": "\u22642/8 flags",
       "reasons": [
-        "0/8 bullish flags"
+        "0/8 bullish flags",
+        "patterns: volume surge"
       ]
     },
     "risk": {
@@ -672,12 +673,12 @@
         "near_52w_low": true
       },
       "conditions_detail": {
-        "atr_high": "ATR 5.12 = 4.5% of price",
-        "rsi_extreme": "RSI(14) 26.8",
-        "below_ema200": "Close 113.63 vs EMA200 185.71",
-        "extended_above_ema20": "Close 113.63 vs EMA20 124.28 (-8.6%)",
-        "large_day_move": "Day change -1.1%",
-        "near_52w_low": "Close 113.63 vs 52w low 113.26"
+        "atr_high": "ATR 5.28 = 4.5% of price",
+        "rsi_extreme": "RSI(14) 36.6",
+        "below_ema200": "Close 118.06 vs EMA200 185.04",
+        "extended_above_ema20": "Close 118.06 vs EMA20 123.69 (-4.6%)",
+        "large_day_move": "Day change +3.9%",
+        "near_52w_low": "Close 118.06 vs 52w low 113.26"
       },
       "conditions_on": [
         "atr_high",
@@ -690,7 +691,7 @@
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": false,
+      "volume_surge": true,
       "silent_accumulation": false,
       "near_buy_zone": false
     },
@@ -704,5 +705,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-07T23:50:54.315436+00:00"
+  "updated_at": "2026-12-08T21:59:09.380514+00:00"
 }
