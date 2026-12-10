@@ -3,40 +3,30 @@
   "name": "Indian Railway Finance Corporation",
   "sector": "NBFC",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 80.0,
-    "prev_close": 79.57,
-    "change_pct": 0.540404675128826,
-    "ema20": 80.95388135455443,
-    "ema50": 80.87690028785815,
-    "ema200": 90.95703279238944,
-    "rsi14": 47.28257693565601,
-    "macd": 0.18921106115085706,
-    "macd_signal": 0.6518015293230691,
-    "atr14": 2.129547178587296,
-    "adx14": 19.05176584252724,
-    "adx_pos": 20.12206963061333,
-    "adx_neg": 22.812547971149755,
-    "bb_high": 85.95086070981385,
-    "bb_low": 78.42713929018613,
-    "bb_mid": 82.189,
-    "vwap20": 83.6407928309094,
+    "date": "2026-12-09",
+    "close": 79.6,
+    "prev_close": 79.95,
+    "change_pct": -0.4377736085053265,
+    "ema20": 80.73843802493012,
+    "ema50": 80.79190803952696,
+    "ema200": 90.79023203774452,
+    "rsi14": 45.9198138183206,
+    "macd": -0.013137818787157585,
+    "macd_signal": 0.42924481490029687,
+    "atr14": 2.0614462917044203,
+    "adx14": 16.639727895271157,
+    "adx_pos": 21.549170087764328,
+    "adx_neg": 20.319811275137063,
+    "bb_high": 85.88213047156991,
+    "bb_low": 78.0718695284301,
+    "bb_mid": 81.977,
+    "vwap20": 83.58573058975963,
     "high_52w": 137.17,
     "low_52w": 73.05,
-    "volume": 5098662.0,
-    "avg_volume20": 14572469.4
+    "volume": 7741025.0,
+    "avg_volume20": 14106810.1
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 97.63,
-      "ema50": 99.46
-    },
-    {
-      "date": "2026-06-17",
-      "close": 100.44,
-      "ema50": 99.5
-    },
     {
       "date": "2026-06-18",
       "close": 100.13,
@@ -240,7 +230,7 @@
     {
       "date": "2026-08-14",
       "close": 87.57,
-      "ema50": 91.25
+      "ema50": 91.26
     },
     {
       "date": "2026-08-17",
@@ -626,12 +616,22 @@
       "date": "2026-12-07",
       "close": 80.0,
       "ema50": 80.88
+    },
+    {
+      "date": "2026-12-08",
+      "close": 79.95,
+      "ema50": 80.84
+    },
+    {
+      "date": "2026-12-09",
+      "close": 79.6,
+      "ema50": 80.79
     }
   ],
   "flags": {
     "flags": {
       "price_above_ema20": false,
-      "ema20_above_ema50": true,
+      "ema20_above_ema50": false,
       "ema50_above_ema200": false,
       "rsi_above_50": false,
       "macd_bullish": false,
@@ -640,19 +640,17 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 80.00 vs EMA20 80.95",
-      "ema20_above_ema50": "EMA20 80.95 vs EMA50 80.88",
-      "ema50_above_ema200": "EMA50 80.88 vs EMA200 90.96",
-      "rsi_above_50": "RSI(14) 47.28 vs 50",
-      "macd_bullish": "MACD 0.19 vs signal 0.65",
-      "adx_trending_up": "ADX(14) 19.05 vs 20, +DI 20.12 vs -DI 22.81",
-      "price_above_vwap20": "Close 80.00 vs 20d VWAP 83.64",
-      "price_above_bb_mid": "Close 80.00 vs BB mid 82.19"
+      "price_above_ema20": "Close 79.60 vs EMA20 80.74",
+      "ema20_above_ema50": "EMA20 80.74 vs EMA50 80.79",
+      "ema50_above_ema200": "EMA50 80.79 vs EMA200 90.79",
+      "rsi_above_50": "RSI(14) 45.92 vs 50",
+      "macd_bullish": "MACD -0.01 vs signal 0.43",
+      "adx_trending_up": "ADX(14) 16.64 vs 20, +DI 21.55 vs -DI 20.32",
+      "price_above_vwap20": "Close 79.60 vs 20d VWAP 83.59",
+      "price_above_bb_mid": "Close 79.60 vs BB mid 81.98"
     },
-    "flags_on": [
-      "ema20_above_ema50"
-    ],
-    "flag_count": 1,
+    "flags_on": [],
+    "flag_count": 0,
     "flag_total": 8
   },
   "decision": {
@@ -661,7 +659,7 @@
       "label": "Quiet today",
       "rule": "\u22642/8 flags",
       "reasons": [
-        "1/8 bullish flags"
+        "0/8 bullish flags"
       ]
     },
     "risk": {
@@ -674,12 +672,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 2.13 = 2.7% of price",
-        "rsi_extreme": "RSI(14) 47.3",
-        "below_ema200": "Close 80.00 vs EMA200 90.96",
-        "extended_above_ema20": "Close 80.00 vs EMA20 80.95 (-1.2%)",
-        "large_day_move": "Day change +0.5%",
-        "near_52w_low": "Close 80.00 vs 52w low 73.05"
+        "atr_high": "ATR 2.06 = 2.6% of price",
+        "rsi_extreme": "RSI(14) 45.9",
+        "below_ema200": "Close 79.60 vs EMA200 90.79",
+        "extended_above_ema20": "Close 79.60 vs EMA20 80.74 (-1.4%)",
+        "large_day_move": "Day change -0.4%",
+        "near_52w_low": "Close 79.60 vs 52w low 73.05"
       },
       "conditions_on": [
         "atr_high",
@@ -705,5 +703,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-07T23:49:50.600834+00:00"
+  "updated_at": "2026-12-10T00:54:02.658355+00:00"
 }

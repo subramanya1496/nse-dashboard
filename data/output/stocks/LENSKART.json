@@ -3,35 +3,30 @@
   "name": "Lenskart Solutions",
   "sector": "New Age Tech",
   "indicators": {
-    "date": "2026-12-08",
-    "close": 721.3,
-    "prev_close": 719.6,
-    "change_pct": 0.2362423568649155,
-    "ema20": 717.9935577390263,
-    "ema50": 696.6685433693111,
-    "ema200": 601.0001940912647,
-    "rsi14": 53.79135989441029,
-    "macd": 7.191971186892715,
-    "macd_signal": 10.43925013550837,
-    "atr14": 21.885729993310566,
-    "adx14": 16.52270160523066,
-    "adx_pos": 19.61835153878687,
-    "adx_neg": 20.164359097717618,
-    "bb_high": 743.7388978008215,
-    "bb_low": 707.7211021991783,
-    "bb_mid": 725.7299999999999,
-    "vwap20": 728.9334491545067,
+    "date": "2026-12-09",
+    "close": 715.65,
+    "prev_close": 721.3,
+    "change_pct": -0.783307916262301,
+    "ema20": 717.7703617638809,
+    "ema50": 697.4129142175734,
+    "ema200": 602.1409881799088,
+    "rsi14": 51.000966067244256,
+    "macd": 6.205193245641908,
+    "macd_signal": 9.592438757535078,
+    "atr14": 21.16174927950267,
+    "adx14": 15.440542526292067,
+    "adx_pos": 18.840277761405844,
+    "adx_neg": 19.364630383477298,
+    "bb_high": 743.8737970851914,
+    "bb_low": 707.2712029148086,
+    "bb_mid": 725.5725,
+    "vwap20": 728.8682418082049,
     "high_52w": 762.75,
     "low_52w": 402.0,
-    "volume": 2076218.0,
-    "avg_volume20": 6088171.5
+    "volume": 3539714.0,
+    "avg_volume20": 6074703.3
   },
   "price_history": [
-    {
-      "date": "2026-06-17",
-      "close": 503.65,
-      "ema50": 503.97
-    },
     {
       "date": "2026-06-18",
       "close": 505.05,
@@ -626,11 +621,16 @@
       "date": "2026-12-08",
       "close": 721.3,
       "ema50": 696.67
+    },
+    {
+      "date": "2026-12-09",
+      "close": 715.65,
+      "ema50": 697.41
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
       "rsi_above_50": true,
@@ -640,31 +640,30 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 721.30 vs EMA20 717.99",
-      "ema20_above_ema50": "EMA20 717.99 vs EMA50 696.67",
-      "ema50_above_ema200": "EMA50 696.67 vs EMA200 601.00",
-      "rsi_above_50": "RSI(14) 53.79 vs 50",
-      "macd_bullish": "MACD 7.19 vs signal 10.44",
-      "adx_trending_up": "ADX(14) 16.52 vs 20, +DI 19.62 vs -DI 20.16",
-      "price_above_vwap20": "Close 721.30 vs 20d VWAP 728.93",
-      "price_above_bb_mid": "Close 721.30 vs BB mid 725.73"
+      "price_above_ema20": "Close 715.65 vs EMA20 717.77",
+      "ema20_above_ema50": "EMA20 717.77 vs EMA50 697.41",
+      "ema50_above_ema200": "EMA50 697.41 vs EMA200 602.14",
+      "rsi_above_50": "RSI(14) 51.00 vs 50",
+      "macd_bullish": "MACD 6.21 vs signal 9.59",
+      "adx_trending_up": "ADX(14) 15.44 vs 20, +DI 18.84 vs -DI 19.36",
+      "price_above_vwap20": "Close 715.65 vs 20d VWAP 728.87",
+      "price_above_bb_mid": "Close 715.65 vs BB mid 725.57"
     },
     "flags_on": [
-      "price_above_ema20",
       "ema20_above_ema50",
       "ema50_above_ema200",
       "rsi_above_50"
     ],
-    "flag_count": 4,
+    "flag_count": 3,
     "flag_total": 8
   },
   "decision": {
     "attention": {
-      "tier": 3,
-      "label": "Potential setup",
-      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
+      "tier": 2,
+      "label": "Monitor",
+      "rule": "3\u20134/8 flags",
       "reasons": [
-        "4/8 bullish flags",
+        "3/8 bullish flags",
         "patterns: near buy zone"
       ]
     },
@@ -678,12 +677,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 21.89 = 3.0% of price",
-        "rsi_extreme": "RSI(14) 53.8",
-        "below_ema200": "Close 721.30 vs EMA200 601.00",
-        "extended_above_ema20": "Close 721.30 vs EMA20 717.99 (+0.5%)",
-        "large_day_move": "Day change +0.2%",
-        "near_52w_low": "Close 721.30 vs 52w low 402.00"
+        "atr_high": "ATR 21.16 = 3.0% of price",
+        "rsi_extreme": "RSI(14) 51.0",
+        "below_ema200": "Close 715.65 vs EMA200 602.14",
+        "extended_above_ema20": "Close 715.65 vs EMA20 717.77 (-0.3%)",
+        "large_day_move": "Day change -0.8%",
+        "near_52w_low": "Close 715.65 vs 52w low 402.00"
       },
       "conditions_on": [
         "atr_high"
@@ -708,5 +707,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-08T21:58:13.301686+00:00"
+  "updated_at": "2026-12-10T00:54:14.389255+00:00"
 }
