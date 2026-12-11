@@ -3,35 +3,30 @@
   "name": "United Breweries",
   "sector": "FMCG",
   "indicators": {
-    "date": "2026-12-09",
-    "close": 1273.5,
-    "prev_close": 1278.1,
-    "change_pct": -0.3599092402785314,
-    "ema20": 1256.3497178932164,
-    "ema50": 1243.9726452947332,
-    "ema200": 1357.0952293785333,
-    "rsi14": 59.36309928862656,
-    "macd": 18.29993552185033,
-    "macd_signal": 18.004205482790287,
-    "atr14": 31.300116114958843,
-    "adx14": 37.78449118342629,
-    "adx_pos": 23.56300510418988,
-    "adx_neg": 13.114762235927484,
-    "bb_high": 1312.143108241422,
-    "bb_low": 1197.066891758578,
-    "bb_mid": 1254.605,
-    "vwap20": 1254.780825663853,
+    "date": "2026-12-10",
+    "close": 1302.1,
+    "prev_close": 1273.5,
+    "change_pct": 2.245779348252839,
+    "ema20": 1260.706887617672,
+    "ema50": 1246.252149400822,
+    "ema200": 1356.5480131658117,
+    "rsi14": 66.61748050301756,
+    "macd": 19.663126769448127,
+    "macd_signal": 18.335989740121857,
+    "atr14": 32.85725067756279,
+    "adx14": 37.95144192575873,
+    "adx_pos": 27.147350796610414,
+    "adx_neg": 11.600867476601204,
+    "bb_high": 1317.5680435933973,
+    "bb_low": 1199.7519564066029,
+    "bb_mid": 1258.66,
+    "vwap20": 1259.6682661386901,
     "high_52w": 1779.1,
     "low_52w": 1128.6,
-    "volume": 239256.0,
-    "avg_volume20": 124557.55
+    "volume": 292189.0,
+    "avg_volume20": 134576.7
   },
   "price_history": [
-    {
-      "date": "2026-06-18",
-      "close": 1341.3,
-      "ema50": 1397.11
-    },
     {
       "date": "2026-06-19",
       "close": 1341.9,
@@ -626,6 +621,11 @@
       "date": "2026-12-09",
       "close": 1273.5,
       "ema50": 1243.97
+    },
+    {
+      "date": "2026-12-10",
+      "close": 1302.1,
+      "ema50": 1246.25
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,273.50 vs EMA20 1,256.35",
-      "ema20_above_ema50": "EMA20 1,256.35 vs EMA50 1,243.97",
-      "ema50_above_ema200": "EMA50 1,243.97 vs EMA200 1,357.10",
-      "rsi_above_50": "RSI(14) 59.36 vs 50",
-      "macd_bullish": "MACD 18.30 vs signal 18.00",
-      "adx_trending_up": "ADX(14) 37.78 vs 20, +DI 23.56 vs -DI 13.11",
-      "price_above_vwap20": "Close 1,273.50 vs 20d VWAP 1,254.78",
-      "price_above_bb_mid": "Close 1,273.50 vs BB mid 1,254.61"
+      "price_above_ema20": "Close 1,302.10 vs EMA20 1,260.71",
+      "ema20_above_ema50": "EMA20 1,260.71 vs EMA50 1,246.25",
+      "ema50_above_ema200": "EMA50 1,246.25 vs EMA200 1,356.55",
+      "rsi_above_50": "RSI(14) 66.62 vs 50",
+      "macd_bullish": "MACD 19.66 vs signal 18.34",
+      "adx_trending_up": "ADX(14) 37.95 vs 20, +DI 27.15 vs -DI 11.60",
+      "price_above_vwap20": "Close 1,302.10 vs 20d VWAP 1,259.67",
+      "price_above_bb_mid": "Close 1,302.10 vs BB mid 1,258.66"
     },
     "flags_on": [
       "price_above_ema20",
@@ -668,12 +668,12 @@
       "rule": "\u22657/8 flags and (breakout or volume \u22651.4\u00d7 20d avg)",
       "reasons": [
         "7/8 bullish flags",
-        "patterns: volume surge, silent accumulation"
+        "patterns: volume surge"
       ]
     },
     "risk": {
       "conditions": {
-        "atr_high": false,
+        "atr_high": true,
         "rsi_extreme": false,
         "below_ema200": true,
         "extended_above_ema20": false,
@@ -681,24 +681,25 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 31.30 = 2.5% of price",
-        "rsi_extreme": "RSI(14) 59.4",
-        "below_ema200": "Close 1,273.50 vs EMA200 1,357.10",
-        "extended_above_ema20": "Close 1,273.50 vs EMA20 1,256.35 (+1.4%)",
-        "large_day_move": "Day change -0.4%",
-        "near_52w_low": "Close 1,273.50 vs 52w low 1,128.60"
+        "atr_high": "ATR 32.86 = 2.5% of price",
+        "rsi_extreme": "RSI(14) 66.6",
+        "below_ema200": "Close 1,302.10 vs EMA200 1,356.55",
+        "extended_above_ema20": "Close 1,302.10 vs EMA20 1,260.71 (+3.3%)",
+        "large_day_move": "Day change +2.2%",
+        "near_52w_low": "Close 1,302.10 vs 52w low 1,128.60"
       },
       "conditions_on": [
+        "atr_high",
         "below_ema200"
       ],
-      "condition_count": 1,
+      "condition_count": 2,
       "condition_total": 6,
-      "level": "low"
+      "level": "elevated"
     },
     "patterns": {
       "breakout": false,
       "volume_surge": true,
-      "silent_accumulation": true,
+      "silent_accumulation": false,
       "near_buy_zone": false
     },
     "trend": {
@@ -711,5 +712,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-10T00:56:07.954719+00:00"
+  "updated_at": "2026-12-11T03:25:41.547791+00:00"
 }

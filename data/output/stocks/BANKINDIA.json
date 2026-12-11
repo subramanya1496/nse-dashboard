@@ -3,35 +3,30 @@
   "name": "Bank of India",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-12-09",
-    "close": 181.57,
-    "prev_close": 176.07,
-    "change_pct": 3.1237575964105186,
-    "ema20": 162.48467091869895,
-    "ema50": 151.82047618037012,
-    "ema200": 144.26038737356112,
-    "rsi14": 78.63824269477126,
-    "macd": 8.574633108213817,
-    "macd_signal": 7.276009128700081,
-    "atr14": 5.841381276429847,
-    "adx14": 51.31277226477271,
-    "adx_pos": 37.40739459093878,
-    "adx_neg": 6.276198413538567,
-    "bb_high": 178.36667481094614,
-    "bb_low": 146.73232518905385,
-    "bb_mid": 162.5495,
-    "vwap20": 163.36040208350016,
+    "date": "2026-12-10",
+    "close": 178.45,
+    "prev_close": 181.57,
+    "change_pct": -1.7183455416643745,
+    "ema20": 164.00517845025132,
+    "ema50": 152.86476793894124,
+    "ema200": 144.5704473071382,
+    "rsi14": 72.90657385149119,
+    "macd": 8.7827945798156,
+    "macd_signal": 7.577366218978439,
+    "atr14": 5.76128261382826,
+    "adx14": 52.7379450546067,
+    "adx_pos": 35.21836191612221,
+    "adx_neg": 5.908923345603079,
+    "bb_high": 180.20342256999768,
+    "bb_low": 147.68057743000233,
+    "bb_mid": 163.942,
+    "vwap20": 164.78356179385227,
     "high_52w": 184.0,
     "low_52w": 123.64,
-    "volume": 17639465.0,
-    "avg_volume20": 15991471.5
+    "volume": 9354222.0,
+    "avg_volume20": 15430417.4
   },
   "price_history": [
-    {
-      "date": "2026-06-18",
-      "close": 147.67,
-      "ema50": 144.65
-    },
     {
       "date": "2026-06-19",
       "close": 146.57,
@@ -626,6 +621,11 @@
       "date": "2026-12-09",
       "close": 181.57,
       "ema50": 151.82
+    },
+    {
+      "date": "2026-12-10",
+      "close": 178.45,
+      "ema50": 152.86
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 181.57 vs EMA20 162.48",
-      "ema20_above_ema50": "EMA20 162.48 vs EMA50 151.82",
-      "ema50_above_ema200": "EMA50 151.82 vs EMA200 144.26",
-      "rsi_above_50": "RSI(14) 78.64 vs 50",
-      "macd_bullish": "MACD 8.57 vs signal 7.28",
-      "adx_trending_up": "ADX(14) 51.31 vs 20, +DI 37.41 vs -DI 6.28",
-      "price_above_vwap20": "Close 181.57 vs 20d VWAP 163.36",
-      "price_above_bb_mid": "Close 181.57 vs BB mid 162.55"
+      "price_above_ema20": "Close 178.45 vs EMA20 164.01",
+      "ema20_above_ema50": "EMA20 164.01 vs EMA50 152.86",
+      "ema50_above_ema200": "EMA50 152.86 vs EMA200 144.57",
+      "rsi_above_50": "RSI(14) 72.91 vs 50",
+      "macd_bullish": "MACD 8.78 vs signal 7.58",
+      "adx_trending_up": "ADX(14) 52.74 vs 20, +DI 35.22 vs -DI 5.91",
+      "price_above_vwap20": "Close 178.45 vs 20d VWAP 164.78",
+      "price_above_bb_mid": "Close 178.45 vs BB mid 163.94"
     },
     "flags_on": [
       "price_above_ema20",
@@ -664,42 +664,40 @@
   },
   "decision": {
     "attention": {
-      "tier": 5,
-      "label": "Immediate attention",
-      "rule": "\u22657/8 flags and (breakout or volume \u22651.4\u00d7 20d avg)",
+      "tier": 3,
+      "label": "Potential setup",
+      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "8/8 bullish flags",
-        "patterns: breakout"
+        "8/8 bullish flags"
       ]
     },
     "risk": {
       "conditions": {
         "atr_high": true,
-        "rsi_extreme": true,
+        "rsi_extreme": false,
         "below_ema200": false,
         "extended_above_ema20": true,
         "large_day_move": false,
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 5.84 = 3.2% of price",
-        "rsi_extreme": "RSI(14) 78.6",
-        "below_ema200": "Close 181.57 vs EMA200 144.26",
-        "extended_above_ema20": "Close 181.57 vs EMA20 162.48 (+11.7%)",
-        "large_day_move": "Day change +3.1%",
-        "near_52w_low": "Close 181.57 vs 52w low 123.64"
+        "atr_high": "ATR 5.76 = 3.2% of price",
+        "rsi_extreme": "RSI(14) 72.9",
+        "below_ema200": "Close 178.45 vs EMA200 144.57",
+        "extended_above_ema20": "Close 178.45 vs EMA20 164.01 (+8.8%)",
+        "large_day_move": "Day change -1.7%",
+        "near_52w_low": "Close 178.45 vs 52w low 123.64"
       },
       "conditions_on": [
         "atr_high",
-        "rsi_extreme",
         "extended_above_ema20"
       ],
-      "condition_count": 3,
+      "condition_count": 2,
       "condition_total": 6,
       "level": "elevated"
     },
     "patterns": {
-      "breakout": true,
+      "breakout": false,
       "volume_surge": false,
       "silent_accumulation": false,
       "near_buy_zone": false
@@ -714,5 +712,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-10T00:52:18.239052+00:00"
+  "updated_at": "2026-12-11T03:21:51.731006+00:00"
 }
