@@ -3,35 +3,30 @@
   "name": "Jindal Steel & Power",
   "sector": "Metals",
   "indicators": {
-    "date": "2026-12-10",
-    "close": 1122.3,
-    "prev_close": 1148.5,
-    "change_pct": -2.2812363952982193,
-    "ema20": 1126.4113357865888,
-    "ema50": 1116.308713388926,
-    "ema200": 1114.9488068334326,
-    "rsi14": 49.7899726929017,
-    "macd": 5.794932760974461,
-    "macd_signal": 7.264262121457025,
-    "atr14": 28.52014229060125,
-    "adx14": 16.804675786955237,
-    "adx_pos": 18.38412841900306,
-    "adx_neg": 25.76438442626454,
-    "bb_high": 1167.2622823589345,
-    "bb_low": 1094.1777176410656,
-    "bb_mid": 1130.72,
-    "vwap20": 1128.037998733377,
+    "date": "2026-12-11",
+    "close": 1109.0,
+    "prev_close": 1122.3,
+    "change_pct": -1.1850663815379092,
+    "ema20": 1124.753113330723,
+    "ema50": 1116.0220885526028,
+    "ema200": 1114.8106891574741,
+    "rsi14": 46.71210541395404,
+    "macd": 3.7389145966228625,
+    "macd_signal": 6.559192616634725,
+    "atr14": 28.58298926995538,
+    "adx14": 17.55909664287422,
+    "adx_pos": 17.033441501421162,
+    "adx_neg": 29.869041326473507,
+    "bb_high": 1162.5219427796821,
+    "bb_low": 1093.5080572203176,
+    "bb_mid": 1128.0149999999999,
+    "vwap20": 1125.1192479125625,
     "high_52w": 1306.2,
     "low_52w": 977.1,
-    "volume": 1234923.0,
-    "avg_volume20": 847318.55
+    "volume": 1138945.0,
+    "avg_volume20": 868828.5
   },
   "price_history": [
-    {
-      "date": "2026-06-19",
-      "close": 1137.7,
-      "ema50": 1187.06
-    },
     {
       "date": "2026-06-22",
       "close": 1132.0,
@@ -40,7 +35,7 @@
     {
       "date": "2026-06-23",
       "close": 1082.6,
-      "ema50": 1180.89
+      "ema50": 1180.88
     },
     {
       "date": "2026-06-24",
@@ -120,7 +115,7 @@
     {
       "date": "2026-07-16",
       "close": 1028.0,
-      "ema50": 1116.26
+      "ema50": 1116.25
     },
     {
       "date": "2026-07-17",
@@ -185,7 +180,7 @@
     {
       "date": "2026-08-04",
       "close": 1124.0,
-      "ema50": 1097.75
+      "ema50": 1097.74
     },
     {
       "date": "2026-08-05",
@@ -626,6 +621,11 @@
       "date": "2026-12-10",
       "close": 1122.3,
       "ema50": 1116.31
+    },
+    {
+      "date": "2026-12-11",
+      "close": 1109.0,
+      "ema50": 1116.02
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,122.30 vs EMA20 1,126.41",
-      "ema20_above_ema50": "EMA20 1,126.41 vs EMA50 1,116.31",
-      "ema50_above_ema200": "EMA50 1,116.31 vs EMA200 1,114.95",
-      "rsi_above_50": "RSI(14) 49.79 vs 50",
-      "macd_bullish": "MACD 5.79 vs signal 7.26",
-      "adx_trending_up": "ADX(14) 16.80 vs 20, +DI 18.38 vs -DI 25.76",
-      "price_above_vwap20": "Close 1,122.30 vs 20d VWAP 1,128.04",
-      "price_above_bb_mid": "Close 1,122.30 vs BB mid 1,130.72"
+      "price_above_ema20": "Close 1,109.00 vs EMA20 1,124.75",
+      "ema20_above_ema50": "EMA20 1,124.75 vs EMA50 1,116.02",
+      "ema50_above_ema200": "EMA50 1,116.02 vs EMA200 1,114.81",
+      "rsi_above_50": "RSI(14) 46.71 vs 50",
+      "macd_bullish": "MACD 3.74 vs signal 6.56",
+      "adx_trending_up": "ADX(14) 17.56 vs 20, +DI 17.03 vs -DI 29.87",
+      "price_above_vwap20": "Close 1,109.00 vs 20d VWAP 1,125.12",
+      "price_above_bb_mid": "Close 1,109.00 vs BB mid 1,128.01"
     },
     "flags_on": [
       "ema20_above_ema50",
@@ -663,42 +663,43 @@
       "rule": "\u22642/8 flags",
       "reasons": [
         "2/8 bullish flags",
-        "patterns: volume surge, near buy zone"
+        "patterns: near buy zone"
       ]
     },
     "risk": {
       "conditions": {
         "atr_high": true,
         "rsi_extreme": false,
-        "below_ema200": false,
+        "below_ema200": true,
         "extended_above_ema20": false,
         "large_day_move": false,
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 28.52 = 2.5% of price",
-        "rsi_extreme": "RSI(14) 49.8",
-        "below_ema200": "Close 1,122.30 vs EMA200 1,114.95",
-        "extended_above_ema20": "Close 1,122.30 vs EMA20 1,126.41 (-0.4%)",
-        "large_day_move": "Day change -2.3%",
-        "near_52w_low": "Close 1,122.30 vs 52w low 977.10"
+        "atr_high": "ATR 28.58 = 2.6% of price",
+        "rsi_extreme": "RSI(14) 46.7",
+        "below_ema200": "Close 1,109.00 vs EMA200 1,114.81",
+        "extended_above_ema20": "Close 1,109.00 vs EMA20 1,124.75 (-1.4%)",
+        "large_day_move": "Day change -1.2%",
+        "near_52w_low": "Close 1,109.00 vs 52w low 977.10"
       },
       "conditions_on": [
-        "atr_high"
+        "atr_high",
+        "below_ema200"
       ],
-      "condition_count": 1,
+      "condition_count": 2,
       "condition_total": 6,
-      "level": "low"
+      "level": "elevated"
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": true,
+      "volume_surge": false,
       "silent_accumulation": false,
       "near_buy_zone": true
     },
     "trend": {
-      "daily": "bullish",
-      "weekly": "bullish",
+      "daily": "neutral",
+      "weekly": "neutral",
       "intraday": null
     }
   },
@@ -706,5 +707,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-11T03:23:39.175997+00:00"
+  "updated_at": "2026-12-12T03:20:28.803979+00:00"
 }

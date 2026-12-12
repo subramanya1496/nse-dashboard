@@ -3,35 +3,30 @@
   "name": "Marico Ltd",
   "sector": "FMCG",
   "indicators": {
-    "date": "2026-12-10",
-    "close": 938.5,
-    "prev_close": 928.0,
-    "change_pct": 1.1314655172413792,
-    "ema20": 918.6264970095651,
-    "ema50": 881.6234376617306,
-    "ema200": 827.1785984312946,
-    "rsi14": 60.15910733349085,
-    "macd": 21.025989511395096,
-    "macd_signal": 24.26534871515797,
-    "atr14": 17.98369949880566,
-    "adx14": 40.74260525619702,
-    "adx_pos": 21.975200170230742,
-    "adx_neg": 11.470679846159278,
-    "bb_high": 951.5539241004379,
-    "bb_low": 898.5760758995624,
-    "bb_mid": 925.0650000000002,
-    "vwap20": 924.4571302817957,
-    "high_52w": 950.5,
-    "low_52w": 707.25,
-    "volume": 2865901.0,
-    "avg_volume20": 2072005.65
+    "date": "2026-12-11",
+    "close": 952.8,
+    "prev_close": 938.5,
+    "change_pct": 1.5237080447522593,
+    "ema20": 921.8811163419875,
+    "ema50": 884.4146774913935,
+    "ema200": 828.4476960970775,
+    "rsi14": 63.59265253219653,
+    "macd": 21.269483255460955,
+    "macd_signal": 23.66617562318335,
+    "atr14": 18.284863820352314,
+    "adx14": 40.78115791848533,
+    "adx_pos": 25.206407313552955,
+    "adx_neg": 10.475910562047568,
+    "bb_high": 954.4993098070713,
+    "bb_low": 900.710690192929,
+    "bb_mid": 927.6050000000001,
+    "vwap20": 926.1770374000603,
+    "high_52w": 952.8,
+    "low_52w": 708.3,
+    "volume": 2165947.0,
+    "avg_volume20": 2110874.5
   },
   "price_history": [
-    {
-      "date": "2026-06-19",
-      "close": 817.05,
-      "ema50": 804.28
-    },
     {
       "date": "2026-06-22",
       "close": 812.45,
@@ -115,7 +110,7 @@
     {
       "date": "2026-07-15",
       "close": 844.45,
-      "ema50": 822.74
+      "ema50": 822.75
     },
     {
       "date": "2026-07-16",
@@ -165,7 +160,7 @@
     {
       "date": "2026-07-29",
       "close": 878.7,
-      "ema50": 834.93
+      "ema50": 834.94
     },
     {
       "date": "2026-07-30",
@@ -626,6 +621,11 @@
       "date": "2026-12-10",
       "close": 938.5,
       "ema50": 881.62
+    },
+    {
+      "date": "2026-12-11",
+      "close": 952.8,
+      "ema50": 884.41
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 938.50 vs EMA20 918.63",
-      "ema20_above_ema50": "EMA20 918.63 vs EMA50 881.62",
-      "ema50_above_ema200": "EMA50 881.62 vs EMA200 827.18",
-      "rsi_above_50": "RSI(14) 60.16 vs 50",
-      "macd_bullish": "MACD 21.03 vs signal 24.27",
-      "adx_trending_up": "ADX(14) 40.74 vs 20, +DI 21.98 vs -DI 11.47",
-      "price_above_vwap20": "Close 938.50 vs 20d VWAP 924.46",
-      "price_above_bb_mid": "Close 938.50 vs BB mid 925.07"
+      "price_above_ema20": "Close 952.80 vs EMA20 921.88",
+      "ema20_above_ema50": "EMA20 921.88 vs EMA50 884.41",
+      "ema50_above_ema200": "EMA50 884.41 vs EMA200 828.45",
+      "rsi_above_50": "RSI(14) 63.59 vs 50",
+      "macd_bullish": "MACD 21.27 vs signal 23.67",
+      "adx_trending_up": "ADX(14) 40.78 vs 20, +DI 25.21 vs -DI 10.48",
+      "price_above_vwap20": "Close 952.80 vs 20d VWAP 926.18",
+      "price_above_bb_mid": "Close 952.80 vs BB mid 927.61"
     },
     "flags_on": [
       "price_above_ema20",
@@ -663,11 +663,12 @@
   },
   "decision": {
     "attention": {
-      "tier": 3,
-      "label": "Potential setup",
-      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
+      "tier": 5,
+      "label": "Immediate attention",
+      "rule": "\u22657/8 flags and (breakout or volume \u22651.4\u00d7 20d avg)",
       "reasons": [
-        "7/8 bullish flags"
+        "7/8 bullish flags",
+        "patterns: breakout"
       ]
     },
     "risk": {
@@ -680,12 +681,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 17.98 = 1.9% of price",
-        "rsi_extreme": "RSI(14) 60.2",
-        "below_ema200": "Close 938.50 vs EMA200 827.18",
-        "extended_above_ema20": "Close 938.50 vs EMA20 918.63 (+2.2%)",
-        "large_day_move": "Day change +1.1%",
-        "near_52w_low": "Close 938.50 vs 52w low 707.25"
+        "atr_high": "ATR 18.28 = 1.9% of price",
+        "rsi_extreme": "RSI(14) 63.6",
+        "below_ema200": "Close 952.80 vs EMA200 828.45",
+        "extended_above_ema20": "Close 952.80 vs EMA20 921.88 (+3.4%)",
+        "large_day_move": "Day change +1.5%",
+        "near_52w_low": "Close 952.80 vs 52w low 708.30"
       },
       "conditions_on": [],
       "condition_count": 0,
@@ -693,7 +694,7 @@
       "level": "low"
     },
     "patterns": {
-      "breakout": false,
+      "breakout": true,
       "volume_surge": false,
       "silent_accumulation": false,
       "near_buy_zone": false
@@ -708,5 +709,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-11T03:23:54.175004+00:00"
+  "updated_at": "2026-12-12T03:20:41.202944+00:00"
 }

@@ -3,35 +3,30 @@
   "name": null,
   "sector": null,
   "indicators": {
-    "date": "2026-12-10",
-    "close": 6.42,
-    "prev_close": 6.4,
-    "change_pct": 0.31249999999999334,
-    "ema20": 6.46176568584964,
-    "ema50": 6.667808326538803,
-    "ema200": 7.984698943067209,
-    "rsi14": 46.448783640883335,
-    "macd": -0.06400950316072151,
-    "macd_signal": -0.06278847336043283,
-    "atr14": 0.1795381048030227,
-    "adx14": 12.638030727026802,
-    "adx_pos": 19.2122841681635,
-    "adx_neg": 19.89796668069346,
-    "bb_high": 6.931012661766358,
-    "bb_low": 6.081987338233642,
-    "bb_mid": 6.5065,
-    "vwap20": 6.542471576386456,
+    "date": "2026-12-11",
+    "close": 6.47,
+    "prev_close": 6.42,
+    "change_pct": 0.7788161993769442,
+    "ema20": 6.4625499062449165,
+    "ema50": 6.6600514508988695,
+    "ema200": 7.972497332453354,
+    "rsi14": 48.87625338876553,
+    "macd": -0.055726883345453615,
+    "macd_signal": -0.06137615536270154,
+    "atr14": 0.18171395446006794,
+    "adx14": 11.98751832650377,
+    "adx_pos": 19.59177398141888,
+    "adx_neg": 18.255442853780604,
+    "bb_high": 6.82484867017181,
+    "bb_low": 6.13115132982819,
+    "bb_mid": 6.478,
+    "vwap20": 6.496700479674198,
     "high_52w": 10.59,
     "low_52w": 5.88,
-    "volume": 7653696.0,
-    "avg_volume20": 9668944.2
+    "volume": 9479141.0,
+    "avg_volume20": 9420713.8
   },
   "price_history": [
-    {
-      "date": "2026-06-19",
-      "close": 9.37,
-      "ema50": 9.34
-    },
     {
       "date": "2026-06-22",
       "close": 9.43,
@@ -626,31 +621,39 @@
       "date": "2026-12-10",
       "close": 6.42,
       "ema50": 6.67
+    },
+    {
+      "date": "2026-12-11",
+      "close": 6.47,
+      "ema50": 6.66
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": false,
+      "price_above_ema20": true,
       "ema20_above_ema50": false,
       "ema50_above_ema200": false,
       "rsi_above_50": false,
-      "macd_bullish": false,
+      "macd_bullish": true,
       "adx_trending_up": false,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 6.42 vs EMA20 6.46",
-      "ema20_above_ema50": "EMA20 6.46 vs EMA50 6.67",
-      "ema50_above_ema200": "EMA50 6.67 vs EMA200 7.98",
-      "rsi_above_50": "RSI(14) 46.45 vs 50",
+      "price_above_ema20": "Close 6.47 vs EMA20 6.46",
+      "ema20_above_ema50": "EMA20 6.46 vs EMA50 6.66",
+      "ema50_above_ema200": "EMA50 6.66 vs EMA200 7.97",
+      "rsi_above_50": "RSI(14) 48.88 vs 50",
       "macd_bullish": "MACD -0.06 vs signal -0.06",
-      "adx_trending_up": "ADX(14) 12.64 vs 20, +DI 19.21 vs -DI 19.90",
-      "price_above_vwap20": "Close 6.42 vs 20d VWAP 6.54",
-      "price_above_bb_mid": "Close 6.42 vs BB mid 6.51"
+      "adx_trending_up": "ADX(14) 11.99 vs 20, +DI 19.59 vs -DI 18.26",
+      "price_above_vwap20": "Close 6.47 vs 20d VWAP 6.50",
+      "price_above_bb_mid": "Close 6.47 vs BB mid 6.48"
     },
-    "flags_on": [],
-    "flag_count": 0,
+    "flags_on": [
+      "price_above_ema20",
+      "macd_bullish"
+    ],
+    "flag_count": 2,
     "flag_total": 8
   },
   "decision": {
@@ -659,7 +662,7 @@
       "label": "Quiet today",
       "rule": "\u22642/8 flags",
       "reasons": [
-        "0/8 bullish flags"
+        "2/8 bullish flags"
       ]
     },
     "risk": {
@@ -673,11 +676,11 @@
       },
       "conditions_detail": {
         "atr_high": "ATR 0.18 = 2.8% of price",
-        "rsi_extreme": "RSI(14) 46.4",
-        "below_ema200": "Close 6.42 vs EMA200 7.98",
-        "extended_above_ema20": "Close 6.42 vs EMA20 6.46 (-0.6%)",
-        "large_day_move": "Day change +0.3%",
-        "near_52w_low": "Close 6.42 vs 52w low 5.88"
+        "rsi_extreme": "RSI(14) 48.9",
+        "below_ema200": "Close 6.47 vs EMA200 7.97",
+        "extended_above_ema20": "Close 6.47 vs EMA20 6.46 (+0.1%)",
+        "large_day_move": "Day change +0.8%",
+        "near_52w_low": "Close 6.47 vs 52w low 5.88"
       },
       "conditions_on": [
         "atr_high",
@@ -703,5 +706,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-11T03:24:50.816178+00:00"
+  "updated_at": "2026-12-12T03:21:37.299633+00:00"
 }
