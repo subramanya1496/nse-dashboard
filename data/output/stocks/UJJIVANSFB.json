@@ -3,35 +3,30 @@
   "name": "Ujjivan Small Finance Bank",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-12-16",
-    "close": 51.16,
-    "prev_close": 52.25,
-    "change_pct": -2.086124401913882,
-    "ema20": 54.94547210526474,
-    "ema50": 58.0125441548771,
-    "ema200": 59.56065093074687,
-    "rsi14": 28.15356184059371,
-    "macd": -2.141884925428741,
-    "macd_signal": -1.7768036407965386,
-    "atr14": 2.1829386935420194,
-    "adx14": 26.96299004748635,
-    "adx_pos": 10.942587998451495,
-    "adx_neg": 32.82728637571205,
-    "bb_high": 62.35882504750664,
-    "bb_low": 49.32117495249335,
-    "bb_mid": 55.839999999999996,
-    "vwap20": 55.46155112305046,
+    "date": "2026-12-17",
+    "close": 52.09,
+    "prev_close": 51.16,
+    "change_pct": 1.817826426896026,
+    "ema20": 54.673522380953806,
+    "ema50": 57.78028651689702,
+    "ema200": 59.47684455147857,
+    "rsi14": 33.874746379695196,
+    "macd": -2.1032519866021033,
+    "macd_signal": -1.8420933099414027,
+    "atr14": 2.194871644003679,
+    "adx14": 27.854667354062865,
+    "adx_pos": 13.164810957058448,
+    "adx_neg": 30.316754830983022,
+    "bb_high": 61.596089152884744,
+    "bb_low": 49.16791084711524,
+    "bb_mid": 55.38199999999999,
+    "vwap20": 55.0876197069763,
     "high_52w": 73.94,
     "low_52w": 48.8,
-    "volume": 54682146.0,
-    "avg_volume20": 21634490.35
+    "volume": 14112949.0,
+    "avg_volume20": 21477337.45
   },
   "price_history": [
-    {
-      "date": "2026-06-25",
-      "close": 56.14,
-      "ema50": 56.03
-    },
     {
       "date": "2026-06-29",
       "close": 56.91,
@@ -626,6 +621,11 @@
       "date": "2026-12-16",
       "close": 51.16,
       "ema50": 58.01
+    },
+    {
+      "date": "2026-12-17",
+      "close": 52.09,
+      "ema50": 57.78
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 51.16 vs EMA20 54.95",
-      "ema20_above_ema50": "EMA20 54.95 vs EMA50 58.01",
-      "ema50_above_ema200": "EMA50 58.01 vs EMA200 59.56",
-      "rsi_above_50": "RSI(14) 28.15 vs 50",
-      "macd_bullish": "MACD -2.14 vs signal -1.78",
-      "adx_trending_up": "ADX(14) 26.96 vs 20, +DI 10.94 vs -DI 32.83",
-      "price_above_vwap20": "Close 51.16 vs 20d VWAP 55.46",
-      "price_above_bb_mid": "Close 51.16 vs BB mid 55.84"
+      "price_above_ema20": "Close 52.09 vs EMA20 54.67",
+      "ema20_above_ema50": "EMA20 54.67 vs EMA50 57.78",
+      "ema50_above_ema200": "EMA50 57.78 vs EMA200 59.48",
+      "rsi_above_50": "RSI(14) 33.87 vs 50",
+      "macd_bullish": "MACD -2.10 vs signal -1.84",
+      "adx_trending_up": "ADX(14) 27.85 vs 20, +DI 13.16 vs -DI 30.32",
+      "price_above_vwap20": "Close 52.09 vs 20d VWAP 55.09",
+      "price_above_bb_mid": "Close 52.09 vs BB mid 55.38"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -659,8 +659,7 @@
       "label": "Quiet today",
       "rule": "\u22642/8 flags",
       "reasons": [
-        "0/8 bullish flags",
-        "patterns: volume surge"
+        "0/8 bullish flags"
       ]
     },
     "risk": {
@@ -670,28 +669,27 @@
         "below_ema200": true,
         "extended_above_ema20": false,
         "large_day_move": false,
-        "near_52w_low": true
+        "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 2.18 = 4.3% of price",
-        "rsi_extreme": "RSI(14) 28.2",
-        "below_ema200": "Close 51.16 vs EMA200 59.56",
-        "extended_above_ema20": "Close 51.16 vs EMA20 54.95 (-6.9%)",
-        "large_day_move": "Day change -2.1%",
-        "near_52w_low": "Close 51.16 vs 52w low 48.80"
+        "atr_high": "ATR 2.19 = 4.2% of price",
+        "rsi_extreme": "RSI(14) 33.9",
+        "below_ema200": "Close 52.09 vs EMA200 59.48",
+        "extended_above_ema20": "Close 52.09 vs EMA20 54.67 (-4.7%)",
+        "large_day_move": "Day change +1.8%",
+        "near_52w_low": "Close 52.09 vs 52w low 48.80"
       },
       "conditions_on": [
         "atr_high",
-        "below_ema200",
-        "near_52w_low"
+        "below_ema200"
       ],
-      "condition_count": 3,
+      "condition_count": 2,
       "condition_total": 6,
       "level": "elevated"
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": true,
+      "volume_surge": false,
       "silent_accumulation": false,
       "near_buy_zone": false
     },
@@ -705,5 +703,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-16T19:59:02.236170+00:00"
+  "updated_at": "2026-12-17T16:34:22.586819+00:00"
 }

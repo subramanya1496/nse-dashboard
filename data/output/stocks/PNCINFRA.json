@@ -3,35 +3,30 @@
   "name": "PNC Infratech",
   "sector": "Infrastructure",
   "indicators": {
-    "date": "2026-12-16",
-    "close": 126.45,
-    "prev_close": 129.21,
-    "change_pct": -2.1360575806826136,
-    "ema20": 123.57091387210185,
-    "ema50": 133.33135921447257,
-    "ema200": 181.49782567607934,
-    "rsi14": 51.94778696067621,
-    "macd": -2.177554846916408,
-    "macd_signal": -3.753296995814074,
-    "atr14": 5.518505958739025,
-    "adx14": 20.073944790919665,
-    "adx_pos": 22.28079575513309,
-    "adx_neg": 17.00401352035313,
-    "bb_high": 133.73536788370515,
-    "bb_low": 111.93463211629486,
-    "bb_mid": 122.83500000000001,
-    "vwap20": 122.10245284882964,
+    "date": "2026-12-17",
+    "close": 129.0,
+    "prev_close": 126.45,
+    "change_pct": 2.016607354685644,
+    "ema20": 124.08796969380637,
+    "ema50": 133.16149521030113,
+    "ema200": 180.9115263285204,
+    "rsi14": 55.342232838497914,
+    "macd": -1.5142199015204199,
+    "macd_signal": -3.3054815768456365,
+    "atr14": 5.51718410457382,
+    "adx14": 19.297835754021623,
+    "adx_pos": 20.69426726628103,
+    "adx_neg": 17.204399459573423,
+    "bb_high": 133.8082485816581,
+    "bb_low": 111.90775141834189,
+    "bb_mid": 122.85799999999999,
+    "vwap20": 122.1499822791603,
     "high_52w": 262.22,
     "low_52w": 113.26,
-    "volume": 485850.0,
-    "avg_volume20": 1537664.2
+    "volume": 699993.0,
+    "avg_volume20": 1551299.7
   },
   "price_history": [
-    {
-      "date": "2026-06-25",
-      "close": 232.3,
-      "ema50": 213.21
-    },
     {
       "date": "2026-06-29",
       "close": 226.37,
@@ -626,6 +621,11 @@
       "date": "2026-12-16",
       "close": 126.45,
       "ema50": 133.33
+    },
+    {
+      "date": "2026-12-17",
+      "close": 129.0,
+      "ema50": 133.16
     }
   ],
   "flags": {
@@ -635,29 +635,28 @@
       "ema50_above_ema200": false,
       "rsi_above_50": true,
       "macd_bullish": true,
-      "adx_trending_up": true,
+      "adx_trending_up": false,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 126.45 vs EMA20 123.57",
-      "ema20_above_ema50": "EMA20 123.57 vs EMA50 133.33",
-      "ema50_above_ema200": "EMA50 133.33 vs EMA200 181.50",
-      "rsi_above_50": "RSI(14) 51.95 vs 50",
-      "macd_bullish": "MACD -2.18 vs signal -3.75",
-      "adx_trending_up": "ADX(14) 20.07 vs 20, +DI 22.28 vs -DI 17.00",
-      "price_above_vwap20": "Close 126.45 vs 20d VWAP 122.10",
-      "price_above_bb_mid": "Close 126.45 vs BB mid 122.84"
+      "price_above_ema20": "Close 129.00 vs EMA20 124.09",
+      "ema20_above_ema50": "EMA20 124.09 vs EMA50 133.16",
+      "ema50_above_ema200": "EMA50 133.16 vs EMA200 180.91",
+      "rsi_above_50": "RSI(14) 55.34 vs 50",
+      "macd_bullish": "MACD -1.51 vs signal -3.31",
+      "adx_trending_up": "ADX(14) 19.30 vs 20, +DI 20.69 vs -DI 17.20",
+      "price_above_vwap20": "Close 129.00 vs 20d VWAP 122.15",
+      "price_above_bb_mid": "Close 129.00 vs BB mid 122.86"
     },
     "flags_on": [
       "price_above_ema20",
       "rsi_above_50",
       "macd_bullish",
-      "adx_trending_up",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 6,
+    "flag_count": 5,
     "flag_total": 8
   },
   "decision": {
@@ -666,7 +665,7 @@
       "label": "Potential setup",
       "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "6/8 bullish flags"
+        "5/8 bullish flags"
       ]
     },
     "risk": {
@@ -679,12 +678,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 5.52 = 4.4% of price",
-        "rsi_extreme": "RSI(14) 51.9",
-        "below_ema200": "Close 126.45 vs EMA200 181.50",
-        "extended_above_ema20": "Close 126.45 vs EMA20 123.57 (+2.3%)",
-        "large_day_move": "Day change -2.1%",
-        "near_52w_low": "Close 126.45 vs 52w low 113.26"
+        "atr_high": "ATR 5.52 = 4.3% of price",
+        "rsi_extreme": "RSI(14) 55.3",
+        "below_ema200": "Close 129.00 vs EMA200 180.91",
+        "extended_above_ema20": "Close 129.00 vs EMA20 124.09 (+4.0%)",
+        "large_day_move": "Day change +2.0%",
+        "near_52w_low": "Close 129.00 vs 52w low 113.26"
       },
       "conditions_on": [
         "atr_high",
@@ -710,5 +709,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-16T19:58:07.884187+00:00"
+  "updated_at": "2026-12-17T16:33:27.151161+00:00"
 }

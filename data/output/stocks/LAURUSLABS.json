@@ -3,35 +3,30 @@
   "name": "Laurus Labs",
   "sector": "Pharma",
   "indicators": {
-    "date": "2026-12-16",
-    "close": 2662.0,
-    "prev_close": 2826.5,
-    "change_pct": -5.819918627277552,
-    "ema20": 2602.657832472428,
-    "ema50": 2391.680404632634,
-    "ema200": 1824.6726466375414,
-    "rsi14": 58.15784795564181,
-    "macd": 122.18385301369699,
-    "macd_signal": 119.56723871371848,
-    "atr14": 85.2488058495277,
-    "adx14": 29.846252452925672,
-    "adx_pos": 30.373963660856244,
-    "adx_neg": 19.189641048357966,
-    "bb_high": 2900.042123635673,
-    "bb_low": 2251.7178763643274,
-    "bb_mid": 2575.88,
-    "vwap20": 2578.662422595974,
+    "date": "2026-12-17",
+    "close": 2745.0,
+    "prev_close": 2662.0,
+    "change_pct": 3.1179564237415476,
+    "ema20": 2616.2142293798156,
+    "ema50": 2405.536073532513,
+    "ema200": 1833.8159254244454,
+    "rsi14": 62.51109804153427,
+    "macd": 118.68766830779487,
+    "macd_signal": 119.39132463255788,
+    "atr14": 85.30246257460774,
+    "adx14": 29.326205494341895,
+    "adx_pos": 28.18665377528127,
+    "adx_neg": 17.807743972881116,
+    "bb_high": 2907.127636871269,
+    "bb_low": 2286.8823631287314,
+    "bb_mid": 2597.005,
+    "vwap20": 2594.1317169610293,
     "high_52w": 2846.0,
     "low_52w": 917.95,
-    "volume": 2969832.0,
-    "avg_volume20": 2196313.95
+    "volume": 2085771.0,
+    "avg_volume20": 2219950.6
   },
   "price_history": [
-    {
-      "date": "2026-06-25",
-      "close": 1450.0,
-      "ema50": 1309.72
-    },
     {
       "date": "2026-06-29",
       "close": 1500.3,
@@ -626,6 +621,11 @@
       "date": "2026-12-16",
       "close": 2662.0,
       "ema50": 2391.68
+    },
+    {
+      "date": "2026-12-17",
+      "close": 2745.0,
+      "ema50": 2405.54
     }
   ],
   "flags": {
@@ -634,32 +634,31 @@
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
       "rsi_above_50": true,
-      "macd_bullish": true,
+      "macd_bullish": false,
       "adx_trending_up": true,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 2,662.00 vs EMA20 2,602.66",
-      "ema20_above_ema50": "EMA20 2,602.66 vs EMA50 2,391.68",
-      "ema50_above_ema200": "EMA50 2,391.68 vs EMA200 1,824.67",
-      "rsi_above_50": "RSI(14) 58.16 vs 50",
-      "macd_bullish": "MACD 122.18 vs signal 119.57",
-      "adx_trending_up": "ADX(14) 29.85 vs 20, +DI 30.37 vs -DI 19.19",
-      "price_above_vwap20": "Close 2,662.00 vs 20d VWAP 2,578.66",
-      "price_above_bb_mid": "Close 2,662.00 vs BB mid 2,575.88"
+      "price_above_ema20": "Close 2,745.00 vs EMA20 2,616.21",
+      "ema20_above_ema50": "EMA20 2,616.21 vs EMA50 2,405.54",
+      "ema50_above_ema200": "EMA50 2,405.54 vs EMA200 1,833.82",
+      "rsi_above_50": "RSI(14) 62.51 vs 50",
+      "macd_bullish": "MACD 118.69 vs signal 119.39",
+      "adx_trending_up": "ADX(14) 29.33 vs 20, +DI 28.19 vs -DI 17.81",
+      "price_above_vwap20": "Close 2,745.00 vs 20d VWAP 2,594.13",
+      "price_above_bb_mid": "Close 2,745.00 vs BB mid 2,597.01"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "ema50_above_ema200",
       "rsi_above_50",
-      "macd_bullish",
       "adx_trending_up",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 8,
+    "flag_count": 7,
     "flag_total": 8
   },
   "decision": {
@@ -668,7 +667,7 @@
       "label": "Potential setup",
       "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "8/8 bullish flags"
+        "7/8 bullish flags"
       ]
     },
     "risk": {
@@ -677,24 +676,23 @@
         "rsi_extreme": false,
         "below_ema200": false,
         "extended_above_ema20": false,
-        "large_day_move": true,
+        "large_day_move": false,
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 85.25 = 3.2% of price",
-        "rsi_extreme": "RSI(14) 58.2",
-        "below_ema200": "Close 2,662.00 vs EMA200 1,824.67",
-        "extended_above_ema20": "Close 2,662.00 vs EMA20 2,602.66 (+2.3%)",
-        "large_day_move": "Day change -5.8%",
-        "near_52w_low": "Close 2,662.00 vs 52w low 917.95"
+        "atr_high": "ATR 85.30 = 3.1% of price",
+        "rsi_extreme": "RSI(14) 62.5",
+        "below_ema200": "Close 2,745.00 vs EMA200 1,833.82",
+        "extended_above_ema20": "Close 2,745.00 vs EMA20 2,616.21 (+4.9%)",
+        "large_day_move": "Day change +3.1%",
+        "near_52w_low": "Close 2,745.00 vs 52w low 917.95"
       },
       "conditions_on": [
-        "atr_high",
-        "large_day_move"
+        "atr_high"
       ],
-      "condition_count": 2,
+      "condition_count": 1,
       "condition_total": 6,
-      "level": "elevated"
+      "level": "low"
     },
     "patterns": {
       "breakout": false,
@@ -712,5 +710,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-16T19:57:10.929915+00:00"
+  "updated_at": "2026-12-17T16:32:28.715202+00:00"
 }

@@ -3,35 +3,30 @@
   "name": "Eternal Ltd (Zomato)",
   "sector": "New Age Tech",
   "indicators": {
-    "date": "2026-12-16",
-    "close": 406.95,
-    "prev_close": 408.6,
-    "change_pct": -0.40381791483113905,
-    "ema20": 385.243018757172,
-    "ema50": 363.1742977238956,
-    "ema200": 319.89561780496354,
-    "rsi14": 70.86771848499225,
-    "macd": 14.431658248209317,
-    "macd_signal": 12.298685912429178,
-    "atr14": 9.92627024197537,
-    "adx14": 40.373381872309785,
-    "adx_pos": 35.758077607187765,
-    "adx_neg": 8.679510123159199,
-    "bb_high": 415.6141121069051,
-    "bb_low": 347.78588789309487,
-    "bb_mid": 381.7,
-    "vwap20": 383.37632585743495,
+    "date": "2026-12-17",
+    "close": 412.35,
+    "prev_close": 406.95,
+    "change_pct": 1.3269443420567721,
+    "ema20": 387.82463601839356,
+    "ema50": 365.10274382987654,
+    "ema200": 320.6947997186667,
+    "rsi14": 73.03281270352349,
+    "macd": 14.813926852121028,
+    "macd_signal": 12.801734100574796,
+    "atr14": 10.067250939050753,
+    "adx14": 41.17197975627778,
+    "adx_pos": 32.738944961129675,
+    "adx_neg": 10.465455398640982,
+    "bb_high": 419.6162397951066,
+    "bb_low": 348.4187602048935,
+    "bb_mid": 384.01750000000004,
+    "vwap20": 384.9243432236293,
     "high_52w": 413.95,
     "low_52w": 212.6,
-    "volume": 20735212.0,
-    "avg_volume20": 22588237.4
+    "volume": 19687093.0,
+    "avg_volume20": 22844228.65
   },
   "price_history": [
-    {
-      "date": "2026-06-25",
-      "close": 255.15,
-      "ema50": 251.25
-    },
     {
       "date": "2026-06-29",
       "close": 259.4,
@@ -70,7 +65,7 @@
     {
       "date": "2026-07-08",
       "close": 286.7,
-      "ema50": 258.82
+      "ema50": 258.81
     },
     {
       "date": "2026-07-09",
@@ -626,6 +621,11 @@
       "date": "2026-12-16",
       "close": 406.95,
       "ema50": 363.17
+    },
+    {
+      "date": "2026-12-17",
+      "close": 412.35,
+      "ema50": 365.1
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 406.95 vs EMA20 385.24",
-      "ema20_above_ema50": "EMA20 385.24 vs EMA50 363.17",
-      "ema50_above_ema200": "EMA50 363.17 vs EMA200 319.90",
-      "rsi_above_50": "RSI(14) 70.87 vs 50",
-      "macd_bullish": "MACD 14.43 vs signal 12.30",
-      "adx_trending_up": "ADX(14) 40.37 vs 20, +DI 35.76 vs -DI 8.68",
-      "price_above_vwap20": "Close 406.95 vs 20d VWAP 383.38",
-      "price_above_bb_mid": "Close 406.95 vs BB mid 381.70"
+      "price_above_ema20": "Close 412.35 vs EMA20 387.82",
+      "ema20_above_ema50": "EMA20 387.82 vs EMA50 365.10",
+      "ema50_above_ema200": "EMA50 365.10 vs EMA200 320.69",
+      "rsi_above_50": "RSI(14) 73.03 vs 50",
+      "macd_bullish": "MACD 14.81 vs signal 12.80",
+      "adx_trending_up": "ADX(14) 41.17 vs 20, +DI 32.74 vs -DI 10.47",
+      "price_above_vwap20": "Close 412.35 vs 20d VWAP 384.92",
+      "price_above_bb_mid": "Close 412.35 vs BB mid 384.02"
     },
     "flags_on": [
       "price_above_ema20",
@@ -664,11 +664,12 @@
   },
   "decision": {
     "attention": {
-      "tier": 3,
-      "label": "Potential setup",
-      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
+      "tier": 5,
+      "label": "Immediate attention",
+      "rule": "\u22657/8 flags and (breakout or volume \u22651.4\u00d7 20d avg)",
       "reasons": [
-        "8/8 bullish flags"
+        "8/8 bullish flags",
+        "patterns: breakout"
       ]
     },
     "risk": {
@@ -681,12 +682,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 9.93 = 2.4% of price",
-        "rsi_extreme": "RSI(14) 70.9",
-        "below_ema200": "Close 406.95 vs EMA200 319.90",
-        "extended_above_ema20": "Close 406.95 vs EMA20 385.24 (+5.6%)",
-        "large_day_move": "Day change -0.4%",
-        "near_52w_low": "Close 406.95 vs 52w low 212.60"
+        "atr_high": "ATR 10.07 = 2.4% of price",
+        "rsi_extreme": "RSI(14) 73.0",
+        "below_ema200": "Close 412.35 vs EMA200 320.69",
+        "extended_above_ema20": "Close 412.35 vs EMA20 387.82 (+6.3%)",
+        "large_day_move": "Day change +1.3%",
+        "near_52w_low": "Close 412.35 vs 52w low 212.60"
       },
       "conditions_on": [],
       "condition_count": 0,
@@ -694,7 +695,7 @@
       "level": "low"
     },
     "patterns": {
-      "breakout": false,
+      "breakout": true,
       "volume_surge": false,
       "silent_accumulation": false,
       "near_buy_zone": false
@@ -709,5 +710,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-16T19:56:06.769236+00:00"
+  "updated_at": "2026-12-17T16:31:24.608409+00:00"
 }

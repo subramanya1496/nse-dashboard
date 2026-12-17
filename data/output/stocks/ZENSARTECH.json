@@ -3,35 +3,30 @@
   "name": "Zensar Technologies",
   "sector": "IT",
   "indicators": {
-    "date": "2026-12-16",
-    "close": 555.0,
-    "prev_close": 571.25,
-    "change_pct": -2.8446389496717726,
-    "ema20": 560.1761047111926,
-    "ema50": 534.8370624500678,
-    "ema200": 539.3994481826633,
-    "rsi14": 50.51566997776106,
-    "macd": 13.535144289875802,
-    "macd_signal": 14.335547985912573,
-    "atr14": 19.6104938656916,
-    "adx14": 32.12810524750558,
-    "adx_pos": 27.511422259576555,
-    "adx_neg": 22.00297275668152,
-    "bb_high": 606.0414536120926,
-    "bb_low": 502.1135463879074,
-    "bb_mid": 554.0775,
-    "vwap20": 559.1733163838978,
+    "date": "2026-12-17",
+    "close": 562.65,
+    "prev_close": 555.0,
+    "change_pct": 1.3783783783783743,
+    "ema20": 560.411713786317,
+    "ema50": 535.9277653811707,
+    "ema200": 539.6260611848977,
+    "rsi14": 52.85828554089658,
+    "macd": 12.113718700966615,
+    "macd_signal": 13.891182128931433,
+    "atr14": 19.616887161226277,
+    "adx14": 30.443615468193336,
+    "adx_pos": 25.537994926048885,
+    "adx_neg": 21.51702641643379,
+    "bb_high": 606.4351602878305,
+    "bb_low": 505.2498397121695,
+    "bb_mid": 555.8425,
+    "vwap20": 559.7787962271321,
     "high_52w": 752.5,
     "low_52w": 416.15,
-    "volume": 644019.0,
-    "avg_volume20": 764882.9
+    "volume": 436762.0,
+    "avg_volume20": 770375.95
   },
   "price_history": [
-    {
-      "date": "2026-06-25",
-      "close": 445.4,
-      "ema50": 495.78
-    },
     {
       "date": "2026-06-29",
       "close": 433.4,
@@ -370,7 +365,7 @@
     {
       "date": "2026-10-01",
       "close": 434.35,
-      "ema50": 460.26
+      "ema50": 460.25
     },
     {
       "date": "2026-10-05",
@@ -626,45 +621,52 @@
       "date": "2026-12-16",
       "close": 555.0,
       "ema50": 534.84
+    },
+    {
+      "date": "2026-12-17",
+      "close": 562.65,
+      "ema50": 535.93
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": false,
+      "price_above_ema20": true,
       "ema20_above_ema50": true,
       "ema50_above_ema200": false,
       "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": true,
-      "price_above_vwap20": false,
+      "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 555.00 vs EMA20 560.18",
-      "ema20_above_ema50": "EMA20 560.18 vs EMA50 534.84",
-      "ema50_above_ema200": "EMA50 534.84 vs EMA200 539.40",
-      "rsi_above_50": "RSI(14) 50.52 vs 50",
-      "macd_bullish": "MACD 13.54 vs signal 14.34",
-      "adx_trending_up": "ADX(14) 32.13 vs 20, +DI 27.51 vs -DI 22.00",
-      "price_above_vwap20": "Close 555.00 vs 20d VWAP 559.17",
-      "price_above_bb_mid": "Close 555.00 vs BB mid 554.08"
+      "price_above_ema20": "Close 562.65 vs EMA20 560.41",
+      "ema20_above_ema50": "EMA20 560.41 vs EMA50 535.93",
+      "ema50_above_ema200": "EMA50 535.93 vs EMA200 539.63",
+      "rsi_above_50": "RSI(14) 52.86 vs 50",
+      "macd_bullish": "MACD 12.11 vs signal 13.89",
+      "adx_trending_up": "ADX(14) 30.44 vs 20, +DI 25.54 vs -DI 21.52",
+      "price_above_vwap20": "Close 562.65 vs 20d VWAP 559.78",
+      "price_above_bb_mid": "Close 562.65 vs BB mid 555.84"
     },
     "flags_on": [
+      "price_above_ema20",
       "ema20_above_ema50",
       "rsi_above_50",
       "adx_trending_up",
+      "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 4,
+    "flag_count": 6,
     "flag_total": 8
   },
   "decision": {
     "attention": {
-      "tier": 2,
-      "label": "Monitor",
-      "rule": "3\u20134/8 flags",
+      "tier": 3,
+      "label": "Potential setup",
+      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "4/8 bullish flags"
+        "6/8 bullish flags"
       ]
     },
     "risk": {
@@ -677,12 +679,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 19.61 = 3.5% of price",
-        "rsi_extreme": "RSI(14) 50.5",
-        "below_ema200": "Close 555.00 vs EMA200 539.40",
-        "extended_above_ema20": "Close 555.00 vs EMA20 560.18 (-0.9%)",
-        "large_day_move": "Day change -2.8%",
-        "near_52w_low": "Close 555.00 vs 52w low 416.15"
+        "atr_high": "ATR 19.62 = 3.5% of price",
+        "rsi_extreme": "RSI(14) 52.9",
+        "below_ema200": "Close 562.65 vs EMA200 539.63",
+        "extended_above_ema20": "Close 562.65 vs EMA20 560.41 (+0.4%)",
+        "large_day_move": "Day change +1.4%",
+        "near_52w_low": "Close 562.65 vs 52w low 416.15"
       },
       "conditions_on": [
         "atr_high"
@@ -707,5 +709,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-16T19:59:10.068221+00:00"
+  "updated_at": "2026-12-17T16:34:31.431690+00:00"
 }
