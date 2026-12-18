@@ -3,35 +3,30 @@
   "name": "Groww (Billionbrains Garage Ventures)",
   "sector": "Capital Markets",
   "indicators": {
-    "date": "2026-12-17",
-    "close": 236.02,
-    "prev_close": 235.74,
-    "change_pct": 0.11877492152371305,
-    "ema20": 229.8126461445251,
-    "ema50": 218.22592948839053,
-    "ema200": 195.6701137473637,
-    "rsi14": 63.63354073311565,
-    "macd": 6.2633502369685345,
-    "macd_signal": 6.859580919184406,
-    "atr14": 7.154371069491441,
-    "adx14": 41.94909000525871,
-    "adx_pos": 25.14808683446232,
-    "adx_neg": 10.969565286758563,
-    "bb_high": 244.2189236918611,
-    "bb_low": 214.70707630813894,
-    "bb_mid": 229.46300000000002,
-    "vwap20": 227.05236896628205,
-    "high_52w": 242.88,
+    "date": "2026-12-18",
+    "close": 246.12,
+    "prev_close": 236.02,
+    "change_pct": 4.279298364545374,
+    "ema20": 231.36572746409414,
+    "ema50": 219.31981460649288,
+    "ema200": 196.1721026653004,
+    "rsi14": 71.86652161928161,
+    "macd": 6.820504806446451,
+    "macd_signal": 6.851765696636816,
+    "atr14": 7.429058850242052,
+    "adx14": 42.736678635643,
+    "adx_pos": 31.910826226622664,
+    "adx_neg": 9.809398927786859,
+    "bb_high": 246.6041605442316,
+    "bb_low": 214.84483945576835,
+    "bb_mid": 230.72449999999998,
+    "vwap20": 229.30851022502898,
+    "high_52w": 247.0,
     "low_52w": 142.4,
-    "volume": 16044452.0,
-    "avg_volume20": 33198924.75
+    "volume": 67287642.0,
+    "avg_volume20": 32903008.7
   },
   "price_history": [
-    {
-      "date": "2026-06-29",
-      "close": 202.92,
-      "ema50": 192.99
-    },
     {
       "date": "2026-06-30",
       "close": 202.07,
@@ -626,6 +621,11 @@
       "date": "2026-12-17",
       "close": 236.02,
       "ema50": 218.23
+    },
+    {
+      "date": "2026-12-18",
+      "close": 246.12,
+      "ema50": 219.32
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 236.02 vs EMA20 229.81",
-      "ema20_above_ema50": "EMA20 229.81 vs EMA50 218.23",
-      "ema50_above_ema200": "EMA50 218.23 vs EMA200 195.67",
-      "rsi_above_50": "RSI(14) 63.63 vs 50",
-      "macd_bullish": "MACD 6.26 vs signal 6.86",
-      "adx_trending_up": "ADX(14) 41.95 vs 20, +DI 25.15 vs -DI 10.97",
-      "price_above_vwap20": "Close 236.02 vs 20d VWAP 227.05",
-      "price_above_bb_mid": "Close 236.02 vs BB mid 229.46"
+      "price_above_ema20": "Close 246.12 vs EMA20 231.37",
+      "ema20_above_ema50": "EMA20 231.37 vs EMA50 219.32",
+      "ema50_above_ema200": "EMA50 219.32 vs EMA200 196.17",
+      "rsi_above_50": "RSI(14) 71.87 vs 50",
+      "macd_bullish": "MACD 6.82 vs signal 6.85",
+      "adx_trending_up": "ADX(14) 42.74 vs 20, +DI 31.91 vs -DI 9.81",
+      "price_above_vwap20": "Close 246.12 vs 20d VWAP 229.31",
+      "price_above_bb_mid": "Close 246.12 vs BB mid 230.72"
     },
     "flags_on": [
       "price_above_ema20",
@@ -663,11 +663,12 @@
   },
   "decision": {
     "attention": {
-      "tier": 3,
-      "label": "Potential setup",
-      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
+      "tier": 5,
+      "label": "Immediate attention",
+      "rule": "\u22657/8 flags and (breakout or volume \u22651.4\u00d7 20d avg)",
       "reasons": [
-        "7/8 bullish flags"
+        "7/8 bullish flags",
+        "patterns: breakout, volume surge"
       ]
     },
     "risk": {
@@ -676,27 +677,28 @@
         "rsi_extreme": false,
         "below_ema200": false,
         "extended_above_ema20": false,
-        "large_day_move": false,
+        "large_day_move": true,
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 7.15 = 3.0% of price",
-        "rsi_extreme": "RSI(14) 63.6",
-        "below_ema200": "Close 236.02 vs EMA200 195.67",
-        "extended_above_ema20": "Close 236.02 vs EMA20 229.81 (+2.7%)",
-        "large_day_move": "Day change +0.1%",
-        "near_52w_low": "Close 236.02 vs 52w low 142.40"
+        "atr_high": "ATR 7.43 = 3.0% of price",
+        "rsi_extreme": "RSI(14) 71.9",
+        "below_ema200": "Close 246.12 vs EMA200 196.17",
+        "extended_above_ema20": "Close 246.12 vs EMA20 231.37 (+6.4%)",
+        "large_day_move": "Day change +4.3%",
+        "near_52w_low": "Close 246.12 vs 52w low 142.40"
       },
       "conditions_on": [
-        "atr_high"
+        "atr_high",
+        "large_day_move"
       ],
-      "condition_count": 1,
+      "condition_count": 2,
       "condition_total": 6,
-      "level": "low"
+      "level": "elevated"
     },
     "patterns": {
-      "breakout": false,
-      "volume_surge": false,
+      "breakout": true,
+      "volume_surge": true,
       "silent_accumulation": false,
       "near_buy_zone": false
     },
@@ -710,5 +712,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-17T16:31:31.510273+00:00"
+  "updated_at": "2026-12-18T16:14:25.666494+00:00"
 }

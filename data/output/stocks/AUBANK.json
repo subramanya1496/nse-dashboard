@@ -3,35 +3,30 @@
   "name": "AU Small Finance Bank",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-12-17",
-    "close": 957.0,
-    "prev_close": 956.5,
-    "change_pct": 0.052273915316257184,
-    "ema20": 964.9159453791616,
-    "ema50": 971.7485961759786,
-    "ema200": 978.463602934718,
-    "rsi14": 47.17819431275814,
-    "macd": -1.7641806249250749,
-    "macd_signal": 1.0277912367745732,
-    "atr14": 27.216201772224505,
-    "adx14": 12.76930531556414,
-    "adx_pos": 17.312479624425315,
-    "adx_neg": 17.312275398862585,
-    "bb_high": 1008.8560395129501,
-    "bb_low": 939.1889604870499,
-    "bb_mid": 974.0225,
-    "vwap20": 976.2348551633556,
+    "date": "2026-12-18",
+    "close": 958.3,
+    "prev_close": 957.0,
+    "change_pct": 0.1358411703239242,
+    "ema20": 964.2858553430514,
+    "ema50": 971.221227618921,
+    "ema200": 978.5210696474143,
+    "rsi14": 47.63622748310163,
+    "macd": -2.049836823787359,
+    "macd_signal": 0.4122656242192996,
+    "atr14": 26.150758788535285,
+    "adx14": 12.055656186977755,
+    "adx_pos": 17.686837788559245,
+    "adx_neg": 16.7306452195177,
+    "bb_high": 1007.9099320216967,
+    "bb_low": 937.5750679783032,
+    "bb_mid": 972.7425,
+    "vwap20": 974.5915411675214,
     "high_52w": 1144.1,
     "low_52w": 831.65,
-    "volume": 1006003.0,
-    "avg_volume20": 2181080.75
+    "volume": 3871698.0,
+    "avg_volume20": 2331310.7
   },
   "price_history": [
-    {
-      "date": "2026-06-29",
-      "close": 1030.45,
-      "ema50": 998.44
-    },
     {
       "date": "2026-06-30",
       "close": 1037.05,
@@ -50,7 +45,7 @@
     {
       "date": "2026-07-03",
       "close": 1058.4,
-      "ema50": 1006.25
+      "ema50": 1006.26
     },
     {
       "date": "2026-07-06",
@@ -85,7 +80,7 @@
     {
       "date": "2026-07-14",
       "close": 1038.3,
-      "ema50": 1018.1
+      "ema50": 1018.11
     },
     {
       "date": "2026-07-15",
@@ -100,7 +95,7 @@
     {
       "date": "2026-07-17",
       "close": 1030.2,
-      "ema50": 1020.03
+      "ema50": 1020.04
     },
     {
       "date": "2026-07-20",
@@ -115,7 +110,7 @@
     {
       "date": "2026-07-22",
       "close": 980.2,
-      "ema50": 1016.87
+      "ema50": 1016.88
     },
     {
       "date": "2026-07-23",
@@ -315,7 +310,7 @@
     {
       "date": "2026-09-17",
       "close": 1039.3,
-      "ema50": 1057.29
+      "ema50": 1057.3
     },
     {
       "date": "2026-09-18",
@@ -626,6 +621,11 @@
       "date": "2026-12-17",
       "close": 957.0,
       "ema50": 971.75
+    },
+    {
+      "date": "2026-12-18",
+      "close": 958.3,
+      "ema50": 971.22
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 957.00 vs EMA20 964.92",
-      "ema20_above_ema50": "EMA20 964.92 vs EMA50 971.75",
-      "ema50_above_ema200": "EMA50 971.75 vs EMA200 978.46",
-      "rsi_above_50": "RSI(14) 47.18 vs 50",
-      "macd_bullish": "MACD -1.76 vs signal 1.03",
-      "adx_trending_up": "ADX(14) 12.77 vs 20, +DI 17.31 vs -DI 17.31",
-      "price_above_vwap20": "Close 957.00 vs 20d VWAP 976.23",
-      "price_above_bb_mid": "Close 957.00 vs BB mid 974.02"
+      "price_above_ema20": "Close 958.30 vs EMA20 964.29",
+      "ema20_above_ema50": "EMA20 964.29 vs EMA50 971.22",
+      "ema50_above_ema200": "EMA50 971.22 vs EMA200 978.52",
+      "rsi_above_50": "RSI(14) 47.64 vs 50",
+      "macd_bullish": "MACD -2.05 vs signal 0.41",
+      "adx_trending_up": "ADX(14) 12.06 vs 20, +DI 17.69 vs -DI 16.73",
+      "price_above_vwap20": "Close 958.30 vs 20d VWAP 974.59",
+      "price_above_bb_mid": "Close 958.30 vs BB mid 972.74"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -659,7 +659,8 @@
       "label": "Quiet today",
       "rule": "\u22642/8 flags",
       "reasons": [
-        "0/8 bullish flags"
+        "0/8 bullish flags",
+        "patterns: volume surge, silent accumulation"
       ]
     },
     "risk": {
@@ -672,12 +673,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 27.22 = 2.8% of price",
-        "rsi_extreme": "RSI(14) 47.2",
-        "below_ema200": "Close 957.00 vs EMA200 978.46",
-        "extended_above_ema20": "Close 957.00 vs EMA20 964.92 (-0.8%)",
+        "atr_high": "ATR 26.15 = 2.7% of price",
+        "rsi_extreme": "RSI(14) 47.6",
+        "below_ema200": "Close 958.30 vs EMA200 978.52",
+        "extended_above_ema20": "Close 958.30 vs EMA20 964.29 (-0.6%)",
         "large_day_move": "Day change +0.1%",
-        "near_52w_low": "Close 957.00 vs 52w low 831.65"
+        "near_52w_low": "Close 958.30 vs 52w low 831.65"
       },
       "conditions_on": [
         "atr_high",
@@ -689,8 +690,8 @@
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": false,
-      "silent_accumulation": false,
+      "volume_surge": true,
+      "silent_accumulation": true,
       "near_buy_zone": false
     },
     "trend": {
@@ -703,5 +704,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-17T16:30:28.308917+00:00"
+  "updated_at": "2026-12-18T16:13:20.959205+00:00"
 }

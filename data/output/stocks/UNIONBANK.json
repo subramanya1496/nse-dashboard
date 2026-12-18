@@ -3,35 +3,30 @@
   "name": "Union Bank of India",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-12-17",
-    "close": 198.94,
-    "prev_close": 195.65,
-    "change_pct": 1.6815742397137705,
-    "ema20": 205.72381496579382,
-    "ema50": 198.51177393808916,
-    "ema200": 181.2916616413119,
-    "rsi14": 44.5296435714475,
-    "macd": 1.384507754280861,
-    "macd_signal": 4.051110063727344,
-    "atr14": 6.547824645662142,
-    "adx14": 34.01209342645352,
-    "adx_pos": 15.728305971136654,
-    "adx_neg": 23.472715341754473,
-    "bb_high": 220.68939196317987,
-    "bb_low": 198.86360803682012,
-    "bb_mid": 209.7765,
-    "vwap20": 209.71779877709932,
+    "date": "2026-12-18",
+    "close": 206.5,
+    "prev_close": 198.94,
+    "change_pct": 3.8001407459535548,
+    "ema20": 205.7977373500039,
+    "ema50": 198.82503569631191,
+    "ema200": 181.52354779043867,
+    "rsi14": 52.02583861647752,
+    "macd": 1.3327935963078517,
+    "macd_signal": 3.5074467702759526,
+    "atr14": 6.620122885275417,
+    "adx14": 31.635268104466597,
+    "adx_pos": 21.242813089641995,
+    "adx_neg": 21.55805809045628,
+    "bb_high": 220.60630853990816,
+    "bb_low": 198.59669146009182,
+    "bb_mid": 209.6015,
+    "vwap20": 209.46160809868266,
     "high_52w": 219.72,
-    "low_52w": 147.75,
-    "volume": 9715161.0,
-    "avg_volume20": 17138252.1
+    "low_52w": 148.12,
+    "volume": 18499912.0,
+    "avg_volume20": 17464777.9
   },
   "price_history": [
-    {
-      "date": "2026-06-29",
-      "close": 174.56,
-      "ema50": 171.13
-    },
     {
       "date": "2026-06-30",
       "close": 172.43,
@@ -626,43 +621,50 @@
       "date": "2026-12-17",
       "close": 198.94,
       "ema50": 198.51
+    },
+    {
+      "date": "2026-12-18",
+      "close": 206.5,
+      "ema50": 198.83
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": false,
+      "price_above_ema20": true,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
-      "rsi_above_50": false,
+      "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": false,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 198.94 vs EMA20 205.72",
-      "ema20_above_ema50": "EMA20 205.72 vs EMA50 198.51",
-      "ema50_above_ema200": "EMA50 198.51 vs EMA200 181.29",
-      "rsi_above_50": "RSI(14) 44.53 vs 50",
-      "macd_bullish": "MACD 1.38 vs signal 4.05",
-      "adx_trending_up": "ADX(14) 34.01 vs 20, +DI 15.73 vs -DI 23.47",
-      "price_above_vwap20": "Close 198.94 vs 20d VWAP 209.72",
-      "price_above_bb_mid": "Close 198.94 vs BB mid 209.78"
+      "price_above_ema20": "Close 206.50 vs EMA20 205.80",
+      "ema20_above_ema50": "EMA20 205.80 vs EMA50 198.83",
+      "ema50_above_ema200": "EMA50 198.83 vs EMA200 181.52",
+      "rsi_above_50": "RSI(14) 52.03 vs 50",
+      "macd_bullish": "MACD 1.33 vs signal 3.51",
+      "adx_trending_up": "ADX(14) 31.64 vs 20, +DI 21.24 vs -DI 21.56",
+      "price_above_vwap20": "Close 206.50 vs 20d VWAP 209.46",
+      "price_above_bb_mid": "Close 206.50 vs BB mid 209.60"
     },
     "flags_on": [
+      "price_above_ema20",
       "ema20_above_ema50",
-      "ema50_above_ema200"
+      "ema50_above_ema200",
+      "rsi_above_50"
     ],
-    "flag_count": 2,
+    "flag_count": 4,
     "flag_total": 8
   },
   "decision": {
     "attention": {
-      "tier": 1,
-      "label": "Quiet today",
-      "rule": "\u22642/8 flags",
+      "tier": 3,
+      "label": "Potential setup",
+      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "2/8 bullish flags",
+        "4/8 bullish flags",
         "patterns: near buy zone"
       ]
     },
@@ -676,12 +678,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 6.55 = 3.3% of price",
-        "rsi_extreme": "RSI(14) 44.5",
-        "below_ema200": "Close 198.94 vs EMA200 181.29",
-        "extended_above_ema20": "Close 198.94 vs EMA20 205.72 (-3.3%)",
-        "large_day_move": "Day change +1.7%",
-        "near_52w_low": "Close 198.94 vs 52w low 147.75"
+        "atr_high": "ATR 6.62 = 3.2% of price",
+        "rsi_extreme": "RSI(14) 52.0",
+        "below_ema200": "Close 206.50 vs EMA200 181.52",
+        "extended_above_ema20": "Close 206.50 vs EMA20 205.80 (+0.3%)",
+        "large_day_move": "Day change +3.8%",
+        "near_52w_low": "Close 206.50 vs 52w low 148.12"
       },
       "conditions_on": [
         "atr_high"
@@ -698,7 +700,7 @@
     },
     "trend": {
       "daily": "bullish",
-      "weekly": "neutral",
+      "weekly": "bullish",
       "intraday": null
     }
   },
@@ -706,5 +708,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-17T16:34:25.627475+00:00"
+  "updated_at": "2026-12-18T16:17:20.766682+00:00"
 }
