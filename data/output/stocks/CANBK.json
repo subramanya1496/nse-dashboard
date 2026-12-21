@@ -3,35 +3,30 @@
   "name": "Canara Bank",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-12-18",
-    "close": 129.55,
-    "prev_close": 125.4,
-    "change_pct": 3.309409888357261,
-    "ema20": 130.62359502019632,
-    "ema50": 128.62440574933848,
-    "ema200": 129.40527134544232,
-    "rsi14": 48.885624487613086,
-    "macd": 0.23946065230066438,
-    "macd_signal": 1.3286596983810728,
-    "atr14": 3.7498478187339614,
-    "adx14": 24.188947829149754,
-    "adx_pos": 23.027755676783844,
-    "adx_neg": 24.129402962841812,
-    "bb_high": 138.70211337887199,
-    "bb_low": 125.58888662112808,
-    "bb_mid": 132.14550000000003,
-    "vwap20": 132.68217208706358,
+    "date": "2026-12-21",
+    "close": 124.17,
+    "prev_close": 129.55,
+    "change_pct": -4.152836742570443,
+    "ema20": 130.0089669230347,
+    "ema50": 128.44971884152486,
+    "ema200": 129.30885797817407,
+    "rsi14": 41.04411258586227,
+    "macd": -0.2826364606521281,
+    "macd_signal": 1.006400466636816,
+    "atr14": 3.9020015459522943,
+    "adx14": 23.009559581125284,
+    "adx_pos": 20.54911560864894,
+    "adx_neg": 23.966832742115336,
+    "bb_high": 138.0680678675223,
+    "bb_low": 124.74793213247774,
+    "bb_mid": 131.40800000000002,
+    "vwap20": 131.82113860258815,
     "high_52w": 162.89,
     "low_52w": 114.63,
-    "volume": 24630373.0,
-    "avg_volume20": 27320752.85
+    "volume": 33518525.0,
+    "avg_volume20": 26708754.5
   },
   "price_history": [
-    {
-      "date": "2026-06-30",
-      "close": 125.52,
-      "ema50": 133.21
-    },
     {
       "date": "2026-07-01",
       "close": 126.28,
@@ -626,6 +621,11 @@
       "date": "2026-12-18",
       "close": 129.55,
       "ema50": 128.62
+    },
+    {
+      "date": "2026-12-21",
+      "close": 124.17,
+      "ema50": 128.45
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 129.55 vs EMA20 130.62",
-      "ema20_above_ema50": "EMA20 130.62 vs EMA50 128.62",
-      "ema50_above_ema200": "EMA50 128.62 vs EMA200 129.41",
-      "rsi_above_50": "RSI(14) 48.89 vs 50",
-      "macd_bullish": "MACD 0.24 vs signal 1.33",
-      "adx_trending_up": "ADX(14) 24.19 vs 20, +DI 23.03 vs -DI 24.13",
-      "price_above_vwap20": "Close 129.55 vs 20d VWAP 132.68",
-      "price_above_bb_mid": "Close 129.55 vs BB mid 132.15"
+      "price_above_ema20": "Close 124.17 vs EMA20 130.01",
+      "ema20_above_ema50": "EMA20 130.01 vs EMA50 128.45",
+      "ema50_above_ema200": "EMA50 128.45 vs EMA200 129.31",
+      "rsi_above_50": "RSI(14) 41.04 vs 50",
+      "macd_bullish": "MACD -0.28 vs signal 1.01",
+      "adx_trending_up": "ADX(14) 23.01 vs 20, +DI 20.55 vs -DI 23.97",
+      "price_above_vwap20": "Close 124.17 vs 20d VWAP 131.82",
+      "price_above_bb_mid": "Close 124.17 vs BB mid 131.41"
     },
     "flags_on": [
       "ema20_above_ema50"
@@ -668,25 +668,27 @@
       "conditions": {
         "atr_high": true,
         "rsi_extreme": false,
-        "below_ema200": false,
+        "below_ema200": true,
         "extended_above_ema20": false,
-        "large_day_move": false,
+        "large_day_move": true,
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 3.75 = 2.9% of price",
-        "rsi_extreme": "RSI(14) 48.9",
-        "below_ema200": "Close 129.55 vs EMA200 129.41",
-        "extended_above_ema20": "Close 129.55 vs EMA20 130.62 (-0.8%)",
-        "large_day_move": "Day change +3.3%",
-        "near_52w_low": "Close 129.55 vs 52w low 114.63"
+        "atr_high": "ATR 3.90 = 3.1% of price",
+        "rsi_extreme": "RSI(14) 41.0",
+        "below_ema200": "Close 124.17 vs EMA200 129.31",
+        "extended_above_ema20": "Close 124.17 vs EMA20 130.01 (-4.5%)",
+        "large_day_move": "Day change -4.2%",
+        "near_52w_low": "Close 124.17 vs 52w low 114.63"
       },
       "conditions_on": [
-        "atr_high"
+        "atr_high",
+        "below_ema200",
+        "large_day_move"
       ],
-      "condition_count": 1,
+      "condition_count": 3,
       "condition_total": 6,
-      "level": "low"
+      "level": "elevated"
     },
     "patterns": {
       "breakout": false,
@@ -695,8 +697,8 @@
       "near_buy_zone": false
     },
     "trend": {
-      "daily": "neutral",
-      "weekly": "bullish",
+      "daily": "bearish",
+      "weekly": "neutral",
       "intraday": null
     }
   },
@@ -704,5 +706,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-18T16:13:46.460006+00:00"
+  "updated_at": "2026-12-21T19:48:48.010487+00:00"
 }
