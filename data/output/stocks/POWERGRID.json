@@ -3,35 +3,30 @@
   "name": "Power Grid Corporation",
   "sector": "Power",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 266.7,
-    "prev_close": 266.4,
-    "change_pct": 0.11261261261261689,
-    "ema20": 265.38832344788386,
-    "ema50": 264.00073318178414,
-    "ema200": 272.5723934350571,
-    "rsi14": 52.349785462160916,
-    "macd": 1.0226698794090794,
-    "macd_signal": 1.3025329880744179,
-    "atr14": 5.669559553982215,
-    "adx14": 17.753411815752145,
-    "adx_pos": 22.84795173848815,
-    "adx_neg": 16.03128540968484,
-    "bb_high": 274.1579820976675,
-    "bb_low": 259.13201790233245,
-    "bb_mid": 266.645,
-    "vwap20": 268.1128096841681,
+    "date": "2026-12-22",
+    "close": 268.45,
+    "prev_close": 266.7,
+    "change_pct": 0.6561679790026247,
+    "ema20": 265.6799116909425,
+    "ema50": 264.17521423347887,
+    "ema200": 272.5313745949073,
+    "rsi14": 54.329180309862316,
+    "macd": 1.1499078824315916,
+    "macd_signal": 1.2720079669458526,
+    "atr14": 5.5717338715549145,
+    "adx14": 18.139866947444187,
+    "adx_pos": 24.280614354335462,
+    "adx_neg": 15.147557845170207,
+    "bb_high": 274.32983177692034,
+    "bb_low": 259.32016822307963,
+    "bb_mid": 266.825,
+    "vwap20": 268.1498281051409,
     "high_52w": 324.95,
     "low_52w": 242.3,
-    "volume": 4078592.0,
-    "avg_volume20": 11137315.25
+    "volume": 5625899.0,
+    "avg_volume20": 10771346.95
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 287.55,
-      "ema50": 293.4
-    },
     {
       "date": "2026-07-02",
       "close": 288.2,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 266.7,
       "ema50": 264.0
+    },
+    {
+      "date": "2026-12-22",
+      "close": 268.45,
+      "ema50": 264.18
     }
   ],
   "flags": {
@@ -636,35 +636,36 @@
       "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": false,
-      "price_above_vwap20": false,
+      "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 266.70 vs EMA20 265.39",
-      "ema20_above_ema50": "EMA20 265.39 vs EMA50 264.00",
-      "ema50_above_ema200": "EMA50 264.00 vs EMA200 272.57",
-      "rsi_above_50": "RSI(14) 52.35 vs 50",
-      "macd_bullish": "MACD 1.02 vs signal 1.30",
-      "adx_trending_up": "ADX(14) 17.75 vs 20, +DI 22.85 vs -DI 16.03",
-      "price_above_vwap20": "Close 266.70 vs 20d VWAP 268.11",
-      "price_above_bb_mid": "Close 266.70 vs BB mid 266.64"
+      "price_above_ema20": "Close 268.45 vs EMA20 265.68",
+      "ema20_above_ema50": "EMA20 265.68 vs EMA50 264.18",
+      "ema50_above_ema200": "EMA50 264.18 vs EMA200 272.53",
+      "rsi_above_50": "RSI(14) 54.33 vs 50",
+      "macd_bullish": "MACD 1.15 vs signal 1.27",
+      "adx_trending_up": "ADX(14) 18.14 vs 20, +DI 24.28 vs -DI 15.15",
+      "price_above_vwap20": "Close 268.45 vs 20d VWAP 268.15",
+      "price_above_bb_mid": "Close 268.45 vs BB mid 266.82"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "rsi_above_50",
+      "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 4,
+    "flag_count": 5,
     "flag_total": 8
   },
   "decision": {
     "attention": {
-      "tier": 2,
-      "label": "Monitor",
-      "rule": "3\u20134/8 flags",
+      "tier": 3,
+      "label": "Potential setup",
+      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "4/8 bullish flags"
+        "5/8 bullish flags"
       ]
     },
     "risk": {
@@ -677,12 +678,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 5.67 = 2.1% of price",
-        "rsi_extreme": "RSI(14) 52.3",
-        "below_ema200": "Close 266.70 vs EMA200 272.57",
-        "extended_above_ema20": "Close 266.70 vs EMA20 265.39 (+0.5%)",
-        "large_day_move": "Day change +0.1%",
-        "near_52w_low": "Close 266.70 vs 52w low 242.30"
+        "atr_high": "ATR 5.57 = 2.1% of price",
+        "rsi_extreme": "RSI(14) 54.3",
+        "below_ema200": "Close 268.45 vs EMA200 272.53",
+        "extended_above_ema20": "Close 268.45 vs EMA20 265.68 (+1.0%)",
+        "large_day_move": "Day change +0.7%",
+        "near_52w_low": "Close 268.45 vs 52w low 242.30"
       },
       "conditions_on": [
         "below_ema200"
@@ -707,5 +708,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T19:51:23.916667+00:00"
+  "updated_at": "2026-12-22T17:34:48.317401+00:00"
 }

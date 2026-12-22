@@ -3,35 +3,30 @@
   "name": "Patanjali Foods",
   "sector": "FMCG",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 306.0,
-    "prev_close": 311.4,
-    "change_pct": -1.7341040462427675,
-    "ema20": 360.22119023294454,
-    "ema50": 374.0361701477777,
-    "ema200": 411.54866654232626,
-    "rsi14": 25.11109693544998,
-    "macd": -21.09961936073006,
-    "macd_signal": -11.127599036928595,
-    "atr14": 18.112700427783484,
-    "adx14": 36.14439851699459,
-    "adx_pos": 7.292683329962826,
-    "adx_neg": 45.67128111885126,
-    "bb_high": 446.986698157015,
-    "bb_low": 300.138301842985,
-    "bb_mid": 373.5625,
-    "vwap20": 338.2429306735822,
+    "date": "2026-12-22",
+    "close": 300.8,
+    "prev_close": 306.0,
+    "change_pct": -1.6993464052287546,
+    "ema20": 354.5620292583784,
+    "ema50": 371.16416347531583,
+    "ema200": 410.4466897608106,
+    "rsi14": 24.087544717609205,
+    "macd": -23.070232808941398,
+    "macd_signal": -13.516125791331156,
+    "atr14": 17.636793254370378,
+    "adx14": 38.73849266171647,
+    "adx_pos": 6.954505461344529,
+    "adx_neg": 43.553402718402616,
+    "bb_high": 446.4419588483678,
+    "bb_low": 290.0630411516322,
+    "bb_mid": 368.2525,
+    "vwap20": 336.7120603387223,
     "high_52w": 582.35,
     "low_52w": 294.9,
-    "volume": 25631240.0,
-    "avg_volume20": 11040341.1
+    "volume": 6823241.0,
+    "avg_volume20": 11307751.85
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 413.2,
-      "ema50": 441.61
-    },
     {
       "date": "2026-07-02",
       "close": 413.45,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 306.0,
       "ema50": 374.04
+    },
+    {
+      "date": "2026-12-22",
+      "close": 300.8,
+      "ema50": 371.16
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 306.00 vs EMA20 360.22",
-      "ema20_above_ema50": "EMA20 360.22 vs EMA50 374.04",
-      "ema50_above_ema200": "EMA50 374.04 vs EMA200 411.55",
-      "rsi_above_50": "RSI(14) 25.11 vs 50",
-      "macd_bullish": "MACD -21.10 vs signal -11.13",
-      "adx_trending_up": "ADX(14) 36.14 vs 20, +DI 7.29 vs -DI 45.67",
-      "price_above_vwap20": "Close 306.00 vs 20d VWAP 338.24",
-      "price_above_bb_mid": "Close 306.00 vs BB mid 373.56"
+      "price_above_ema20": "Close 300.80 vs EMA20 354.56",
+      "ema20_above_ema50": "EMA20 354.56 vs EMA50 371.16",
+      "ema50_above_ema200": "EMA50 371.16 vs EMA200 410.45",
+      "rsi_above_50": "RSI(14) 24.09 vs 50",
+      "macd_bullish": "MACD -23.07 vs signal -13.52",
+      "adx_trending_up": "ADX(14) 38.74 vs 20, +DI 6.95 vs -DI 43.55",
+      "price_above_vwap20": "Close 300.80 vs 20d VWAP 336.71",
+      "price_above_bb_mid": "Close 300.80 vs BB mid 368.25"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -659,39 +659,39 @@
       "label": "Quiet today",
       "rule": "\u22642/8 flags",
       "reasons": [
-        "0/8 bullish flags",
-        "patterns: volume surge"
+        "0/8 bullish flags"
       ]
     },
     "risk": {
       "conditions": {
         "atr_high": true,
-        "rsi_extreme": false,
+        "rsi_extreme": true,
         "below_ema200": true,
         "extended_above_ema20": false,
         "large_day_move": false,
         "near_52w_low": true
       },
       "conditions_detail": {
-        "atr_high": "ATR 18.11 = 5.9% of price",
-        "rsi_extreme": "RSI(14) 25.1",
-        "below_ema200": "Close 306.00 vs EMA200 411.55",
-        "extended_above_ema20": "Close 306.00 vs EMA20 360.22 (-15.1%)",
+        "atr_high": "ATR 17.64 = 5.9% of price",
+        "rsi_extreme": "RSI(14) 24.1",
+        "below_ema200": "Close 300.80 vs EMA200 410.45",
+        "extended_above_ema20": "Close 300.80 vs EMA20 354.56 (-15.2%)",
         "large_day_move": "Day change -1.7%",
-        "near_52w_low": "Close 306.00 vs 52w low 294.90"
+        "near_52w_low": "Close 300.80 vs 52w low 294.90"
       },
       "conditions_on": [
         "atr_high",
+        "rsi_extreme",
         "below_ema200",
         "near_52w_low"
       ],
-      "condition_count": 3,
+      "condition_count": 4,
       "condition_total": 6,
-      "level": "elevated"
+      "level": "high"
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": true,
+      "volume_surge": false,
       "silent_accumulation": false,
       "near_buy_zone": false
     },
@@ -705,5 +705,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T19:51:14.329542+00:00"
+  "updated_at": "2026-12-22T17:34:40.333879+00:00"
 }

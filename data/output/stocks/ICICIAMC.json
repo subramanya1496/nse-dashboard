@@ -3,40 +3,30 @@
   "name": "ICICI Prudential Asset Management",
   "sector": "Capital Markets",
   "indicators": {
-    "date": "2026-12-18",
-    "close": 2897.1,
-    "prev_close": 2862.1,
-    "change_pct": 1.222878306138849,
-    "ema20": 2897.700953744941,
-    "ema50": 2933.4818015164983,
-    "ema200": 2993.927520936827,
-    "rsi14": 48.81401285234663,
-    "macd": -18.537490222487577,
-    "macd_signal": -17.033028868132103,
-    "atr14": 58.96799454585347,
-    "adx14": 11.791645399064178,
-    "adx_pos": 20.413764635221117,
-    "adx_neg": 19.45246992515631,
-    "bb_high": 2991.036297243116,
-    "bb_low": 2817.763702756884,
-    "bb_mid": 2904.4,
-    "vwap20": 2922.3627249577544,
+    "date": "2026-12-22",
+    "close": 2967.0,
+    "prev_close": 2940.1,
+    "change_pct": 0.9149348661610179,
+    "ema20": 2907.9542954692147,
+    "ema50": 2935.0455999389133,
+    "ema200": 2993.1293175074698,
+    "rsi14": 57.214077711783666,
+    "macd": -6.118843913065575,
+    "macd_signal": -14.182456846557267,
+    "atr14": 58.41372999106755,
+    "adx14": 12.450489937453113,
+    "adx_pos": 25.30377554029845,
+    "adx_neg": 16.931943276463652,
+    "bb_high": 2992.9525357934785,
+    "bb_low": 2817.117464206521,
+    "bb_mid": 2905.035,
+    "vwap20": 2919.143153628828,
     "high_52w": 3611.0,
     "low_52w": 2530.0,
-    "volume": 145560.0,
-    "avg_volume20": 272573.4
+    "volume": 189026.0,
+    "avg_volume20": 255559.35
   },
   "price_history": [
-    {
-      "date": "2026-06-30",
-      "close": 3319.6,
-      "ema50": 3259.59
-    },
-    {
-      "date": "2026-07-01",
-      "close": 3406.0,
-      "ema50": 3265.33
-    },
     {
       "date": "2026-07-02",
       "close": 3360.4,
@@ -626,40 +616,56 @@
       "date": "2026-12-18",
       "close": 2897.1,
       "ema50": 2933.48
+    },
+    {
+      "date": "2026-12-21",
+      "close": 2940.1,
+      "ema50": 2933.74
+    },
+    {
+      "date": "2026-12-22",
+      "close": 2967.0,
+      "ema50": 2935.05
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": false,
+      "price_above_ema20": true,
       "ema20_above_ema50": false,
       "ema50_above_ema200": false,
-      "rsi_above_50": false,
-      "macd_bullish": false,
+      "rsi_above_50": true,
+      "macd_bullish": true,
       "adx_trending_up": false,
-      "price_above_vwap20": false,
-      "price_above_bb_mid": false
+      "price_above_vwap20": true,
+      "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 2,897.10 vs EMA20 2,897.70",
-      "ema20_above_ema50": "EMA20 2,897.70 vs EMA50 2,933.48",
-      "ema50_above_ema200": "EMA50 2,933.48 vs EMA200 2,993.93",
-      "rsi_above_50": "RSI(14) 48.81 vs 50",
-      "macd_bullish": "MACD -18.54 vs signal -17.03",
-      "adx_trending_up": "ADX(14) 11.79 vs 20, +DI 20.41 vs -DI 19.45",
-      "price_above_vwap20": "Close 2,897.10 vs 20d VWAP 2,922.36",
-      "price_above_bb_mid": "Close 2,897.10 vs BB mid 2,904.40"
+      "price_above_ema20": "Close 2,967.00 vs EMA20 2,907.95",
+      "ema20_above_ema50": "EMA20 2,907.95 vs EMA50 2,935.05",
+      "ema50_above_ema200": "EMA50 2,935.05 vs EMA200 2,993.13",
+      "rsi_above_50": "RSI(14) 57.21 vs 50",
+      "macd_bullish": "MACD -6.12 vs signal -14.18",
+      "adx_trending_up": "ADX(14) 12.45 vs 20, +DI 25.30 vs -DI 16.93",
+      "price_above_vwap20": "Close 2,967.00 vs 20d VWAP 2,919.14",
+      "price_above_bb_mid": "Close 2,967.00 vs BB mid 2,905.03"
     },
-    "flags_on": [],
-    "flag_count": 0,
+    "flags_on": [
+      "price_above_ema20",
+      "rsi_above_50",
+      "macd_bullish",
+      "price_above_vwap20",
+      "price_above_bb_mid"
+    ],
+    "flag_count": 5,
     "flag_total": 8
   },
   "decision": {
     "attention": {
-      "tier": 1,
-      "label": "Quiet today",
-      "rule": "\u22642/8 flags",
+      "tier": 3,
+      "label": "Potential setup",
+      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "0/8 bullish flags"
+        "5/8 bullish flags"
       ]
     },
     "risk": {
@@ -672,12 +678,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 58.97 = 2.0% of price",
-        "rsi_extreme": "RSI(14) 48.8",
-        "below_ema200": "Close 2,897.10 vs EMA200 2,993.93",
-        "extended_above_ema20": "Close 2,897.10 vs EMA20 2,897.70 (-0.0%)",
-        "large_day_move": "Day change +1.2%",
-        "near_52w_low": "Close 2,897.10 vs 52w low 2,530.00"
+        "atr_high": "ATR 58.41 = 2.0% of price",
+        "rsi_extreme": "RSI(14) 57.2",
+        "below_ema200": "Close 2,967.00 vs EMA200 2,993.13",
+        "extended_above_ema20": "Close 2,967.00 vs EMA20 2,907.95 (+2.0%)",
+        "large_day_move": "Day change +0.9%",
+        "near_52w_low": "Close 2,967.00 vs 52w low 2,530.00"
       },
       "conditions_on": [
         "below_ema200"
@@ -693,8 +699,8 @@
       "near_buy_zone": false
     },
     "trend": {
-      "daily": "bearish",
-      "weekly": "bearish",
+      "daily": "neutral",
+      "weekly": "neutral",
       "intraday": null
     }
   },
@@ -702,5 +708,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-18T16:14:47.674713+00:00"
+  "updated_at": "2026-12-22T17:33:13.546328+00:00"
 }

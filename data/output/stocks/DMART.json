@@ -3,35 +3,30 @@
   "name": "Avenue Supermarts (DMart)",
   "sector": "Retail",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 3539.9,
-    "prev_close": 3553.0,
-    "change_pct": -0.3687025049254126,
-    "ema20": 3521.7632762654594,
-    "ema50": 3526.166008155834,
-    "ema200": 3793.520041152932,
-    "rsi14": 52.69683535328752,
-    "macd": 16.653249271995264,
-    "macd_signal": 20.99566116389953,
-    "atr14": 79.46149492212523,
-    "adx14": 18.033792459964953,
-    "adx_pos": 19.74564606340741,
-    "adx_neg": 13.349245179348168,
-    "bb_high": 3630.14306126002,
-    "bb_low": 3448.6869387399797,
-    "bb_mid": 3539.415,
-    "vwap20": 3543.1518977812057,
+    "date": "2026-12-22",
+    "close": 3459.0,
+    "prev_close": 3539.9,
+    "change_pct": -2.285375293087378,
+    "ema20": 3515.785821383035,
+    "ema50": 3523.5320470516835,
+    "ema200": 3790.19148352952,
+    "rsi14": 45.06791083412303,
+    "macd": 9.630638000754061,
+    "macd_signal": 18.722656531270438,
+    "atr14": 80.52138814197345,
+    "adx14": 16.772270508945862,
+    "adx_pos": 18.093898206855506,
+    "adx_neg": 18.229196338494667,
+    "bb_high": 3618.9335443641535,
+    "bb_low": 3465.256455635847,
+    "bb_mid": 3542.0950000000003,
+    "vwap20": 3542.580018490345,
     "high_52w": 4644.0,
     "low_52w": 3102.3,
-    "volume": 293377.0,
-    "avg_volume20": 391801.4
+    "volume": 569499.0,
+    "avg_volume20": 404643.6
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 4328.6,
-      "ema50": 4225.83
-    },
     {
       "date": "2026-07-02",
       "close": 4187.0,
@@ -626,44 +621,46 @@
       "date": "2026-12-21",
       "close": 3539.9,
       "ema50": 3526.17
+    },
+    {
+      "date": "2026-12-22",
+      "close": 3459.0,
+      "ema50": 3523.53
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": false,
       "ema50_above_ema200": false,
-      "rsi_above_50": true,
+      "rsi_above_50": false,
       "macd_bullish": false,
       "adx_trending_up": false,
       "price_above_vwap20": false,
-      "price_above_bb_mid": true
+      "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 3,539.90 vs EMA20 3,521.76",
-      "ema20_above_ema50": "EMA20 3,521.76 vs EMA50 3,526.17",
-      "ema50_above_ema200": "EMA50 3,526.17 vs EMA200 3,793.52",
-      "rsi_above_50": "RSI(14) 52.70 vs 50",
-      "macd_bullish": "MACD 16.65 vs signal 21.00",
-      "adx_trending_up": "ADX(14) 18.03 vs 20, +DI 19.75 vs -DI 13.35",
-      "price_above_vwap20": "Close 3,539.90 vs 20d VWAP 3,543.15",
-      "price_above_bb_mid": "Close 3,539.90 vs BB mid 3,539.41"
+      "price_above_ema20": "Close 3,459.00 vs EMA20 3,515.79",
+      "ema20_above_ema50": "EMA20 3,515.79 vs EMA50 3,523.53",
+      "ema50_above_ema200": "EMA50 3,523.53 vs EMA200 3,790.19",
+      "rsi_above_50": "RSI(14) 45.07 vs 50",
+      "macd_bullish": "MACD 9.63 vs signal 18.72",
+      "adx_trending_up": "ADX(14) 16.77 vs 20, +DI 18.09 vs -DI 18.23",
+      "price_above_vwap20": "Close 3,459.00 vs 20d VWAP 3,542.58",
+      "price_above_bb_mid": "Close 3,459.00 vs BB mid 3,542.10"
     },
-    "flags_on": [
-      "price_above_ema20",
-      "rsi_above_50",
-      "price_above_bb_mid"
-    ],
-    "flag_count": 3,
+    "flags_on": [],
+    "flag_count": 0,
     "flag_total": 8
   },
   "decision": {
     "attention": {
-      "tier": 2,
-      "label": "Monitor",
-      "rule": "3\u20134/8 flags",
+      "tier": 1,
+      "label": "Quiet today",
+      "rule": "\u22642/8 flags",
       "reasons": [
-        "3/8 bullish flags"
+        "0/8 bullish flags",
+        "patterns: volume surge"
       ]
     },
     "risk": {
@@ -676,12 +673,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 79.46 = 2.2% of price",
-        "rsi_extreme": "RSI(14) 52.7",
-        "below_ema200": "Close 3,539.90 vs EMA200 3,793.52",
-        "extended_above_ema20": "Close 3,539.90 vs EMA20 3,521.76 (+0.5%)",
-        "large_day_move": "Day change -0.4%",
-        "near_52w_low": "Close 3,539.90 vs 52w low 3,102.30"
+        "atr_high": "ATR 80.52 = 2.3% of price",
+        "rsi_extreme": "RSI(14) 45.1",
+        "below_ema200": "Close 3,459.00 vs EMA200 3,790.19",
+        "extended_above_ema20": "Close 3,459.00 vs EMA20 3,515.79 (-1.6%)",
+        "large_day_move": "Day change -2.3%",
+        "near_52w_low": "Close 3,459.00 vs 52w low 3,102.30"
       },
       "conditions_on": [
         "below_ema200"
@@ -692,13 +689,13 @@
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": false,
+      "volume_surge": true,
       "silent_accumulation": false,
       "near_buy_zone": false
     },
     "trend": {
-      "daily": "neutral",
-      "weekly": "bullish",
+      "daily": "bearish",
+      "weekly": "neutral",
       "intraday": null
     }
   },
@@ -706,5 +703,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T19:49:17.256586+00:00"
+  "updated_at": "2026-12-22T17:32:42.802789+00:00"
 }

@@ -3,35 +3,30 @@
   "name": "Trent Ltd",
   "sector": "Retail",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 3235.0,
-    "prev_close": 3195.9,
-    "change_pct": 1.2234425357489254,
-    "ema20": 3229.49467583939,
-    "ema50": 3140.074467946047,
-    "ema200": 2968.4640892412676,
-    "rsi14": 52.12340345318837,
-    "macd": 18.132762915313833,
-    "macd_signal": 41.626502545271514,
-    "atr14": 93.45039715799359,
-    "adx14": 28.672100304253316,
-    "adx_pos": 19.05857558465005,
-    "adx_neg": 14.439585037163171,
-    "bb_high": 3433.7417795639512,
-    "bb_low": 3117.3282204360485,
-    "bb_mid": 3275.535,
-    "vwap20": 3258.821407338618,
+    "date": "2026-12-22",
+    "close": 3225.2,
+    "prev_close": 3235.0,
+    "change_pct": -0.3029366306027877,
+    "ema20": 3229.085659092781,
+    "ema50": 3143.412724105026,
+    "ema200": 2971.0186754179717,
+    "rsi14": 51.21897222576212,
+    "macd": 16.201526673651642,
+    "macd_signal": 36.54150737094754,
+    "atr14": 90.09679736099405,
+    "adx14": 27.60900660991034,
+    "adx_pos": 18.355979051466786,
+    "adx_neg": 13.907268110189532,
+    "bb_high": 3433.3056557885625,
+    "bb_low": 3119.4843442114375,
+    "bb_mid": 3276.395,
+    "vwap20": 3258.4682602192797,
     "high_52w": 3465.0,
     "low_52w": 2183.67,
-    "volume": 1405555.0,
-    "avg_volume20": 1455328.5
+    "volume": 766087.0,
+    "avg_volume20": 1471783.85
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 3290.3,
-      "ema50": 2902.66
-    },
     {
       "date": "2026-07-02",
       "close": 3317.8,
@@ -626,11 +621,16 @@
       "date": "2026-12-21",
       "close": 3235.0,
       "ema50": 3140.07
+    },
+    {
+      "date": "2026-12-22",
+      "close": 3225.2,
+      "ema50": 3143.41
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
       "rsi_above_50": true,
@@ -640,23 +640,22 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 3,235.00 vs EMA20 3,229.49",
-      "ema20_above_ema50": "EMA20 3,229.49 vs EMA50 3,140.07",
-      "ema50_above_ema200": "EMA50 3,140.07 vs EMA200 2,968.46",
-      "rsi_above_50": "RSI(14) 52.12 vs 50",
-      "macd_bullish": "MACD 18.13 vs signal 41.63",
-      "adx_trending_up": "ADX(14) 28.67 vs 20, +DI 19.06 vs -DI 14.44",
-      "price_above_vwap20": "Close 3,235.00 vs 20d VWAP 3,258.82",
-      "price_above_bb_mid": "Close 3,235.00 vs BB mid 3,275.53"
+      "price_above_ema20": "Close 3,225.20 vs EMA20 3,229.09",
+      "ema20_above_ema50": "EMA20 3,229.09 vs EMA50 3,143.41",
+      "ema50_above_ema200": "EMA50 3,143.41 vs EMA200 2,971.02",
+      "rsi_above_50": "RSI(14) 51.22 vs 50",
+      "macd_bullish": "MACD 16.20 vs signal 36.54",
+      "adx_trending_up": "ADX(14) 27.61 vs 20, +DI 18.36 vs -DI 13.91",
+      "price_above_vwap20": "Close 3,225.20 vs 20d VWAP 3,258.47",
+      "price_above_bb_mid": "Close 3,225.20 vs BB mid 3,276.39"
     },
     "flags_on": [
-      "price_above_ema20",
       "ema20_above_ema50",
       "ema50_above_ema200",
       "rsi_above_50",
       "adx_trending_up"
     ],
-    "flag_count": 5,
+    "flag_count": 4,
     "flag_total": 8
   },
   "decision": {
@@ -665,7 +664,7 @@
       "label": "Potential setup",
       "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "5/8 bullish flags",
+        "4/8 bullish flags",
         "patterns: near buy zone"
       ]
     },
@@ -679,12 +678,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 93.45 = 2.9% of price",
-        "rsi_extreme": "RSI(14) 52.1",
-        "below_ema200": "Close 3,235.00 vs EMA200 2,968.46",
-        "extended_above_ema20": "Close 3,235.00 vs EMA20 3,229.49 (+0.2%)",
-        "large_day_move": "Day change +1.2%",
-        "near_52w_low": "Close 3,235.00 vs 52w low 2,183.67"
+        "atr_high": "ATR 90.10 = 2.8% of price",
+        "rsi_extreme": "RSI(14) 51.2",
+        "below_ema200": "Close 3,225.20 vs EMA200 2,971.02",
+        "extended_above_ema20": "Close 3,225.20 vs EMA20 3,229.09 (-0.1%)",
+        "large_day_move": "Day change -0.3%",
+        "near_52w_low": "Close 3,225.20 vs 52w low 2,183.67"
       },
       "conditions_on": [
         "atr_high"
@@ -709,5 +708,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T19:52:18.407541+00:00"
+  "updated_at": "2026-12-22T17:35:44.626923+00:00"
 }

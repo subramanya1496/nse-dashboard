@@ -3,35 +3,30 @@
   "name": "Kalyan Jewellers India",
   "sector": "Jewellery",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 684.35,
-    "prev_close": 725.8,
-    "change_pct": -5.710939652796905,
-    "ema20": 685.3732143437976,
-    "ema50": 644.161591421726,
-    "ema200": 547.7070459684429,
-    "rsi14": 52.55114726331575,
-    "macd": 21.317616417204135,
-    "macd_signal": 24.775413421584666,
-    "atr14": 28.892211932743628,
-    "adx14": 27.291655459193457,
-    "adx_pos": 27.021985409927986,
-    "adx_neg": 21.03818062509387,
-    "bb_high": 737.1955368625361,
-    "bb_low": 637.914463137464,
-    "bb_mid": 687.5550000000001,
-    "vwap20": 687.6004173157582,
+    "date": "2026-12-22",
+    "close": 701.0,
+    "prev_close": 684.35,
+    "change_pct": 2.4329655877840253,
+    "ema20": 686.8614796443883,
+    "ema50": 646.390548620874,
+    "ema200": 549.2323489936325,
+    "rsi14": 56.19719030345053,
+    "macd": 20.055235593760358,
+    "macd_signal": 23.831377856019806,
+    "atr14": 28.132053937547653,
+    "adx14": 26.231583896667498,
+    "adx_pos": 25.769851875635837,
+    "adx_neg": 20.063322151093768,
+    "bb_high": 737.2570041334629,
+    "bb_low": 642.6629958665371,
+    "bb_mid": 689.96,
+    "vwap20": 691.2409790308228,
     "high_52w": 734.0,
     "low_52w": 327.05,
-    "volume": 14366838.0,
-    "avg_volume20": 10609025.05
+    "volume": 9880437.0,
+    "avg_volume20": 10124368.0
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 381.05,
-      "ema50": 377.64
-    },
     {
       "date": "2026-07-02",
       "close": 388.1,
@@ -626,36 +621,44 @@
       "date": "2026-12-21",
       "close": 684.35,
       "ema50": 644.16
+    },
+    {
+      "date": "2026-12-22",
+      "close": 701.0,
+      "ema50": 646.39
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": false,
+      "price_above_ema20": true,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
       "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": true,
-      "price_above_vwap20": false,
-      "price_above_bb_mid": false
+      "price_above_vwap20": true,
+      "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 684.35 vs EMA20 685.37",
-      "ema20_above_ema50": "EMA20 685.37 vs EMA50 644.16",
-      "ema50_above_ema200": "EMA50 644.16 vs EMA200 547.71",
-      "rsi_above_50": "RSI(14) 52.55 vs 50",
-      "macd_bullish": "MACD 21.32 vs signal 24.78",
-      "adx_trending_up": "ADX(14) 27.29 vs 20, +DI 27.02 vs -DI 21.04",
-      "price_above_vwap20": "Close 684.35 vs 20d VWAP 687.60",
-      "price_above_bb_mid": "Close 684.35 vs BB mid 687.56"
+      "price_above_ema20": "Close 701.00 vs EMA20 686.86",
+      "ema20_above_ema50": "EMA20 686.86 vs EMA50 646.39",
+      "ema50_above_ema200": "EMA50 646.39 vs EMA200 549.23",
+      "rsi_above_50": "RSI(14) 56.20 vs 50",
+      "macd_bullish": "MACD 20.06 vs signal 23.83",
+      "adx_trending_up": "ADX(14) 26.23 vs 20, +DI 25.77 vs -DI 20.06",
+      "price_above_vwap20": "Close 701.00 vs 20d VWAP 691.24",
+      "price_above_bb_mid": "Close 701.00 vs BB mid 689.96"
     },
     "flags_on": [
+      "price_above_ema20",
       "ema20_above_ema50",
       "ema50_above_ema200",
       "rsi_above_50",
-      "adx_trending_up"
+      "adx_trending_up",
+      "price_above_vwap20",
+      "price_above_bb_mid"
     ],
-    "flag_count": 4,
+    "flag_count": 7,
     "flag_total": 8
   },
   "decision": {
@@ -664,8 +667,7 @@
       "label": "Potential setup",
       "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "4/8 bullish flags",
-        "patterns: near buy zone"
+        "7/8 bullish flags"
       ]
     },
     "risk": {
@@ -674,30 +676,29 @@
         "rsi_extreme": false,
         "below_ema200": false,
         "extended_above_ema20": false,
-        "large_day_move": true,
+        "large_day_move": false,
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 28.89 = 4.2% of price",
-        "rsi_extreme": "RSI(14) 52.6",
-        "below_ema200": "Close 684.35 vs EMA200 547.71",
-        "extended_above_ema20": "Close 684.35 vs EMA20 685.37 (-0.1%)",
-        "large_day_move": "Day change -5.7%",
-        "near_52w_low": "Close 684.35 vs 52w low 327.05"
+        "atr_high": "ATR 28.13 = 4.0% of price",
+        "rsi_extreme": "RSI(14) 56.2",
+        "below_ema200": "Close 701.00 vs EMA200 549.23",
+        "extended_above_ema20": "Close 701.00 vs EMA20 686.86 (+2.1%)",
+        "large_day_move": "Day change +2.4%",
+        "near_52w_low": "Close 701.00 vs 52w low 327.05"
       },
       "conditions_on": [
-        "atr_high",
-        "large_day_move"
+        "atr_high"
       ],
-      "condition_count": 2,
+      "condition_count": 1,
       "condition_total": 6,
-      "level": "elevated"
+      "level": "low"
     },
     "patterns": {
       "breakout": false,
       "volume_surge": false,
       "silent_accumulation": false,
-      "near_buy_zone": true
+      "near_buy_zone": false
     },
     "trend": {
       "daily": "bullish",
@@ -709,5 +710,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T19:50:20.531585+00:00"
+  "updated_at": "2026-12-22T17:33:45.754690+00:00"
 }

@@ -3,35 +3,30 @@
   "name": "Paras Defence and Space Technologies",
   "sector": "Defence",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 1613.4,
-    "prev_close": 1487.4,
-    "change_pct": 8.471157724889068,
-    "ema20": 1456.3567923410474,
-    "ema50": 1381.8028794852446,
-    "ema200": 1176.2706109776009,
-    "rsi14": 68.7393625223169,
-    "macd": 62.441712373575,
-    "macd_signal": 56.22748349739773,
-    "atr14": 77.59808633135074,
-    "adx14": 33.180709991281674,
-    "adx_pos": 35.13739207579149,
-    "adx_neg": 13.21161907280154,
-    "bb_high": 1650.1338313132578,
-    "bb_low": 1236.9361686867423,
-    "bb_mid": 1443.535,
-    "vwap20": 1513.0220721301182,
-    "high_52w": 1639.0,
+    "date": "2026-12-22",
+    "close": 1642.0,
+    "prev_close": 1613.4,
+    "change_pct": 1.7726540225610452,
+    "ema20": 1474.037097832376,
+    "ema50": 1392.0066881328821,
+    "ema200": 1180.9047342514557,
+    "rsi14": 70.46679407033336,
+    "macd": 69.47493913024641,
+    "macd_signal": 58.87697462396746,
+    "atr14": 79.02679445053998,
+    "adx14": 34.22566478082597,
+    "adx_pos": 34.11657242445,
+    "adx_neg": 12.04614273885519,
+    "bb_high": 1668.150198383634,
+    "bb_low": 1257.329801616366,
+    "bb_mid": 1462.74,
+    "vwap20": 1520.5140394499804,
+    "high_52w": 1662.0,
     "low_52w": 580.5,
-    "volume": 5256646.0,
-    "avg_volume20": 2721125.45
+    "volume": 3065909.0,
+    "avg_volume20": 2856457.7
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 1277.9,
-      "ema50": 995.95
-    },
     {
       "date": "2026-07-02",
       "close": 1343.8,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 1613.4,
       "ema50": 1381.8
+    },
+    {
+      "date": "2026-12-22",
+      "close": 1642.0,
+      "ema50": 1392.01
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,613.40 vs EMA20 1,456.36",
-      "ema20_above_ema50": "EMA20 1,456.36 vs EMA50 1,381.80",
-      "ema50_above_ema200": "EMA50 1,381.80 vs EMA200 1,176.27",
-      "rsi_above_50": "RSI(14) 68.74 vs 50",
-      "macd_bullish": "MACD 62.44 vs signal 56.23",
-      "adx_trending_up": "ADX(14) 33.18 vs 20, +DI 35.14 vs -DI 13.21",
-      "price_above_vwap20": "Close 1,613.40 vs 20d VWAP 1,513.02",
-      "price_above_bb_mid": "Close 1,613.40 vs BB mid 1,443.54"
+      "price_above_ema20": "Close 1,642.00 vs EMA20 1,474.04",
+      "ema20_above_ema50": "EMA20 1,474.04 vs EMA50 1,392.01",
+      "ema50_above_ema200": "EMA50 1,392.01 vs EMA200 1,180.90",
+      "rsi_above_50": "RSI(14) 70.47 vs 50",
+      "macd_bullish": "MACD 69.47 vs signal 58.88",
+      "adx_trending_up": "ADX(14) 34.23 vs 20, +DI 34.12 vs -DI 12.05",
+      "price_above_vwap20": "Close 1,642.00 vs 20d VWAP 1,520.51",
+      "price_above_bb_mid": "Close 1,642.00 vs BB mid 1,462.74"
     },
     "flags_on": [
       "price_above_ema20",
@@ -664,12 +664,11 @@
   },
   "decision": {
     "attention": {
-      "tier": 5,
-      "label": "Immediate attention",
-      "rule": "\u22657/8 flags and (breakout or volume \u22651.4\u00d7 20d avg)",
+      "tier": 3,
+      "label": "Potential setup",
+      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "8/8 bullish flags",
-        "patterns: volume surge"
+        "8/8 bullish flags"
       ]
     },
     "risk": {
@@ -678,29 +677,28 @@
         "rsi_extreme": false,
         "below_ema200": false,
         "extended_above_ema20": true,
-        "large_day_move": true,
+        "large_day_move": false,
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 77.60 = 4.8% of price",
-        "rsi_extreme": "RSI(14) 68.7",
-        "below_ema200": "Close 1,613.40 vs EMA200 1,176.27",
-        "extended_above_ema20": "Close 1,613.40 vs EMA20 1,456.36 (+10.8%)",
-        "large_day_move": "Day change +8.5%",
-        "near_52w_low": "Close 1,613.40 vs 52w low 580.50"
+        "atr_high": "ATR 79.03 = 4.8% of price",
+        "rsi_extreme": "RSI(14) 70.5",
+        "below_ema200": "Close 1,642.00 vs EMA200 1,180.90",
+        "extended_above_ema20": "Close 1,642.00 vs EMA20 1,474.04 (+11.4%)",
+        "large_day_move": "Day change +1.8%",
+        "near_52w_low": "Close 1,642.00 vs 52w low 580.50"
       },
       "conditions_on": [
         "atr_high",
-        "extended_above_ema20",
-        "large_day_move"
+        "extended_above_ema20"
       ],
-      "condition_count": 3,
+      "condition_count": 2,
       "condition_total": 6,
       "level": "elevated"
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": true,
+      "volume_surge": false,
       "silent_accumulation": false,
       "near_buy_zone": false
     },
@@ -714,5 +712,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T19:51:13.909417+00:00"
+  "updated_at": "2026-12-22T17:34:44.722262+00:00"
 }

@@ -3,35 +3,30 @@
   "name": "Ashok Leyland",
   "sector": "Auto",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 144.05,
-    "prev_close": 146.57,
-    "change_pct": -1.7193150030701931,
-    "ema20": 151.2622002324822,
-    "ema50": 154.52354391052953,
-    "ema200": 159.63590974737878,
-    "rsi14": 35.83166676188715,
-    "macd": -2.870397339728669,
-    "macd_signal": -2.2955573838668872,
-    "atr14": 4.034522431607357,
-    "adx14": 30.06922869256721,
-    "adx_pos": 12.251887919880682,
-    "adx_neg": 30.58087949707585,
-    "bb_high": 157.90684880848286,
-    "bb_low": 143.95615119151714,
-    "bb_mid": 150.9315,
-    "vwap20": 151.22121240471066,
+    "date": "2026-12-22",
+    "close": 142.0,
+    "prev_close": 144.05,
+    "change_pct": -1.4231169732731768,
+    "ema20": 150.38008592462674,
+    "ema50": 154.03242454148915,
+    "ema200": 159.46042805835015,
+    "rsi14": 33.49399218153489,
+    "macd": -3.24548068559335,
+    "macd_signal": -2.48554204421218,
+    "atr14": 4.074913686492545,
+    "adx14": 31.582448225210992,
+    "adx_pos": 11.263984708610938,
+    "adx_neg": 34.95131307284825,
+    "bb_high": 157.14993965735894,
+    "bb_low": 143.0430603426411,
+    "bb_mid": 150.09650000000002,
+    "vwap20": 149.9316453135035,
     "high_52w": 215.42,
     "low_52w": 138.03,
-    "volume": 26587053.0,
-    "avg_volume20": 20701728.1
+    "volume": 41296215.0,
+    "avg_volume20": 21779095.65
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 162.32,
-      "ema50": 158.8
-    },
     {
       "date": "2026-07-02",
       "close": 164.73,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 144.05,
       "ema50": 154.52
+    },
+    {
+      "date": "2026-12-22",
+      "close": 142.0,
+      "ema50": 154.03
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 144.05 vs EMA20 151.26",
-      "ema20_above_ema50": "EMA20 151.26 vs EMA50 154.52",
-      "ema50_above_ema200": "EMA50 154.52 vs EMA200 159.64",
-      "rsi_above_50": "RSI(14) 35.83 vs 50",
-      "macd_bullish": "MACD -2.87 vs signal -2.30",
-      "adx_trending_up": "ADX(14) 30.07 vs 20, +DI 12.25 vs -DI 30.58",
-      "price_above_vwap20": "Close 144.05 vs 20d VWAP 151.22",
-      "price_above_bb_mid": "Close 144.05 vs BB mid 150.93"
+      "price_above_ema20": "Close 142.00 vs EMA20 150.38",
+      "ema20_above_ema50": "EMA20 150.38 vs EMA50 154.03",
+      "ema50_above_ema200": "EMA50 154.03 vs EMA200 159.46",
+      "rsi_above_50": "RSI(14) 33.49 vs 50",
+      "macd_bullish": "MACD -3.25 vs signal -2.49",
+      "adx_trending_up": "ADX(14) 31.58 vs 20, +DI 11.26 vs -DI 34.95",
+      "price_above_vwap20": "Close 142.00 vs 20d VWAP 149.93",
+      "price_above_bb_mid": "Close 142.00 vs BB mid 150.10"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -659,7 +659,8 @@
       "label": "Quiet today",
       "rule": "\u22642/8 flags",
       "reasons": [
-        "0/8 bullish flags"
+        "0/8 bullish flags",
+        "patterns: volume surge"
       ]
     },
     "risk": {
@@ -672,12 +673,12 @@
         "near_52w_low": true
       },
       "conditions_detail": {
-        "atr_high": "ATR 4.03 = 2.8% of price",
-        "rsi_extreme": "RSI(14) 35.8",
-        "below_ema200": "Close 144.05 vs EMA200 159.64",
-        "extended_above_ema20": "Close 144.05 vs EMA20 151.26 (-4.8%)",
-        "large_day_move": "Day change -1.7%",
-        "near_52w_low": "Close 144.05 vs 52w low 138.03"
+        "atr_high": "ATR 4.07 = 2.9% of price",
+        "rsi_extreme": "RSI(14) 33.5",
+        "below_ema200": "Close 142.00 vs EMA200 159.46",
+        "extended_above_ema20": "Close 142.00 vs EMA20 150.38 (-5.6%)",
+        "large_day_move": "Day change -1.4%",
+        "near_52w_low": "Close 142.00 vs 52w low 138.03"
       },
       "conditions_on": [
         "atr_high",
@@ -690,7 +691,7 @@
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": false,
+      "volume_surge": true,
       "silent_accumulation": false,
       "near_buy_zone": false
     },
@@ -704,5 +705,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T19:48:20.706911+00:00"
+  "updated_at": "2026-12-22T17:31:46.536950+00:00"
 }

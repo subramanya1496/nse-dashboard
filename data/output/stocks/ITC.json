@@ -3,35 +3,30 @@
   "name": "ITC Ltd",
   "sector": "FMCG",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 301.0,
-    "prev_close": 305.0,
-    "change_pct": -1.3114754098360655,
-    "ema20": 300.0056673696793,
-    "ema50": 290.66654078280476,
-    "ema200": 297.13046161991616,
-    "rsi14": 54.236061522091035,
-    "macd": 3.904375652572469,
-    "macd_signal": 5.220136165383396,
-    "atr14": 6.178528154120534,
-    "adx14": 20.213134931050835,
-    "adx_pos": 17.273498345599172,
-    "adx_neg": 16.98088660421,
-    "bb_high": 310.15970500833424,
-    "bb_low": 296.60029499166575,
-    "bb_mid": 303.38,
-    "vwap20": 303.73645507980683,
+    "date": "2026-12-22",
+    "close": 301.9,
+    "prev_close": 301.0,
+    "change_pct": 0.2990033222591287,
+    "ema20": 300.18608000113846,
+    "ema50": 291.1070685952438,
+    "ema200": 297.17791971325033,
+    "rsi14": 55.24098922433533,
+    "macd": 3.6180236089401205,
+    "macd_signal": 4.899713654094741,
+    "atr14": 6.03363328596907,
+    "adx14": 19.115901857750732,
+    "adx_pos": 16.424862342137303,
+    "adx_neg": 18.099962624911985,
+    "bb_high": 310.1526667575047,
+    "bb_low": 296.69733324249535,
+    "bb_mid": 303.425,
+    "vwap20": 303.92061275759187,
     "high_52w": 409.5,
     "low_52w": 252.8,
-    "volume": 12543374.0,
-    "avg_volume20": 16087527.85
+    "volume": 7615859.0,
+    "avg_volume20": 15092694.55
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 290.3,
-      "ema50": 295.5
-    },
     {
       "date": "2026-07-02",
       "close": 289.9,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 301.0,
       "ema50": 290.67
+    },
+    {
+      "date": "2026-12-22",
+      "close": 301.9,
+      "ema50": 291.11
     }
   ],
   "flags": {
@@ -635,27 +635,26 @@
       "ema50_above_ema200": false,
       "rsi_above_50": true,
       "macd_bullish": false,
-      "adx_trending_up": true,
+      "adx_trending_up": false,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 301.00 vs EMA20 300.01",
-      "ema20_above_ema50": "EMA20 300.01 vs EMA50 290.67",
-      "ema50_above_ema200": "EMA50 290.67 vs EMA200 297.13",
-      "rsi_above_50": "RSI(14) 54.24 vs 50",
-      "macd_bullish": "MACD 3.90 vs signal 5.22",
-      "adx_trending_up": "ADX(14) 20.21 vs 20, +DI 17.27 vs -DI 16.98",
-      "price_above_vwap20": "Close 301.00 vs 20d VWAP 303.74",
-      "price_above_bb_mid": "Close 301.00 vs BB mid 303.38"
+      "price_above_ema20": "Close 301.90 vs EMA20 300.19",
+      "ema20_above_ema50": "EMA20 300.19 vs EMA50 291.11",
+      "ema50_above_ema200": "EMA50 291.11 vs EMA200 297.18",
+      "rsi_above_50": "RSI(14) 55.24 vs 50",
+      "macd_bullish": "MACD 3.62 vs signal 4.90",
+      "adx_trending_up": "ADX(14) 19.12 vs 20, +DI 16.42 vs -DI 18.10",
+      "price_above_vwap20": "Close 301.90 vs 20d VWAP 303.92",
+      "price_above_bb_mid": "Close 301.90 vs BB mid 303.43"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
-      "rsi_above_50",
-      "adx_trending_up"
+      "rsi_above_50"
     ],
-    "flag_count": 4,
+    "flag_count": 3,
     "flag_total": 8
   },
   "decision": {
@@ -664,7 +663,7 @@
       "label": "Monitor",
       "rule": "3\u20134/8 flags",
       "reasons": [
-        "4/8 bullish flags"
+        "3/8 bullish flags"
       ]
     },
     "risk": {
@@ -677,12 +676,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 6.18 = 2.1% of price",
-        "rsi_extreme": "RSI(14) 54.2",
-        "below_ema200": "Close 301.00 vs EMA200 297.13",
-        "extended_above_ema20": "Close 301.00 vs EMA20 300.01 (+0.3%)",
-        "large_day_move": "Day change -1.3%",
-        "near_52w_low": "Close 301.00 vs 52w low 252.80"
+        "atr_high": "ATR 6.03 = 2.0% of price",
+        "rsi_extreme": "RSI(14) 55.2",
+        "below_ema200": "Close 301.90 vs EMA200 297.18",
+        "extended_above_ema20": "Close 301.90 vs EMA20 300.19 (+0.6%)",
+        "large_day_move": "Day change +0.3%",
+        "near_52w_low": "Close 301.90 vs 52w low 252.80"
       },
       "conditions_on": [],
       "condition_count": 0,
@@ -705,5 +704,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T19:50:18.141550+00:00"
+  "updated_at": "2026-12-22T17:33:39.723673+00:00"
 }

@@ -3,35 +3,30 @@
   "name": "Fortis Healthcare",
   "sector": "Healthcare",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 893.75,
-    "prev_close": 909.55,
-    "change_pct": -1.737122753009725,
-    "ema20": 864.2509706485749,
-    "ema50": 839.6477103489975,
-    "ema200": 875.3057559592783,
-    "rsi14": 61.4214753449853,
-    "macd": 25.444582759211016,
-    "macd_signal": 23.623875306245107,
-    "atr14": 24.29833899958918,
-    "adx14": 34.59193620507158,
-    "adx_pos": 25.517043607023503,
-    "adx_neg": 8.588827522454121,
-    "bb_high": 923.6531278331072,
-    "bb_low": 800.2518721668928,
-    "bb_mid": 861.9525,
-    "vwap20": 865.7040846480973,
+    "date": "2026-12-22",
+    "close": 881.0,
+    "prev_close": 893.75,
+    "change_pct": -1.4265734265734267,
+    "ema20": 865.8461163010917,
+    "ema50": 841.2693687666839,
+    "ema200": 875.362415103962,
+    "rsi14": 57.27807562435746,
+    "macd": 23.619816814381466,
+    "macd_signal": 23.623063607872382,
+    "atr14": 23.89488621390424,
+    "adx14": 35.02304938409086,
+    "adx_pos": 24.09446527487507,
+    "adx_neg": 10.172604432387253,
+    "bb_high": 922.7092622858364,
+    "bb_low": 808.3957377141636,
+    "bb_mid": 865.5525,
+    "vwap20": 867.9499391594961,
     "high_52w": 1010.1,
     "low_52w": 704.95,
-    "volume": 939038.0,
-    "avg_volume20": 1840124.45
+    "volume": 995915.0,
+    "avg_volume20": 1824127.45
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 949.05,
-      "ema50": 947.17
-    },
     {
       "date": "2026-07-02",
       "close": 974.95,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 893.75,
       "ema50": 839.65
+    },
+    {
+      "date": "2026-12-22",
+      "close": 881.0,
+      "ema50": 841.27
     }
   ],
   "flags": {
@@ -634,31 +634,30 @@
       "ema20_above_ema50": true,
       "ema50_above_ema200": false,
       "rsi_above_50": true,
-      "macd_bullish": true,
+      "macd_bullish": false,
       "adx_trending_up": true,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 893.75 vs EMA20 864.25",
-      "ema20_above_ema50": "EMA20 864.25 vs EMA50 839.65",
-      "ema50_above_ema200": "EMA50 839.65 vs EMA200 875.31",
-      "rsi_above_50": "RSI(14) 61.42 vs 50",
-      "macd_bullish": "MACD 25.44 vs signal 23.62",
-      "adx_trending_up": "ADX(14) 34.59 vs 20, +DI 25.52 vs -DI 8.59",
-      "price_above_vwap20": "Close 893.75 vs 20d VWAP 865.70",
-      "price_above_bb_mid": "Close 893.75 vs BB mid 861.95"
+      "price_above_ema20": "Close 881.00 vs EMA20 865.85",
+      "ema20_above_ema50": "EMA20 865.85 vs EMA50 841.27",
+      "ema50_above_ema200": "EMA50 841.27 vs EMA200 875.36",
+      "rsi_above_50": "RSI(14) 57.28 vs 50",
+      "macd_bullish": "MACD 23.62 vs signal 23.62",
+      "adx_trending_up": "ADX(14) 35.02 vs 20, +DI 24.09 vs -DI 10.17",
+      "price_above_vwap20": "Close 881.00 vs 20d VWAP 867.95",
+      "price_above_bb_mid": "Close 881.00 vs BB mid 865.55"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "rsi_above_50",
-      "macd_bullish",
       "adx_trending_up",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 7,
+    "flag_count": 6,
     "flag_total": 8
   },
   "decision": {
@@ -667,7 +666,7 @@
       "label": "Potential setup",
       "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "7/8 bullish flags"
+        "6/8 bullish flags"
       ]
     },
     "risk": {
@@ -680,12 +679,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 24.30 = 2.7% of price",
-        "rsi_extreme": "RSI(14) 61.4",
-        "below_ema200": "Close 893.75 vs EMA200 875.31",
-        "extended_above_ema20": "Close 893.75 vs EMA20 864.25 (+3.4%)",
-        "large_day_move": "Day change -1.7%",
-        "near_52w_low": "Close 893.75 vs 52w low 704.95"
+        "atr_high": "ATR 23.89 = 2.7% of price",
+        "rsi_extreme": "RSI(14) 57.3",
+        "below_ema200": "Close 881.00 vs EMA200 875.36",
+        "extended_above_ema20": "Close 881.00 vs EMA20 865.85 (+1.8%)",
+        "large_day_move": "Day change -1.4%",
+        "near_52w_low": "Close 881.00 vs 52w low 704.95"
       },
       "conditions_on": [
         "atr_high"
@@ -710,5 +709,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T19:49:21.656590+00:00"
+  "updated_at": "2026-12-22T17:32:47.577999+00:00"
 }

@@ -3,35 +3,30 @@
   "name": "Ambuja Cements",
   "sector": "Cement",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 324.25,
-    "prev_close": 341.0,
-    "change_pct": -4.912023460410557,
-    "ema20": 362.3188515111219,
-    "ema50": 372.43748195842363,
-    "ema200": 416.2064753366045,
-    "rsi14": 22.960758347544,
-    "macd": -10.634667445578543,
-    "macd_signal": -5.593372731967799,
-    "atr14": 10.066004535413802,
-    "adx14": 25.95454460421868,
-    "adx_pos": 11.026208526788793,
-    "adx_neg": 36.48379684102396,
-    "bb_high": 405.78965865487567,
-    "bb_low": 332.55034134512425,
-    "bb_mid": 369.16999999999996,
-    "vwap20": 369.678318637462,
+    "date": "2026-12-22",
+    "close": 323.7,
+    "prev_close": 324.25,
+    "change_pct": -0.16962220508866965,
+    "ema20": 358.64086565291984,
+    "ema50": 370.5262081561325,
+    "ema200": 415.2860128954443,
+    "rsi14": 22.797683189380464,
+    "macd": -12.327090859059183,
+    "macd_signal": -6.940116357386076,
+    "atr14": 10.114861354312817,
+    "adx14": 28.337102921176733,
+    "adx_pos": 10.189167594699367,
+    "adx_neg": 39.89320155644684,
+    "bb_high": 405.8091825489218,
+    "bb_low": 325.7058174510782,
+    "bb_mid": 365.7575,
+    "vwap20": 359.8690584892227,
     "high_52w": 573.1,
-    "low_52w": 324.25,
-    "volume": 4927328.0,
-    "avg_volume20": 2535689.5
+    "low_52w": 315.5,
+    "volume": 4255655.0,
+    "avg_volume20": 2279391.15
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 418.85,
-      "ema50": 434.42
-    },
     {
       "date": "2026-07-02",
       "close": 428.95,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 324.25,
       "ema50": 372.44
+    },
+    {
+      "date": "2026-12-22",
+      "close": 323.7,
+      "ema50": 370.53
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 324.25 vs EMA20 362.32",
-      "ema20_above_ema50": "EMA20 362.32 vs EMA50 372.44",
-      "ema50_above_ema200": "EMA50 372.44 vs EMA200 416.21",
-      "rsi_above_50": "RSI(14) 22.96 vs 50",
-      "macd_bullish": "MACD -10.63 vs signal -5.59",
-      "adx_trending_up": "ADX(14) 25.95 vs 20, +DI 11.03 vs -DI 36.48",
-      "price_above_vwap20": "Close 324.25 vs 20d VWAP 369.68",
-      "price_above_bb_mid": "Close 324.25 vs BB mid 369.17"
+      "price_above_ema20": "Close 323.70 vs EMA20 358.64",
+      "ema20_above_ema50": "EMA20 358.64 vs EMA50 370.53",
+      "ema50_above_ema200": "EMA50 370.53 vs EMA200 415.29",
+      "rsi_above_50": "RSI(14) 22.80 vs 50",
+      "macd_bullish": "MACD -12.33 vs signal -6.94",
+      "adx_trending_up": "ADX(14) 28.34 vs 20, +DI 10.19 vs -DI 39.89",
+      "price_above_vwap20": "Close 323.70 vs 20d VWAP 359.87",
+      "price_above_bb_mid": "Close 323.70 vs BB mid 365.76"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -660,7 +660,7 @@
       "rule": "\u22642/8 flags",
       "reasons": [
         "0/8 bullish flags",
-        "patterns: volume surge"
+        "patterns: volume surge, silent accumulation"
       ]
     },
     "risk": {
@@ -669,32 +669,31 @@
         "rsi_extreme": true,
         "below_ema200": true,
         "extended_above_ema20": false,
-        "large_day_move": true,
+        "large_day_move": false,
         "near_52w_low": true
       },
       "conditions_detail": {
-        "atr_high": "ATR 10.07 = 3.1% of price",
-        "rsi_extreme": "RSI(14) 23.0",
-        "below_ema200": "Close 324.25 vs EMA200 416.21",
-        "extended_above_ema20": "Close 324.25 vs EMA20 362.32 (-10.5%)",
-        "large_day_move": "Day change -4.9%",
-        "near_52w_low": "Close 324.25 vs 52w low 324.25"
+        "atr_high": "ATR 10.11 = 3.1% of price",
+        "rsi_extreme": "RSI(14) 22.8",
+        "below_ema200": "Close 323.70 vs EMA200 415.29",
+        "extended_above_ema20": "Close 323.70 vs EMA20 358.64 (-9.7%)",
+        "large_day_move": "Day change -0.2%",
+        "near_52w_low": "Close 323.70 vs 52w low 315.50"
       },
       "conditions_on": [
         "atr_high",
         "rsi_extreme",
         "below_ema200",
-        "large_day_move",
         "near_52w_low"
       ],
-      "condition_count": 5,
+      "condition_count": 4,
       "condition_total": 6,
       "level": "high"
     },
     "patterns": {
       "breakout": false,
       "volume_surge": true,
-      "silent_accumulation": false,
+      "silent_accumulation": true,
       "near_buy_zone": false
     },
     "trend": {
@@ -707,5 +706,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T19:48:18.692577+00:00"
+  "updated_at": "2026-12-22T17:31:46.158182+00:00"
 }

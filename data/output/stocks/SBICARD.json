@@ -3,35 +3,30 @@
   "name": "SBI Cards and Payment Services",
   "sector": "NBFC",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 547.5,
-    "prev_close": 557.85,
-    "change_pct": -1.8553374563054625,
-    "ema20": 562.9743737921526,
-    "ema50": 572.2354286219608,
-    "ema200": 635.2854516955017,
-    "rsi14": 40.432065305479405,
-    "macd": -4.70342826526462,
-    "macd_signal": -3.0855612579848333,
-    "atr14": 13.429741481211353,
-    "adx14": 16.869799811765287,
-    "adx_pos": 15.006024551168881,
-    "adx_neg": 26.79541172195337,
-    "bb_high": 587.2141682423164,
-    "bb_low": 545.3458317576835,
-    "bb_mid": 566.28,
-    "vwap20": 566.9125257490177,
+    "date": "2026-12-22",
+    "close": 534.85,
+    "prev_close": 547.5,
+    "change_pct": -2.3105022831050186,
+    "ema20": 560.2958620024239,
+    "ema50": 570.7693333818839,
+    "ema200": 634.2860939671883,
+    "rsi14": 35.49072761170217,
+    "macd": -6.354402735116992,
+    "macd_signal": -3.739329553411265,
+    "atr14": 13.606188518267684,
+    "adx14": 18.54884483415466,
+    "adx_pos": 13.753465362260775,
+    "adx_neg": 32.380858332696356,
+    "bb_high": 588.837995340365,
+    "bb_low": 539.692004659635,
+    "bb_mid": 564.265,
+    "vwap20": 565.0707523402186,
     "high_52w": 906.4,
     "low_52w": 519.05,
-    "volume": 573566.0,
-    "avg_volume20": 1203055.6
+    "volume": 1461476.0,
+    "avg_volume20": 1253257.25
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 596.15,
-      "ema50": 628.52
-    },
     {
       "date": "2026-07-02",
       "close": 604.55,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 547.5,
       "ema50": 572.24
+    },
+    {
+      "date": "2026-12-22",
+      "close": 534.85,
+      "ema50": 570.77
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 547.50 vs EMA20 562.97",
-      "ema20_above_ema50": "EMA20 562.97 vs EMA50 572.24",
-      "ema50_above_ema200": "EMA50 572.24 vs EMA200 635.29",
-      "rsi_above_50": "RSI(14) 40.43 vs 50",
-      "macd_bullish": "MACD -4.70 vs signal -3.09",
-      "adx_trending_up": "ADX(14) 16.87 vs 20, +DI 15.01 vs -DI 26.80",
-      "price_above_vwap20": "Close 547.50 vs 20d VWAP 566.91",
-      "price_above_bb_mid": "Close 547.50 vs BB mid 566.28"
+      "price_above_ema20": "Close 534.85 vs EMA20 560.30",
+      "ema20_above_ema50": "EMA20 560.30 vs EMA50 570.77",
+      "ema50_above_ema200": "EMA50 570.77 vs EMA200 634.29",
+      "rsi_above_50": "RSI(14) 35.49 vs 50",
+      "macd_bullish": "MACD -6.35 vs signal -3.74",
+      "adx_trending_up": "ADX(14) 18.55 vs 20, +DI 13.75 vs -DI 32.38",
+      "price_above_vwap20": "Close 534.85 vs 20d VWAP 565.07",
+      "price_above_bb_mid": "Close 534.85 vs BB mid 564.26"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -664,27 +664,29 @@
     },
     "risk": {
       "conditions": {
-        "atr_high": false,
+        "atr_high": true,
         "rsi_extreme": false,
         "below_ema200": true,
         "extended_above_ema20": false,
         "large_day_move": false,
-        "near_52w_low": false
+        "near_52w_low": true
       },
       "conditions_detail": {
-        "atr_high": "ATR 13.43 = 2.5% of price",
-        "rsi_extreme": "RSI(14) 40.4",
-        "below_ema200": "Close 547.50 vs EMA200 635.29",
-        "extended_above_ema20": "Close 547.50 vs EMA20 562.97 (-2.7%)",
-        "large_day_move": "Day change -1.9%",
-        "near_52w_low": "Close 547.50 vs 52w low 519.05"
+        "atr_high": "ATR 13.61 = 2.5% of price",
+        "rsi_extreme": "RSI(14) 35.5",
+        "below_ema200": "Close 534.85 vs EMA200 634.29",
+        "extended_above_ema20": "Close 534.85 vs EMA20 560.30 (-4.5%)",
+        "large_day_move": "Day change -2.3%",
+        "near_52w_low": "Close 534.85 vs 52w low 519.05"
       },
       "conditions_on": [
-        "below_ema200"
+        "atr_high",
+        "below_ema200",
+        "near_52w_low"
       ],
-      "condition_count": 1,
+      "condition_count": 3,
       "condition_total": 6,
-      "level": "low"
+      "level": "elevated"
     },
     "patterns": {
       "breakout": false,
@@ -702,5 +704,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T19:51:29.515279+00:00"
+  "updated_at": "2026-12-22T17:34:54.761041+00:00"
 }

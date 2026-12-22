@@ -3,35 +3,30 @@
   "name": "Affle (India)",
   "sector": "IT",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 1581.3,
-    "prev_close": 1444.9,
-    "change_pct": 9.440099660876175,
-    "ema20": 1549.8805473110856,
-    "ema50": 1550.7205073023883,
-    "ema200": 1564.7775696137508,
-    "rsi14": 53.66417023872569,
-    "macd": -18.469697040103256,
-    "macd_signal": -4.033246438750747,
-    "atr14": 59.107700981073215,
-    "adx14": 26.198518748520513,
-    "adx_pos": 28.844844829392013,
-    "adx_neg": 26.43004288345669,
-    "bb_high": 1715.787105932259,
-    "bb_low": 1445.132894067741,
-    "bb_mid": 1580.46,
-    "vwap20": 1549.9136365601528,
+    "date": "2026-12-22",
+    "close": 1545.4,
+    "prev_close": 1581.3,
+    "change_pct": -2.270283943590708,
+    "ema20": 1549.4538285195538,
+    "ema50": 1550.5118599571965,
+    "ema200": 1564.584757975803,
+    "rsi14": 49.06489585974833,
+    "macd": -16.23856544722821,
+    "macd_signal": -6.47431024044624,
+    "atr14": 59.157150910996556,
+    "adx14": 24.639247005055438,
+    "adx_pos": 26.76210939595478,
+    "adx_neg": 24.521667673043016,
+    "bb_high": 1711.9827598178276,
+    "bb_low": 1441.8172401821726,
+    "bb_mid": 1576.9,
+    "vwap20": 1548.452456228385,
     "high_52w": 1829.1,
     "low_52w": 1251.3,
-    "volume": 3502636.0,
-    "avg_volume20": 382418.9
+    "volume": 363964.0,
+    "avg_volume20": 392890.65
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 1430.9,
-      "ema50": 1462.17
-    },
     {
       "date": "2026-07-02",
       "close": 1458.2,
@@ -626,69 +621,69 @@
       "date": "2026-12-21",
       "close": 1581.3,
       "ema50": 1550.72
+    },
+    {
+      "date": "2026-12-22",
+      "close": 1545.4,
+      "ema50": 1550.51
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": false,
       "ema50_above_ema200": false,
-      "rsi_above_50": true,
+      "rsi_above_50": false,
       "macd_bullish": false,
       "adx_trending_up": true,
-      "price_above_vwap20": true,
-      "price_above_bb_mid": true
+      "price_above_vwap20": false,
+      "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,581.30 vs EMA20 1,549.88",
-      "ema20_above_ema50": "EMA20 1,549.88 vs EMA50 1,550.72",
-      "ema50_above_ema200": "EMA50 1,550.72 vs EMA200 1,564.78",
-      "rsi_above_50": "RSI(14) 53.66 vs 50",
-      "macd_bullish": "MACD -18.47 vs signal -4.03",
-      "adx_trending_up": "ADX(14) 26.20 vs 20, +DI 28.84 vs -DI 26.43",
-      "price_above_vwap20": "Close 1,581.30 vs 20d VWAP 1,549.91",
-      "price_above_bb_mid": "Close 1,581.30 vs BB mid 1,580.46"
+      "price_above_ema20": "Close 1,545.40 vs EMA20 1,549.45",
+      "ema20_above_ema50": "EMA20 1,549.45 vs EMA50 1,550.51",
+      "ema50_above_ema200": "EMA50 1,550.51 vs EMA200 1,564.58",
+      "rsi_above_50": "RSI(14) 49.06 vs 50",
+      "macd_bullish": "MACD -16.24 vs signal -6.47",
+      "adx_trending_up": "ADX(14) 24.64 vs 20, +DI 26.76 vs -DI 24.52",
+      "price_above_vwap20": "Close 1,545.40 vs 20d VWAP 1,548.45",
+      "price_above_bb_mid": "Close 1,545.40 vs BB mid 1,576.90"
     },
     "flags_on": [
-      "price_above_ema20",
-      "rsi_above_50",
-      "adx_trending_up",
-      "price_above_vwap20",
-      "price_above_bb_mid"
+      "adx_trending_up"
     ],
-    "flag_count": 5,
+    "flag_count": 1,
     "flag_total": 8
   },
   "decision": {
     "attention": {
-      "tier": 3,
-      "label": "Potential setup",
-      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
+      "tier": 1,
+      "label": "Quiet today",
+      "rule": "\u22642/8 flags",
       "reasons": [
-        "5/8 bullish flags",
-        "patterns: volume surge"
+        "1/8 bullish flags"
       ]
     },
     "risk": {
       "conditions": {
         "atr_high": true,
         "rsi_extreme": false,
-        "below_ema200": false,
+        "below_ema200": true,
         "extended_above_ema20": false,
-        "large_day_move": true,
+        "large_day_move": false,
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 59.11 = 3.7% of price",
-        "rsi_extreme": "RSI(14) 53.7",
-        "below_ema200": "Close 1,581.30 vs EMA200 1,564.78",
-        "extended_above_ema20": "Close 1,581.30 vs EMA20 1,549.88 (+2.0%)",
-        "large_day_move": "Day change +9.4%",
-        "near_52w_low": "Close 1,581.30 vs 52w low 1,251.30"
+        "atr_high": "ATR 59.16 = 3.8% of price",
+        "rsi_extreme": "RSI(14) 49.1",
+        "below_ema200": "Close 1,545.40 vs EMA200 1,564.58",
+        "extended_above_ema20": "Close 1,545.40 vs EMA20 1,549.45 (-0.3%)",
+        "large_day_move": "Day change -2.3%",
+        "near_52w_low": "Close 1,545.40 vs 52w low 1,251.30"
       },
       "conditions_on": [
         "atr_high",
-        "large_day_move"
+        "below_ema200"
       ],
       "condition_count": 2,
       "condition_total": 6,
@@ -696,13 +691,13 @@
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": true,
+      "volume_surge": false,
       "silent_accumulation": false,
       "near_buy_zone": false
     },
     "trend": {
-      "daily": "neutral",
-      "weekly": "bullish",
+      "daily": "bearish",
+      "weekly": "neutral",
       "intraday": null
     }
   },
@@ -710,5 +705,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T19:48:17.494706+00:00"
+  "updated_at": "2026-12-22T17:31:45.349514+00:00"
 }

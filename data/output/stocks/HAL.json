@@ -3,35 +3,30 @@
   "name": "Hindustan Aeronautics",
   "sector": "Defence",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 5762.5,
-    "prev_close": 5561.5,
-    "change_pct": 3.614132877820732,
-    "ema20": 5380.252172629204,
-    "ema50": 5148.482218153781,
-    "ema200": 4775.7868583136515,
-    "rsi14": 76.01412795900981,
-    "macd": 167.13687719209065,
-    "macd_signal": 154.16577503097378,
-    "atr14": 152.90675795558846,
-    "adx14": 33.707660901622965,
-    "adx_pos": 40.52595435216699,
-    "adx_neg": 13.445499625638774,
-    "bb_high": 5850.154558250593,
-    "bb_low": 4884.675441749407,
-    "bb_mid": 5367.415,
-    "vwap20": 5397.78634162176,
+    "date": "2026-12-22",
+    "close": 5750.0,
+    "prev_close": 5762.5,
+    "change_pct": -0.21691973969631237,
+    "ema20": 5415.466251426423,
+    "ema50": 5172.071150775202,
+    "ema200": 4785.480521415008,
+    "rsi14": 74.94424276798915,
+    "macd": 176.00988874546056,
+    "macd_signal": 158.53459777387116,
+    "atr14": 151.87770381590357,
+    "adx14": 34.4983698006989,
+    "adx_pos": 37.886215490476346,
+    "adx_neg": 14.450913026474959,
+    "bb_high": 5844.740676819821,
+    "bb_low": 4987.089323180179,
+    "bb_mid": 5415.915,
+    "vwap20": 5421.308424168538,
     "high_52w": 5965.0,
     "low_52w": 3479.1,
-    "volume": 4050204.0,
-    "avg_volume20": 1228254.9
+    "volume": 936038.0,
+    "avg_volume20": 1253038.4
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 4434.4,
-      "ema50": 4327.97
-    },
     {
       "date": "2026-07-02",
       "close": 4434.0,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 5762.5,
       "ema50": 5148.48
+    },
+    {
+      "date": "2026-12-22",
+      "close": 5750.0,
+      "ema50": 5172.07
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 5,762.50 vs EMA20 5,380.25",
-      "ema20_above_ema50": "EMA20 5,380.25 vs EMA50 5,148.48",
-      "ema50_above_ema200": "EMA50 5,148.48 vs EMA200 4,775.79",
-      "rsi_above_50": "RSI(14) 76.01 vs 50",
-      "macd_bullish": "MACD 167.14 vs signal 154.17",
-      "adx_trending_up": "ADX(14) 33.71 vs 20, +DI 40.53 vs -DI 13.45",
-      "price_above_vwap20": "Close 5,762.50 vs 20d VWAP 5,397.79",
-      "price_above_bb_mid": "Close 5,762.50 vs BB mid 5,367.41"
+      "price_above_ema20": "Close 5,750.00 vs EMA20 5,415.47",
+      "ema20_above_ema50": "EMA20 5,415.47 vs EMA50 5,172.07",
+      "ema50_above_ema200": "EMA50 5,172.07 vs EMA200 4,785.48",
+      "rsi_above_50": "RSI(14) 74.94 vs 50",
+      "macd_bullish": "MACD 176.01 vs signal 158.53",
+      "adx_trending_up": "ADX(14) 34.50 vs 20, +DI 37.89 vs -DI 14.45",
+      "price_above_vwap20": "Close 5,750.00 vs 20d VWAP 5,421.31",
+      "price_above_bb_mid": "Close 5,750.00 vs BB mid 5,415.91"
     },
     "flags_on": [
       "price_above_ema20",
@@ -664,42 +664,40 @@
   },
   "decision": {
     "attention": {
-      "tier": 5,
-      "label": "Immediate attention",
-      "rule": "\u22657/8 flags and (breakout or volume \u22651.4\u00d7 20d avg)",
+      "tier": 3,
+      "label": "Potential setup",
+      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
       "reasons": [
-        "8/8 bullish flags",
-        "patterns: volume surge"
+        "8/8 bullish flags"
       ]
     },
     "risk": {
       "conditions": {
         "atr_high": true,
-        "rsi_extreme": true,
+        "rsi_extreme": false,
         "below_ema200": false,
         "extended_above_ema20": false,
         "large_day_move": false,
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 152.91 = 2.7% of price",
-        "rsi_extreme": "RSI(14) 76.0",
-        "below_ema200": "Close 5,762.50 vs EMA200 4,775.79",
-        "extended_above_ema20": "Close 5,762.50 vs EMA20 5,380.25 (+7.1%)",
-        "large_day_move": "Day change +3.6%",
-        "near_52w_low": "Close 5,762.50 vs 52w low 3,479.10"
+        "atr_high": "ATR 151.88 = 2.6% of price",
+        "rsi_extreme": "RSI(14) 74.9",
+        "below_ema200": "Close 5,750.00 vs EMA200 4,785.48",
+        "extended_above_ema20": "Close 5,750.00 vs EMA20 5,415.47 (+6.2%)",
+        "large_day_move": "Day change -0.2%",
+        "near_52w_low": "Close 5,750.00 vs 52w low 3,479.10"
       },
       "conditions_on": [
-        "atr_high",
-        "rsi_extreme"
+        "atr_high"
       ],
-      "condition_count": 2,
+      "condition_count": 1,
       "condition_total": 6,
-      "level": "elevated"
+      "level": "low"
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": true,
+      "volume_surge": false,
       "silent_accumulation": false,
       "near_buy_zone": false
     },
@@ -713,5 +711,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T19:49:27.658516+00:00"
+  "updated_at": "2026-12-22T17:32:53.570433+00:00"
 }

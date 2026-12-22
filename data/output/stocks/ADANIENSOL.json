@@ -3,35 +3,30 @@
   "name": "Adani Energy Solutions",
   "sector": "Power",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 1269.7,
-    "prev_close": 1315.0,
-    "change_pct": -3.4448669201520876,
-    "ema20": 1340.7516638983118,
-    "ema50": 1369.2911634134489,
-    "ema200": 1341.7093860232937,
-    "rsi14": 34.85104801153196,
-    "macd": -24.40934916078345,
-    "macd_signal": -18.673462661606695,
-    "atr14": 44.885194315356316,
-    "adx14": 24.85776795117379,
-    "adx_pos": 13.157424476165891,
-    "adx_neg": 25.378260397389283,
-    "bb_high": 1425.3122832905085,
-    "bb_low": 1260.7777167094912,
-    "bb_mid": 1343.0449999999998,
-    "vwap20": 1348.4414912437758,
+    "date": "2026-12-22",
+    "close": 1265.5,
+    "prev_close": 1269.7,
+    "change_pct": -0.33078680003150707,
+    "ema20": 1333.5848387651395,
+    "ema50": 1365.2209217109607,
+    "ema200": 1340.9510836748034,
+    "rsi14": 34.30661777792939,
+    "macd": -27.297558330400534,
+    "macd_signal": -20.398281795365463,
+    "atr14": 46.307680435688,
+    "adx14": 26.133504552351905,
+    "adx_pos": 11.842306153874613,
+    "adx_neg": 29.505142499680158,
+    "bb_high": 1398.6138781346779,
+    "bb_low": 1267.026121865322,
+    "bb_mid": 1332.82,
+    "vwap20": 1332.4578344533218,
     "high_52w": 1789.0,
     "low_52w": 803.1,
-    "volume": 1887430.0,
-    "avg_volume20": 2365609.65
+    "volume": 3603403.0,
+    "avg_volume20": 2392219.35
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 1521.4,
-      "ema50": 1409.36
-    },
     {
       "date": "2026-07-02",
       "close": 1556.9,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 1269.7,
       "ema50": 1369.29
+    },
+    {
+      "date": "2026-12-22",
+      "close": 1265.5,
+      "ema50": 1365.22
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,269.70 vs EMA20 1,340.75",
-      "ema20_above_ema50": "EMA20 1,340.75 vs EMA50 1,369.29",
-      "ema50_above_ema200": "EMA50 1,369.29 vs EMA200 1,341.71",
-      "rsi_above_50": "RSI(14) 34.85 vs 50",
-      "macd_bullish": "MACD -24.41 vs signal -18.67",
-      "adx_trending_up": "ADX(14) 24.86 vs 20, +DI 13.16 vs -DI 25.38",
-      "price_above_vwap20": "Close 1,269.70 vs 20d VWAP 1,348.44",
-      "price_above_bb_mid": "Close 1,269.70 vs BB mid 1,343.04"
+      "price_above_ema20": "Close 1,265.50 vs EMA20 1,333.58",
+      "ema20_above_ema50": "EMA20 1,333.58 vs EMA50 1,365.22",
+      "ema50_above_ema200": "EMA50 1,365.22 vs EMA200 1,340.95",
+      "rsi_above_50": "RSI(14) 34.31 vs 50",
+      "macd_bullish": "MACD -27.30 vs signal -20.40",
+      "adx_trending_up": "ADX(14) 26.13 vs 20, +DI 11.84 vs -DI 29.51",
+      "price_above_vwap20": "Close 1,265.50 vs 20d VWAP 1,332.46",
+      "price_above_bb_mid": "Close 1,265.50 vs BB mid 1,332.82"
     },
     "flags_on": [
       "ema50_above_ema200"
@@ -661,7 +661,8 @@
       "label": "Quiet today",
       "rule": "\u22642/8 flags",
       "reasons": [
-        "1/8 bullish flags"
+        "1/8 bullish flags",
+        "patterns: volume surge, silent accumulation"
       ]
     },
     "risk": {
@@ -674,12 +675,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 44.89 = 3.5% of price",
-        "rsi_extreme": "RSI(14) 34.9",
-        "below_ema200": "Close 1,269.70 vs EMA200 1,341.71",
-        "extended_above_ema20": "Close 1,269.70 vs EMA20 1,340.75 (-5.3%)",
-        "large_day_move": "Day change -3.4%",
-        "near_52w_low": "Close 1,269.70 vs 52w low 803.10"
+        "atr_high": "ATR 46.31 = 3.7% of price",
+        "rsi_extreme": "RSI(14) 34.3",
+        "below_ema200": "Close 1,265.50 vs EMA200 1,340.95",
+        "extended_above_ema20": "Close 1,265.50 vs EMA20 1,333.58 (-5.1%)",
+        "large_day_move": "Day change -0.3%",
+        "near_52w_low": "Close 1,265.50 vs 52w low 803.10"
       },
       "conditions_on": [
         "atr_high",
@@ -691,8 +692,8 @@
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": false,
-      "silent_accumulation": false,
+      "volume_surge": true,
+      "silent_accumulation": true,
       "near_buy_zone": false
     },
     "trend": {
@@ -705,5 +706,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T19:48:15.052685+00:00"
+  "updated_at": "2026-12-22T17:31:40.915100+00:00"
 }

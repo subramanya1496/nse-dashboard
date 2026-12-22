@@ -3,35 +3,30 @@
   "name": "HCL Technologies",
   "sector": "IT",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 1451.7,
-    "prev_close": 1446.1,
-    "change_pct": 0.3872484613788906,
-    "ema20": 1463.656734994598,
-    "ema50": 1415.6234649702549,
-    "ema200": 1355.6007241319976,
-    "rsi14": 50.0101773845057,
-    "macd": 21.137860986916394,
-    "macd_signal": 30.632061033958763,
-    "atr14": 44.97735752204216,
-    "adx14": 20.41445843948074,
-    "adx_pos": 24.69860380805678,
-    "adx_neg": 26.092799053391367,
-    "bb_high": 1597.3630123214211,
-    "bb_low": 1335.1369876785784,
-    "bb_mid": 1466.2499999999998,
-    "vwap20": 1474.101543056883,
+    "date": "2026-12-22",
+    "close": 1443.1,
+    "prev_close": 1451.7,
+    "change_pct": -0.5924088999104592,
+    "ema20": 1461.6989507093983,
+    "ema50": 1416.7009761478919,
+    "ema200": 1356.4713636928732,
+    "rsi14": 48.83700069627555,
+    "macd": 17.067730487518247,
+    "macd_signal": 27.919194924670663,
+    "atr14": 45.893260556182,
+    "adx14": 19.18399977046365,
+    "adx_pos": 25.309369956563156,
+    "adx_neg": 23.745483056289316,
+    "bb_high": 1593.3035719569418,
+    "bb_low": 1347.0764280430583,
+    "bb_mid": 1470.19,
+    "vwap20": 1479.2628203319082,
     "high_52w": 1780.1,
     "low_52w": 1030.0,
-    "volume": 1948077.0,
-    "avg_volume20": 3793030.4
+    "volume": 2083969.0,
+    "avg_volume20": 3698138.85
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 1034.2,
-      "ema50": 1186.96
-    },
     {
       "date": "2026-07-02",
       "close": 1078.1,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 1451.7,
       "ema50": 1415.62
+    },
+    {
+      "date": "2026-12-22",
+      "close": 1443.1,
+      "ema50": 1416.7
     }
   ],
   "flags": {
@@ -633,37 +633,36 @@
       "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
-      "rsi_above_50": true,
+      "rsi_above_50": false,
       "macd_bullish": false,
       "adx_trending_up": false,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,451.70 vs EMA20 1,463.66",
-      "ema20_above_ema50": "EMA20 1,463.66 vs EMA50 1,415.62",
-      "ema50_above_ema200": "EMA50 1,415.62 vs EMA200 1,355.60",
-      "rsi_above_50": "RSI(14) 50.01 vs 50",
-      "macd_bullish": "MACD 21.14 vs signal 30.63",
-      "adx_trending_up": "ADX(14) 20.41 vs 20, +DI 24.70 vs -DI 26.09",
-      "price_above_vwap20": "Close 1,451.70 vs 20d VWAP 1,474.10",
-      "price_above_bb_mid": "Close 1,451.70 vs BB mid 1,466.25"
+      "price_above_ema20": "Close 1,443.10 vs EMA20 1,461.70",
+      "ema20_above_ema50": "EMA20 1,461.70 vs EMA50 1,416.70",
+      "ema50_above_ema200": "EMA50 1,416.70 vs EMA200 1,356.47",
+      "rsi_above_50": "RSI(14) 48.84 vs 50",
+      "macd_bullish": "MACD 17.07 vs signal 27.92",
+      "adx_trending_up": "ADX(14) 19.18 vs 20, +DI 25.31 vs -DI 23.75",
+      "price_above_vwap20": "Close 1,443.10 vs 20d VWAP 1,479.26",
+      "price_above_bb_mid": "Close 1,443.10 vs BB mid 1,470.19"
     },
     "flags_on": [
       "ema20_above_ema50",
-      "ema50_above_ema200",
-      "rsi_above_50"
+      "ema50_above_ema200"
     ],
-    "flag_count": 3,
+    "flag_count": 2,
     "flag_total": 8
   },
   "decision": {
     "attention": {
-      "tier": 2,
-      "label": "Monitor",
-      "rule": "3\u20134/8 flags",
+      "tier": 1,
+      "label": "Quiet today",
+      "rule": "\u22642/8 flags",
       "reasons": [
-        "3/8 bullish flags",
+        "2/8 bullish flags",
         "patterns: near buy zone"
       ]
     },
@@ -677,12 +676,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 44.98 = 3.1% of price",
-        "rsi_extreme": "RSI(14) 50.0",
-        "below_ema200": "Close 1,451.70 vs EMA200 1,355.60",
-        "extended_above_ema20": "Close 1,451.70 vs EMA20 1,463.66 (-0.8%)",
-        "large_day_move": "Day change +0.4%",
-        "near_52w_low": "Close 1,451.70 vs 52w low 1,030.00"
+        "atr_high": "ATR 45.89 = 3.2% of price",
+        "rsi_extreme": "RSI(14) 48.8",
+        "below_ema200": "Close 1,443.10 vs EMA200 1,356.47",
+        "extended_above_ema20": "Close 1,443.10 vs EMA20 1,461.70 (-1.3%)",
+        "large_day_move": "Day change -0.6%",
+        "near_52w_low": "Close 1,443.10 vs 52w low 1,030.00"
       },
       "conditions_on": [
         "atr_high"
@@ -707,5 +706,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T19:49:28.882517+00:00"
+  "updated_at": "2026-12-22T17:32:54.817283+00:00"
 }
