@@ -3,35 +3,30 @@
   "name": "Rail Vikas Nigam",
   "sector": "Railways",
   "indicators": {
-    "date": "2026-12-22",
-    "close": 181.6,
-    "prev_close": 181.9,
-    "change_pct": -0.16492578339747738,
-    "ema20": 186.3571235386325,
-    "ema50": 191.47896612040103,
-    "ema200": 229.25764335876335,
-    "rsi14": 40.01913876793452,
-    "macd": -2.4448632255447365,
-    "macd_signal": -2.1239873283484005,
-    "atr14": 5.613378991640973,
-    "adx14": 10.56508358022212,
-    "adx_pos": 15.063362740373092,
-    "adx_neg": 25.383988798918285,
-    "bb_high": 192.26394001084915,
-    "bb_low": 180.64105998915088,
-    "bb_mid": 186.45250000000001,
-    "vwap20": 186.8661642329606,
+    "date": "2026-12-23",
+    "close": 184.08,
+    "prev_close": 181.6,
+    "change_pct": 1.3656387665198337,
+    "ema20": 186.14025463019118,
+    "ema50": 191.1887995372573,
+    "ema200": 228.70392758362266,
+    "rsi14": 44.6841806950042,
+    "macd": -2.32670878036123,
+    "macd_signal": -2.1645316185722225,
+    "atr14": 5.740280492186614,
+    "adx14": 10.345405954961658,
+    "adx_pos": 19.837665891625175,
+    "adx_neg": 23.04976143431855,
+    "bb_high": 192.27712587096653,
+    "bb_low": 180.52687412903344,
+    "bb_mid": 186.402,
+    "vwap20": 186.65775894392934,
     "high_52w": 400.7,
     "low_52w": 176.8,
-    "volume": 6715110.0,
-    "avg_volume20": 5460779.8
+    "volume": 7885594.0,
+    "avg_volume20": 5287197.55
   },
   "price_history": [
-    {
-      "date": "2026-07-02",
-      "close": 236.85,
-      "ema50": 256.71
-    },
     {
       "date": "2026-07-03",
       "close": 235.77,
@@ -50,12 +45,12 @@
     {
       "date": "2026-07-08",
       "close": 224.73,
-      "ema50": 253.0
+      "ema50": 252.99
     },
     {
       "date": "2026-07-09",
       "close": 226.23,
-      "ema50": 251.95
+      "ema50": 251.94
     },
     {
       "date": "2026-07-10",
@@ -105,7 +100,7 @@
     {
       "date": "2026-07-23",
       "close": 224.13,
-      "ema50": 243.62
+      "ema50": 243.61
     },
     {
       "date": "2026-07-24",
@@ -115,7 +110,7 @@
     {
       "date": "2026-07-27",
       "close": 223.95,
-      "ema50": 242.13
+      "ema50": 242.12
     },
     {
       "date": "2026-07-28",
@@ -626,6 +621,11 @@
       "date": "2026-12-22",
       "close": 181.6,
       "ema50": 191.48
+    },
+    {
+      "date": "2026-12-23",
+      "close": 184.08,
+      "ema50": 191.19
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 181.60 vs EMA20 186.36",
-      "ema20_above_ema50": "EMA20 186.36 vs EMA50 191.48",
-      "ema50_above_ema200": "EMA50 191.48 vs EMA200 229.26",
-      "rsi_above_50": "RSI(14) 40.02 vs 50",
-      "macd_bullish": "MACD -2.44 vs signal -2.12",
-      "adx_trending_up": "ADX(14) 10.57 vs 20, +DI 15.06 vs -DI 25.38",
-      "price_above_vwap20": "Close 181.60 vs 20d VWAP 186.87",
-      "price_above_bb_mid": "Close 181.60 vs BB mid 186.45"
+      "price_above_ema20": "Close 184.08 vs EMA20 186.14",
+      "ema20_above_ema50": "EMA20 186.14 vs EMA50 191.19",
+      "ema50_above_ema200": "EMA50 191.19 vs EMA200 228.70",
+      "rsi_above_50": "RSI(14) 44.68 vs 50",
+      "macd_bullish": "MACD -2.33 vs signal -2.16",
+      "adx_trending_up": "ADX(14) 10.35 vs 20, +DI 19.84 vs -DI 23.05",
+      "price_above_vwap20": "Close 184.08 vs 20d VWAP 186.66",
+      "price_above_bb_mid": "Close 184.08 vs BB mid 186.40"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -659,7 +659,8 @@
       "label": "Quiet today",
       "rule": "\u22642/8 flags",
       "reasons": [
-        "0/8 bullish flags"
+        "0/8 bullish flags",
+        "patterns: volume surge"
       ]
     },
     "risk": {
@@ -672,12 +673,12 @@
         "near_52w_low": true
       },
       "conditions_detail": {
-        "atr_high": "ATR 5.61 = 3.1% of price",
-        "rsi_extreme": "RSI(14) 40.0",
-        "below_ema200": "Close 181.60 vs EMA200 229.26",
-        "extended_above_ema20": "Close 181.60 vs EMA20 186.36 (-2.6%)",
-        "large_day_move": "Day change -0.2%",
-        "near_52w_low": "Close 181.60 vs 52w low 176.80"
+        "atr_high": "ATR 5.74 = 3.1% of price",
+        "rsi_extreme": "RSI(14) 44.7",
+        "below_ema200": "Close 184.08 vs EMA200 228.70",
+        "extended_above_ema20": "Close 184.08 vs EMA20 186.14 (-1.1%)",
+        "large_day_move": "Day change +1.4%",
+        "near_52w_low": "Close 184.08 vs 52w low 176.80"
       },
       "conditions_on": [
         "atr_high",
@@ -690,7 +691,7 @@
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": false,
+      "volume_surge": true,
       "silent_accumulation": false,
       "near_buy_zone": false
     },
@@ -704,5 +705,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-22T17:34:55.153140+00:00"
+  "updated_at": "2026-12-23T17:16:43.158024+00:00"
 }
