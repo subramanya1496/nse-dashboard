@@ -3,35 +3,30 @@
   "name": "LG Electronics India",
   "sector": "Consumer Durables",
   "indicators": {
-    "date": "2026-12-24",
-    "close": 1661.1,
-    "prev_close": 1654.1,
-    "change_pct": 0.4231908590774439,
-    "ema20": 1725.4481131493105,
-    "ema50": 1722.607205920856,
-    "ema200": 1653.2503748579088,
-    "rsi14": 38.41063981032077,
-    "macd": -14.577166535385004,
-    "macd_signal": -0.6088127438094819,
-    "atr14": 45.09441073474238,
-    "adx14": 19.25147636280803,
-    "adx_pos": 14.843835958176369,
-    "adx_neg": 27.932184567521144,
-    "bb_high": 1824.0462847780116,
-    "bb_low": 1654.4437152219887,
-    "bb_mid": 1739.2450000000001,
-    "vwap20": 1733.9225181076517,
+    "date": "2026-12-28",
+    "close": 1627.7,
+    "prev_close": 1658.6,
+    "change_pct": -1.8630170022910806,
+    "ema20": 1715.9233495387186,
+    "ema50": 1718.791160167712,
+    "ema200": 1652.971514168993,
+    "rsi14": 34.24213341013049,
+    "macd": -20.508069381636005,
+    "macd_signal": -4.620572903283591,
+    "atr14": 44.49480996797507,
+    "adx14": 20.476723717055513,
+    "adx_pos": 13.969305743948457,
+    "adx_neg": 29.962740534736533,
+    "bb_high": 1828.636872104973,
+    "bb_low": 1635.2831278950266,
+    "bb_mid": 1731.9599999999998,
+    "vwap20": 1729.0725442546307,
     "high_52w": 1836.0,
     "low_52w": 1304.1,
-    "volume": 373788.0,
-    "avg_volume20": 703968.05
+    "volume": 302108.0,
+    "avg_volume20": 675126.15
   },
   "price_history": [
-    {
-      "date": "2026-07-06",
-      "close": 1560.2,
-      "ema50": 1548.65
-    },
     {
       "date": "2026-07-07",
       "close": 1572.3,
@@ -624,14 +619,19 @@
     },
     {
       "date": "2026-12-24",
-      "close": 1661.1,
-      "ema50": 1722.61
+      "close": 1658.6,
+      "ema50": 1722.51
+    },
+    {
+      "date": "2026-12-28",
+      "close": 1627.7,
+      "ema50": 1718.79
     }
   ],
   "flags": {
     "flags": {
       "price_above_ema20": false,
-      "ema20_above_ema50": true,
+      "ema20_above_ema50": false,
       "ema50_above_ema200": true,
       "rsi_above_50": false,
       "macd_bullish": false,
@@ -640,20 +640,19 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,661.10 vs EMA20 1,725.45",
-      "ema20_above_ema50": "EMA20 1,725.45 vs EMA50 1,722.61",
-      "ema50_above_ema200": "EMA50 1,722.61 vs EMA200 1,653.25",
-      "rsi_above_50": "RSI(14) 38.41 vs 50",
-      "macd_bullish": "MACD -14.58 vs signal -0.61",
-      "adx_trending_up": "ADX(14) 19.25 vs 20, +DI 14.84 vs -DI 27.93",
-      "price_above_vwap20": "Close 1,661.10 vs 20d VWAP 1,733.92",
-      "price_above_bb_mid": "Close 1,661.10 vs BB mid 1,739.25"
+      "price_above_ema20": "Close 1,627.70 vs EMA20 1,715.92",
+      "ema20_above_ema50": "EMA20 1,715.92 vs EMA50 1,718.79",
+      "ema50_above_ema200": "EMA50 1,718.79 vs EMA200 1,652.97",
+      "rsi_above_50": "RSI(14) 34.24 vs 50",
+      "macd_bullish": "MACD -20.51 vs signal -4.62",
+      "adx_trending_up": "ADX(14) 20.48 vs 20, +DI 13.97 vs -DI 29.96",
+      "price_above_vwap20": "Close 1,627.70 vs 20d VWAP 1,729.07",
+      "price_above_bb_mid": "Close 1,627.70 vs BB mid 1,731.96"
     },
     "flags_on": [
-      "ema20_above_ema50",
       "ema50_above_ema200"
     ],
-    "flag_count": 2,
+    "flag_count": 1,
     "flag_total": 8
   },
   "decision": {
@@ -662,32 +661,33 @@
       "label": "Quiet today",
       "rule": "\u22642/8 flags",
       "reasons": [
-        "2/8 bullish flags"
+        "1/8 bullish flags"
       ]
     },
     "risk": {
       "conditions": {
         "atr_high": true,
         "rsi_extreme": false,
-        "below_ema200": false,
+        "below_ema200": true,
         "extended_above_ema20": false,
         "large_day_move": false,
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 45.09 = 2.7% of price",
-        "rsi_extreme": "RSI(14) 38.4",
-        "below_ema200": "Close 1,661.10 vs EMA200 1,653.25",
-        "extended_above_ema20": "Close 1,661.10 vs EMA20 1,725.45 (-3.7%)",
-        "large_day_move": "Day change +0.4%",
-        "near_52w_low": "Close 1,661.10 vs 52w low 1,304.10"
+        "atr_high": "ATR 44.49 = 2.7% of price",
+        "rsi_extreme": "RSI(14) 34.2",
+        "below_ema200": "Close 1,627.70 vs EMA200 1,652.97",
+        "extended_above_ema20": "Close 1,627.70 vs EMA20 1,715.92 (-5.1%)",
+        "large_day_move": "Day change -1.9%",
+        "near_52w_low": "Close 1,627.70 vs 52w low 1,304.10"
       },
       "conditions_on": [
-        "atr_high"
+        "atr_high",
+        "below_ema200"
       ],
-      "condition_count": 1,
+      "condition_count": 2,
       "condition_total": 6,
-      "level": "low"
+      "level": "elevated"
     },
     "patterns": {
       "breakout": false,
@@ -697,7 +697,7 @@
     },
     "trend": {
       "daily": "neutral",
-      "weekly": "neutral",
+      "weekly": "bearish",
       "intraday": null
     }
   },
@@ -705,5 +705,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-24T17:16:22.415430+00:00"
+  "updated_at": "2026-12-28T20:50:10.275736+00:00"
 }

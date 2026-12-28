@@ -3,35 +3,30 @@
   "name": "LIC Housing Finance",
   "sector": "NBFC",
   "indicators": {
-    "date": "2026-12-24",
-    "close": 572.0,
-    "prev_close": 540.5,
-    "change_pct": 5.827937095282146,
-    "ema20": 568.7620291203508,
-    "ema50": 564.7650764093922,
-    "ema200": 549.2960743096758,
-    "rsi14": 50.83434476183021,
-    "macd": -6.254171678935563,
-    "macd_signal": -1.2813654151258886,
-    "atr14": 18.866157790796787,
-    "adx14": 21.96473800584102,
-    "adx_pos": 23.19562907961173,
-    "adx_neg": 23.256644835910766,
-    "bb_high": 624.6897752522567,
-    "bb_low": 532.2252247477433,
-    "bb_mid": 578.4575,
-    "vwap20": 586.3119023235447,
+    "date": "2026-12-28",
+    "close": 562.5,
+    "prev_close": 572.0,
+    "change_pct": -1.6608391608391608,
+    "ema20": 568.1656453946031,
+    "ema50": 564.6762477977511,
+    "ema200": 549.4101199214277,
+    "rsi14": 47.74962919909797,
+    "macd": -5.856240229696482,
+    "macd_signal": -2.1963403780011213,
+    "atr14": 19.043575091322502,
+    "adx14": 20.85023326502773,
+    "adx_pos": 24.30126376100413,
+    "adx_neg": 21.394264311455522,
+    "bb_high": 622.9539694603434,
+    "bb_low": 530.7460305396567,
+    "bb_mid": 576.85,
+    "vwap20": 585.4657913041805,
     "high_52w": 625.8,
     "low_52w": 458.9,
-    "volume": 5502509.0,
-    "avg_volume20": 2748578.45
+    "volume": 1376630.0,
+    "avg_volume20": 2720621.5
   },
   "price_history": [
-    {
-      "date": "2026-07-06",
-      "close": 548.85,
-      "ema50": 547.2
-    },
     {
       "date": "2026-07-07",
       "close": 543.55,
@@ -626,46 +621,50 @@
       "date": "2026-12-24",
       "close": 572.0,
       "ema50": 564.77
+    },
+    {
+      "date": "2026-12-28",
+      "close": 562.5,
+      "ema50": 564.68
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
-      "rsi_above_50": true,
+      "rsi_above_50": false,
       "macd_bullish": false,
-      "adx_trending_up": false,
+      "adx_trending_up": true,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 572.00 vs EMA20 568.76",
-      "ema20_above_ema50": "EMA20 568.76 vs EMA50 564.77",
-      "ema50_above_ema200": "EMA50 564.77 vs EMA200 549.30",
-      "rsi_above_50": "RSI(14) 50.83 vs 50",
-      "macd_bullish": "MACD -6.25 vs signal -1.28",
-      "adx_trending_up": "ADX(14) 21.96 vs 20, +DI 23.20 vs -DI 23.26",
-      "price_above_vwap20": "Close 572.00 vs 20d VWAP 586.31",
-      "price_above_bb_mid": "Close 572.00 vs BB mid 578.46"
+      "price_above_ema20": "Close 562.50 vs EMA20 568.17",
+      "ema20_above_ema50": "EMA20 568.17 vs EMA50 564.68",
+      "ema50_above_ema200": "EMA50 564.68 vs EMA200 549.41",
+      "rsi_above_50": "RSI(14) 47.75 vs 50",
+      "macd_bullish": "MACD -5.86 vs signal -2.20",
+      "adx_trending_up": "ADX(14) 20.85 vs 20, +DI 24.30 vs -DI 21.39",
+      "price_above_vwap20": "Close 562.50 vs 20d VWAP 585.47",
+      "price_above_bb_mid": "Close 562.50 vs BB mid 576.85"
     },
     "flags_on": [
-      "price_above_ema20",
       "ema20_above_ema50",
       "ema50_above_ema200",
-      "rsi_above_50"
+      "adx_trending_up"
     ],
-    "flag_count": 4,
+    "flag_count": 3,
     "flag_total": 8
   },
   "decision": {
     "attention": {
-      "tier": 3,
-      "label": "Potential setup",
-      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
+      "tier": 2,
+      "label": "Monitor",
+      "rule": "3\u20134/8 flags",
       "reasons": [
-        "4/8 bullish flags",
-        "patterns: volume surge, near buy zone"
+        "3/8 bullish flags",
+        "patterns: near buy zone"
       ]
     },
     "risk": {
@@ -674,34 +673,33 @@
         "rsi_extreme": false,
         "below_ema200": false,
         "extended_above_ema20": false,
-        "large_day_move": true,
+        "large_day_move": false,
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 18.87 = 3.3% of price",
-        "rsi_extreme": "RSI(14) 50.8",
-        "below_ema200": "Close 572.00 vs EMA200 549.30",
-        "extended_above_ema20": "Close 572.00 vs EMA20 568.76 (+0.6%)",
-        "large_day_move": "Day change +5.8%",
-        "near_52w_low": "Close 572.00 vs 52w low 458.90"
+        "atr_high": "ATR 19.04 = 3.4% of price",
+        "rsi_extreme": "RSI(14) 47.7",
+        "below_ema200": "Close 562.50 vs EMA200 549.41",
+        "extended_above_ema20": "Close 562.50 vs EMA20 568.17 (-1.0%)",
+        "large_day_move": "Day change -1.7%",
+        "near_52w_low": "Close 562.50 vs 52w low 458.90"
       },
       "conditions_on": [
-        "atr_high",
-        "large_day_move"
+        "atr_high"
       ],
-      "condition_count": 2,
+      "condition_count": 1,
       "condition_total": 6,
-      "level": "elevated"
+      "level": "low"
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": true,
+      "volume_surge": false,
       "silent_accumulation": false,
       "near_buy_zone": true
     },
     "trend": {
-      "daily": "bullish",
-      "weekly": "bullish",
+      "daily": "neutral",
+      "weekly": "neutral",
       "intraday": null
     }
   },
@@ -709,5 +707,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-24T17:16:22.810893+00:00"
+  "updated_at": "2026-12-28T20:50:10.673450+00:00"
 }
