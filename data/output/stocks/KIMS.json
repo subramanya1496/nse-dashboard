@@ -3,35 +3,30 @@
   "name": "Krishna Institute of Medical Sciences",
   "sector": "Healthcare",
   "indicators": {
-    "date": "2026-12-28",
-    "close": 762.4,
-    "prev_close": 746.4,
-    "change_pct": 2.1436227224008575,
-    "ema20": 759.6773933682672,
-    "ema50": 754.3554094888929,
-    "ema200": 743.7996140021426,
-    "rsi14": 51.766438013810216,
-    "macd": 1.3621597651842876,
-    "macd_signal": 2.8857293721824093,
-    "atr14": 21.503103845064192,
-    "adx14": 17.760392498101023,
-    "adx_pos": 15.830984730900822,
-    "adx_neg": 17.703400323443685,
-    "bb_high": 785.9554445345518,
-    "bb_low": 740.3595554654482,
-    "bb_mid": 763.1575,
-    "vwap20": 766.9689920875995,
+    "date": "2026-12-29",
+    "close": 752.95,
+    "prev_close": 762.4,
+    "change_pct": -1.2395068205666226,
+    "ema20": 759.036689237956,
+    "ema50": 754.3002953912892,
+    "ema200": 743.8906626190367,
+    "rsi14": 47.92935761835418,
+    "macd": 0.7126620094675218,
+    "macd_signal": 2.451115899639432,
+    "atr14": 21.152882141845314,
+    "adx14": 16.89061940479144,
+    "adx_pos": 14.943586757092131,
+    "adx_neg": 16.711045025046896,
+    "bb_high": 783.7416498694299,
+    "bb_low": 739.9183501305702,
+    "bb_mid": 761.83,
+    "vwap20": 763.2605688768236,
     "high_52w": 858.0,
     "low_52w": 575.8,
-    "volume": 296702.0,
-    "avg_volume20": 230680.1
+    "volume": 1771286.0,
+    "avg_volume20": 304788.3
   },
   "price_history": [
-    {
-      "date": "2026-07-07",
-      "close": 805.65,
-      "ema50": 767.14
-    },
     {
       "date": "2026-07-08",
       "close": 805.95,
@@ -626,46 +621,49 @@
       "date": "2026-12-28",
       "close": 762.4,
       "ema50": 754.36
+    },
+    {
+      "date": "2026-12-29",
+      "close": 752.95,
+      "ema50": 754.3
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
-      "rsi_above_50": true,
+      "rsi_above_50": false,
       "macd_bullish": false,
       "adx_trending_up": false,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 762.40 vs EMA20 759.68",
-      "ema20_above_ema50": "EMA20 759.68 vs EMA50 754.36",
-      "ema50_above_ema200": "EMA50 754.36 vs EMA200 743.80",
-      "rsi_above_50": "RSI(14) 51.77 vs 50",
-      "macd_bullish": "MACD 1.36 vs signal 2.89",
-      "adx_trending_up": "ADX(14) 17.76 vs 20, +DI 15.83 vs -DI 17.70",
-      "price_above_vwap20": "Close 762.40 vs 20d VWAP 766.97",
-      "price_above_bb_mid": "Close 762.40 vs BB mid 763.16"
+      "price_above_ema20": "Close 752.95 vs EMA20 759.04",
+      "ema20_above_ema50": "EMA20 759.04 vs EMA50 754.30",
+      "ema50_above_ema200": "EMA50 754.30 vs EMA200 743.89",
+      "rsi_above_50": "RSI(14) 47.93 vs 50",
+      "macd_bullish": "MACD 0.71 vs signal 2.45",
+      "adx_trending_up": "ADX(14) 16.89 vs 20, +DI 14.94 vs -DI 16.71",
+      "price_above_vwap20": "Close 752.95 vs 20d VWAP 763.26",
+      "price_above_bb_mid": "Close 752.95 vs BB mid 761.83"
     },
     "flags_on": [
-      "price_above_ema20",
       "ema20_above_ema50",
-      "ema50_above_ema200",
-      "rsi_above_50"
+      "ema50_above_ema200"
     ],
-    "flag_count": 4,
+    "flag_count": 2,
     "flag_total": 8
   },
   "decision": {
     "attention": {
-      "tier": 3,
-      "label": "Potential setup",
-      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
+      "tier": 1,
+      "label": "Quiet today",
+      "rule": "\u22642/8 flags",
       "reasons": [
-        "4/8 bullish flags",
-        "patterns: near buy zone"
+        "2/8 bullish flags",
+        "patterns: volume surge, near buy zone"
       ]
     },
     "risk": {
@@ -678,12 +676,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 21.50 = 2.8% of price",
-        "rsi_extreme": "RSI(14) 51.8",
-        "below_ema200": "Close 762.40 vs EMA200 743.80",
-        "extended_above_ema20": "Close 762.40 vs EMA20 759.68 (+0.4%)",
-        "large_day_move": "Day change +2.1%",
-        "near_52w_low": "Close 762.40 vs 52w low 575.80"
+        "atr_high": "ATR 21.15 = 2.8% of price",
+        "rsi_extreme": "RSI(14) 47.9",
+        "below_ema200": "Close 752.95 vs EMA200 743.89",
+        "extended_above_ema20": "Close 752.95 vs EMA20 759.04 (-0.8%)",
+        "large_day_move": "Day change -1.2%",
+        "near_52w_low": "Close 752.95 vs 52w low 575.80"
       },
       "conditions_on": [
         "atr_high"
@@ -694,12 +692,12 @@
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": false,
+      "volume_surge": true,
       "silent_accumulation": false,
       "near_buy_zone": true
     },
     "trend": {
-      "daily": "bullish",
+      "daily": "neutral",
       "weekly": "bullish",
       "intraday": null
     }
@@ -708,5 +706,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-28T20:50:07.474824+00:00"
+  "updated_at": "2026-12-29T17:58:40.153183+00:00"
 }

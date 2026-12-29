@@ -3,35 +3,30 @@
   "name": "Delhivery Ltd",
   "sector": "Logistics",
   "indicators": {
-    "date": "2026-12-28",
-    "close": 457.0,
-    "prev_close": 459.15,
-    "change_pct": -0.4682565610366933,
-    "ema20": 461.48504375900245,
-    "ema50": 450.24989971497604,
-    "ema200": 446.1772649779822,
-    "rsi14": 48.67457614923721,
-    "macd": 4.619725939964155,
-    "macd_signal": 7.634159133292373,
-    "atr14": 11.13647774803583,
-    "adx14": 25.930702740183573,
-    "adx_pos": 18.5837882929461,
-    "adx_neg": 18.92411265072691,
-    "bb_high": 476.1863529480799,
-    "bb_low": 453.73864705192005,
-    "bb_mid": 464.9625,
-    "vwap20": 467.45385779222585,
+    "date": "2026-12-29",
+    "close": 459.7,
+    "prev_close": 457.0,
+    "change_pct": 0.5908096280087503,
+    "ema20": 461.3150395914784,
+    "ema50": 450.6204918830162,
+    "ema200": 446.3118195553157,
+    "rsi14": 51.253717581483976,
+    "macd": 3.9794849918735054,
+    "macd_signal": 6.9032243050085995,
+    "atr14": 10.730300766033269,
+    "adx14": 24.14331971956528,
+    "adx_pos": 17.909585075556674,
+    "adx_neg": 18.237562770033165,
+    "bb_high": 476.16386395197543,
+    "bb_low": 453.25113604802453,
+    "bb_mid": 464.7075,
+    "vwap20": 467.5964862888289,
     "high_52w": 524.0,
     "low_52w": 364.65,
-    "volume": 1459780.0,
-    "avg_volume20": 2548134.25
+    "volume": 658367.0,
+    "avg_volume20": 2393186.65
   },
   "price_history": [
-    {
-      "date": "2026-07-07",
-      "close": 517.9,
-      "ema50": 464.97
-    },
     {
       "date": "2026-07-08",
       "close": 501.8,
@@ -626,6 +621,11 @@
       "date": "2026-12-28",
       "close": 457.0,
       "ema50": 450.25
+    },
+    {
+      "date": "2026-12-29",
+      "close": 459.7,
+      "ema50": 450.62
     }
   ],
   "flags": {
@@ -633,36 +633,37 @@
       "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
-      "rsi_above_50": false,
+      "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": false,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 457.00 vs EMA20 461.49",
-      "ema20_above_ema50": "EMA20 461.49 vs EMA50 450.25",
-      "ema50_above_ema200": "EMA50 450.25 vs EMA200 446.18",
-      "rsi_above_50": "RSI(14) 48.67 vs 50",
-      "macd_bullish": "MACD 4.62 vs signal 7.63",
-      "adx_trending_up": "ADX(14) 25.93 vs 20, +DI 18.58 vs -DI 18.92",
-      "price_above_vwap20": "Close 457.00 vs 20d VWAP 467.45",
-      "price_above_bb_mid": "Close 457.00 vs BB mid 464.96"
+      "price_above_ema20": "Close 459.70 vs EMA20 461.32",
+      "ema20_above_ema50": "EMA20 461.32 vs EMA50 450.62",
+      "ema50_above_ema200": "EMA50 450.62 vs EMA200 446.31",
+      "rsi_above_50": "RSI(14) 51.25 vs 50",
+      "macd_bullish": "MACD 3.98 vs signal 6.90",
+      "adx_trending_up": "ADX(14) 24.14 vs 20, +DI 17.91 vs -DI 18.24",
+      "price_above_vwap20": "Close 459.70 vs 20d VWAP 467.60",
+      "price_above_bb_mid": "Close 459.70 vs BB mid 464.71"
     },
     "flags_on": [
       "ema20_above_ema50",
-      "ema50_above_ema200"
+      "ema50_above_ema200",
+      "rsi_above_50"
     ],
-    "flag_count": 2,
+    "flag_count": 3,
     "flag_total": 8
   },
   "decision": {
     "attention": {
-      "tier": 1,
-      "label": "Quiet today",
-      "rule": "\u22642/8 flags",
+      "tier": 2,
+      "label": "Monitor",
+      "rule": "3\u20134/8 flags",
       "reasons": [
-        "2/8 bullish flags",
+        "3/8 bullish flags",
         "patterns: near buy zone"
       ]
     },
@@ -676,12 +677,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 11.14 = 2.4% of price",
-        "rsi_extreme": "RSI(14) 48.7",
-        "below_ema200": "Close 457.00 vs EMA200 446.18",
-        "extended_above_ema20": "Close 457.00 vs EMA20 461.49 (-1.0%)",
-        "large_day_move": "Day change -0.5%",
-        "near_52w_low": "Close 457.00 vs 52w low 364.65"
+        "atr_high": "ATR 10.73 = 2.3% of price",
+        "rsi_extreme": "RSI(14) 51.3",
+        "below_ema200": "Close 459.70 vs EMA200 446.31",
+        "extended_above_ema20": "Close 459.70 vs EMA20 461.32 (-0.4%)",
+        "large_day_move": "Day change +0.6%",
+        "near_52w_low": "Close 459.70 vs 52w low 364.65"
       },
       "conditions_on": [],
       "condition_count": 0,
@@ -704,5 +705,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-28T20:49:00.520366+00:00"
+  "updated_at": "2026-12-29T17:57:28.562707+00:00"
 }

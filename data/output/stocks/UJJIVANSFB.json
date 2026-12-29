@@ -3,35 +3,30 @@
   "name": "Ujjivan Small Finance Bank",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-12-28",
-    "close": 52.93,
-    "prev_close": 53.25,
-    "change_pct": -0.6009389671361508,
-    "ema20": 53.375634055377255,
-    "ema50": 56.488067688453945,
-    "ema200": 59.2051231519581,
-    "rsi14": 44.30488393708569,
-    "macd": -1.6714294370894223,
-    "macd_signal": -1.910760906441779,
-    "atr14": 2.008491172009369,
-    "adx14": 30.310820539176127,
-    "adx_pos": 18.222387104736082,
-    "adx_neg": 27.309066233827973,
-    "bb_high": 56.857610917600574,
-    "bb_low": 49.32938908239944,
-    "bb_mid": 53.093500000000006,
-    "vwap20": 52.90954403495311,
+    "date": "2026-12-29",
+    "close": 53.35,
+    "prev_close": 52.93,
+    "change_pct": 0.7935008501794856,
+    "ema20": 53.3731927167699,
+    "ema50": 56.365006210475364,
+    "ema200": 59.14686322009782,
+    "rsi14": 46.30270977476752,
+    "macd": -1.4740539939322304,
+    "macd_signal": -1.8234195239398694,
+    "atr14": 1.963598945437271,
+    "adx14": 29.45747135081701,
+    "adx_pos": 17.889656438140815,
+    "adx_neg": 25.93816833337493,
+    "bb_high": 56.418060312021055,
+    "bb_low": 49.47493968797893,
+    "bb_mid": 52.94649999999999,
+    "vwap20": 52.75419473672024,
     "high_52w": 73.94,
     "low_52w": 48.8,
-    "volume": 11930989.0,
-    "avg_volume20": 20183616.55
+    "volume": 9548301.0,
+    "avg_volume20": 19889448.15
   },
   "price_history": [
-    {
-      "date": "2026-07-07",
-      "close": 61.62,
-      "ema50": 57.01
-    },
     {
       "date": "2026-07-08",
       "close": 59.63,
@@ -626,6 +621,11 @@
       "date": "2026-12-28",
       "close": 52.93,
       "ema50": 56.49
+    },
+    {
+      "date": "2026-12-29",
+      "close": 53.35,
+      "ema50": 56.37
     }
   ],
   "flags": {
@@ -637,32 +637,33 @@
       "macd_bullish": true,
       "adx_trending_up": false,
       "price_above_vwap20": true,
-      "price_above_bb_mid": false
+      "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 52.93 vs EMA20 53.38",
-      "ema20_above_ema50": "EMA20 53.38 vs EMA50 56.49",
-      "ema50_above_ema200": "EMA50 56.49 vs EMA200 59.21",
-      "rsi_above_50": "RSI(14) 44.30 vs 50",
-      "macd_bullish": "MACD -1.67 vs signal -1.91",
-      "adx_trending_up": "ADX(14) 30.31 vs 20, +DI 18.22 vs -DI 27.31",
-      "price_above_vwap20": "Close 52.93 vs 20d VWAP 52.91",
-      "price_above_bb_mid": "Close 52.93 vs BB mid 53.09"
+      "price_above_ema20": "Close 53.35 vs EMA20 53.37",
+      "ema20_above_ema50": "EMA20 53.37 vs EMA50 56.37",
+      "ema50_above_ema200": "EMA50 56.37 vs EMA200 59.15",
+      "rsi_above_50": "RSI(14) 46.30 vs 50",
+      "macd_bullish": "MACD -1.47 vs signal -1.82",
+      "adx_trending_up": "ADX(14) 29.46 vs 20, +DI 17.89 vs -DI 25.94",
+      "price_above_vwap20": "Close 53.35 vs 20d VWAP 52.75",
+      "price_above_bb_mid": "Close 53.35 vs BB mid 52.95"
     },
     "flags_on": [
       "macd_bullish",
-      "price_above_vwap20"
+      "price_above_vwap20",
+      "price_above_bb_mid"
     ],
-    "flag_count": 2,
+    "flag_count": 3,
     "flag_total": 8
   },
   "decision": {
     "attention": {
-      "tier": 1,
-      "label": "Quiet today",
-      "rule": "\u22642/8 flags",
+      "tier": 2,
+      "label": "Monitor",
+      "rule": "3\u20134/8 flags",
       "reasons": [
-        "2/8 bullish flags"
+        "3/8 bullish flags"
       ]
     },
     "risk": {
@@ -675,12 +676,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 2.01 = 3.8% of price",
-        "rsi_extreme": "RSI(14) 44.3",
-        "below_ema200": "Close 52.93 vs EMA200 59.21",
-        "extended_above_ema20": "Close 52.93 vs EMA20 53.38 (-0.8%)",
-        "large_day_move": "Day change -0.6%",
-        "near_52w_low": "Close 52.93 vs 52w low 48.80"
+        "atr_high": "ATR 1.96 = 3.7% of price",
+        "rsi_extreme": "RSI(14) 46.3",
+        "below_ema200": "Close 53.35 vs EMA200 59.15",
+        "extended_above_ema20": "Close 53.35 vs EMA20 53.37 (-0.0%)",
+        "large_day_move": "Day change +0.8%",
+        "near_52w_low": "Close 53.35 vs 52w low 48.80"
       },
       "conditions_on": [
         "atr_high",
@@ -706,5 +707,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-28T20:52:05.237730+00:00"
+  "updated_at": "2026-12-29T18:00:34.905906+00:00"
 }

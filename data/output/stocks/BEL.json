@@ -3,35 +3,30 @@
   "name": "Bharat Electronics",
   "sector": "Defence",
   "indicators": {
-    "date": "2026-12-28",
-    "close": 413.8,
-    "prev_close": 412.4,
-    "change_pct": 0.33947623666344184,
-    "ema20": 416.9046290178977,
-    "ema50": 407.76478489199815,
-    "ema200": 407.2507789040079,
-    "rsi14": 49.58113350706513,
-    "macd": 4.564405699882741,
-    "macd_signal": 6.403428779804091,
-    "atr14": 8.919480264996093,
-    "adx14": 18.069964817536867,
-    "adx_pos": 20.452230443977022,
-    "adx_neg": 21.877909815766984,
-    "bb_high": 430.3476801601833,
-    "bb_low": 409.0123198398167,
-    "bb_mid": 419.68,
-    "vwap20": 418.486164961106,
+    "date": "2026-12-29",
+    "close": 400.0,
+    "prev_close": 413.8,
+    "change_pct": -3.334944417593043,
+    "ema20": 415.2946643495265,
+    "ema50": 407.4602835236845,
+    "ema200": 407.17863185023674,
+    "rsi14": 39.40030741574802,
+    "macd": 2.69555581857054,
+    "macd_signal": 5.661854187557382,
+    "atr14": 9.4216602460678,
+    "adx14": 18.302198995228213,
+    "adx_pos": 17.97910645504247,
+    "adx_neg": 27.723462345804702,
+    "bb_high": 432.33148555065844,
+    "bb_low": 405.96351444934163,
+    "bb_mid": 419.14750000000004,
+    "vwap20": 417.9296147294294,
     "high_52w": 473.45,
     "low_52w": 354.55,
-    "volume": 4985339.0,
-    "avg_volume20": 12348128.7
+    "volume": 16177036.0,
+    "avg_volume20": 11560154.1
   },
   "price_history": [
-    {
-      "date": "2026-07-07",
-      "close": 419.15,
-      "ema50": 420.32
-    },
     {
       "date": "2026-07-08",
       "close": 407.6,
@@ -626,6 +621,11 @@
       "date": "2026-12-28",
       "close": 413.8,
       "ema50": 407.76
+    },
+    {
+      "date": "2026-12-29",
+      "close": 400.0,
+      "ema50": 407.46
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 413.80 vs EMA20 416.90",
-      "ema20_above_ema50": "EMA20 416.90 vs EMA50 407.76",
-      "ema50_above_ema200": "EMA50 407.76 vs EMA200 407.25",
-      "rsi_above_50": "RSI(14) 49.58 vs 50",
-      "macd_bullish": "MACD 4.56 vs signal 6.40",
-      "adx_trending_up": "ADX(14) 18.07 vs 20, +DI 20.45 vs -DI 21.88",
-      "price_above_vwap20": "Close 413.80 vs 20d VWAP 418.49",
-      "price_above_bb_mid": "Close 413.80 vs BB mid 419.68"
+      "price_above_ema20": "Close 400.00 vs EMA20 415.29",
+      "ema20_above_ema50": "EMA20 415.29 vs EMA50 407.46",
+      "ema50_above_ema200": "EMA50 407.46 vs EMA200 407.18",
+      "rsi_above_50": "RSI(14) 39.40 vs 50",
+      "macd_bullish": "MACD 2.70 vs signal 5.66",
+      "adx_trending_up": "ADX(14) 18.30 vs 20, +DI 17.98 vs -DI 27.72",
+      "price_above_vwap20": "Close 400.00 vs 20d VWAP 417.93",
+      "price_above_bb_mid": "Close 400.00 vs BB mid 419.15"
     },
     "flags_on": [
       "ema20_above_ema50",
@@ -670,21 +670,23 @@
       "conditions": {
         "atr_high": false,
         "rsi_extreme": false,
-        "below_ema200": false,
+        "below_ema200": true,
         "extended_above_ema20": false,
         "large_day_move": false,
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 8.92 = 2.2% of price",
-        "rsi_extreme": "RSI(14) 49.6",
-        "below_ema200": "Close 413.80 vs EMA200 407.25",
-        "extended_above_ema20": "Close 413.80 vs EMA20 416.90 (-0.7%)",
-        "large_day_move": "Day change +0.3%",
-        "near_52w_low": "Close 413.80 vs 52w low 354.55"
+        "atr_high": "ATR 9.42 = 2.4% of price",
+        "rsi_extreme": "RSI(14) 39.4",
+        "below_ema200": "Close 400.00 vs EMA200 407.18",
+        "extended_above_ema20": "Close 400.00 vs EMA20 415.29 (-3.7%)",
+        "large_day_move": "Day change -3.3%",
+        "near_52w_low": "Close 400.00 vs 52w low 354.55"
       },
-      "conditions_on": [],
-      "condition_count": 0,
+      "conditions_on": [
+        "below_ema200"
+      ],
+      "condition_count": 1,
       "condition_total": 6,
       "level": "low"
     },
@@ -695,8 +697,8 @@
       "near_buy_zone": true
     },
     "trend": {
-      "daily": "bullish",
-      "weekly": "bullish",
+      "daily": "neutral",
+      "weekly": "neutral",
       "intraday": null
     }
   },
@@ -704,5 +706,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-28T20:48:13.841229+00:00"
+  "updated_at": "2026-12-29T17:56:44.526527+00:00"
 }

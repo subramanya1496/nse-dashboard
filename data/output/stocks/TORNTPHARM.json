@@ -3,35 +3,30 @@
   "name": "Torrent Pharmaceuticals",
   "sector": "Pharma",
   "indicators": {
-    "date": "2026-12-28",
-    "close": 5180.0,
-    "prev_close": 5115.0,
-    "change_pct": 1.270772238514174,
-    "ema20": 5066.505696489919,
-    "ema50": 4941.549825286345,
-    "ema200": 4651.828392917326,
-    "rsi14": 60.61600055008496,
-    "macd": 84.62138168435285,
-    "macd_signal": 89.05494464025608,
-    "atr14": 112.20414674040353,
-    "adx14": 37.423018110731036,
-    "adx_pos": 24.67856348845718,
-    "adx_neg": 10.75122109036242,
-    "bb_high": 5257.658073396357,
-    "bb_low": 4921.2519266036425,
-    "bb_mid": 5089.455,
-    "vwap20": 5084.47538736961,
+    "date": "2026-12-29",
+    "close": 5150.0,
+    "prev_close": 5180.0,
+    "change_pct": -0.5791505791505791,
+    "ema20": 5074.45753491945,
+    "ema50": 4949.724341941783,
+    "ema200": 4656.785324331084,
+    "rsi14": 58.20496988923847,
+    "macd": 81.05152459080637,
+    "macd_signal": 87.45426063036614,
+    "atr14": 112.725279116089,
+    "adx14": 37.64007119874284,
+    "adx_pos": 23.44352023478896,
+    "adx_neg": 9.937123736431737,
+    "bb_high": 5253.95469426487,
+    "bb_low": 4922.29530573513,
+    "bb_mid": 5088.125,
+    "vwap20": 5087.093050440195,
     "high_52w": 5319.5,
     "low_52w": 3695.0,
-    "volume": 220601.0,
-    "avg_volume20": 321706.1
+    "volume": 484337.0,
+    "avg_volume20": 297972.35
   },
   "price_history": [
-    {
-      "date": "2026-07-07",
-      "close": 4856.7,
-      "ema50": 4469.06
-    },
     {
       "date": "2026-07-08",
       "close": 4866.4,
@@ -626,6 +621,11 @@
       "date": "2026-12-28",
       "close": 5180.0,
       "ema50": 4941.55
+    },
+    {
+      "date": "2026-12-29",
+      "close": 5150.0,
+      "ema50": 4949.72
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 5,180.00 vs EMA20 5,066.51",
-      "ema20_above_ema50": "EMA20 5,066.51 vs EMA50 4,941.55",
-      "ema50_above_ema200": "EMA50 4,941.55 vs EMA200 4,651.83",
-      "rsi_above_50": "RSI(14) 60.62 vs 50",
-      "macd_bullish": "MACD 84.62 vs signal 89.05",
-      "adx_trending_up": "ADX(14) 37.42 vs 20, +DI 24.68 vs -DI 10.75",
-      "price_above_vwap20": "Close 5,180.00 vs 20d VWAP 5,084.48",
-      "price_above_bb_mid": "Close 5,180.00 vs BB mid 5,089.45"
+      "price_above_ema20": "Close 5,150.00 vs EMA20 5,074.46",
+      "ema20_above_ema50": "EMA20 5,074.46 vs EMA50 4,949.72",
+      "ema50_above_ema200": "EMA50 4,949.72 vs EMA200 4,656.79",
+      "rsi_above_50": "RSI(14) 58.20 vs 50",
+      "macd_bullish": "MACD 81.05 vs signal 87.45",
+      "adx_trending_up": "ADX(14) 37.64 vs 20, +DI 23.44 vs -DI 9.94",
+      "price_above_vwap20": "Close 5,150.00 vs 20d VWAP 5,087.09",
+      "price_above_bb_mid": "Close 5,150.00 vs BB mid 5,088.12"
     },
     "flags_on": [
       "price_above_ema20",
@@ -663,11 +663,12 @@
   },
   "decision": {
     "attention": {
-      "tier": 3,
-      "label": "Potential setup",
-      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
+      "tier": 5,
+      "label": "Immediate attention",
+      "rule": "\u22657/8 flags and (breakout or volume \u22651.4\u00d7 20d avg)",
       "reasons": [
-        "7/8 bullish flags"
+        "7/8 bullish flags",
+        "patterns: volume surge, silent accumulation, near buy zone"
       ]
     },
     "risk": {
@@ -680,12 +681,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 112.20 = 2.2% of price",
-        "rsi_extreme": "RSI(14) 60.6",
-        "below_ema200": "Close 5,180.00 vs EMA200 4,651.83",
-        "extended_above_ema20": "Close 5,180.00 vs EMA20 5,066.51 (+2.2%)",
-        "large_day_move": "Day change +1.3%",
-        "near_52w_low": "Close 5,180.00 vs 52w low 3,695.00"
+        "atr_high": "ATR 112.73 = 2.2% of price",
+        "rsi_extreme": "RSI(14) 58.2",
+        "below_ema200": "Close 5,150.00 vs EMA200 4,656.79",
+        "extended_above_ema20": "Close 5,150.00 vs EMA20 5,074.46 (+1.5%)",
+        "large_day_move": "Day change -0.6%",
+        "near_52w_low": "Close 5,150.00 vs 52w low 3,695.00"
       },
       "conditions_on": [],
       "condition_count": 0,
@@ -694,9 +695,9 @@
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": false,
-      "silent_accumulation": false,
-      "near_buy_zone": false
+      "volume_surge": true,
+      "silent_accumulation": true,
+      "near_buy_zone": true
     },
     "trend": {
       "daily": "bullish",
@@ -708,5 +709,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-28T20:52:03.630642+00:00"
+  "updated_at": "2026-12-29T18:00:35.309405+00:00"
 }

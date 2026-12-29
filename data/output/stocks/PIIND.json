@@ -3,35 +3,30 @@
   "name": "PI Industries",
   "sector": "Chemicals",
   "indicators": {
-    "date": "2026-12-28",
-    "close": 1291.2,
-    "prev_close": 1278.0,
-    "change_pct": 1.0328638497652618,
-    "ema20": 1430.440576100815,
-    "ema50": 1674.9668876636404,
-    "ema200": 2343.786797426221,
-    "rsi14": 27.31758848348869,
-    "macd": -127.32660604994294,
-    "macd_signal": -126.17210277441205,
-    "atr14": 53.45316506315478,
-    "adx14": 50.761725099709864,
-    "adx_pos": 9.063755840028712,
-    "adx_neg": 37.942522682908866,
-    "bb_high": 1771.3923860204372,
-    "bb_low": 1142.2776139795628,
-    "bb_mid": 1456.835,
-    "vwap20": 1495.959846014847,
+    "date": "2026-12-29",
+    "close": 1270.0,
+    "prev_close": 1291.2,
+    "change_pct": -1.6418835192069425,
+    "ema20": 1415.1605212340708,
+    "ema50": 1659.0858332454584,
+    "ema200": 2333.1023516806863,
+    "rsi14": 26.07227853151936,
+    "macd": -124.79683904197373,
+    "macd_signal": -125.8970500279244,
+    "atr14": 51.37793898721515,
+    "adx14": 51.42616615566944,
+    "adx_pos": 9.145564656734134,
+    "adx_neg": 36.65542557502877,
+    "bb_high": 1753.0678211408294,
+    "bb_low": 1124.7021788591705,
+    "bb_mid": 1438.885,
+    "vwap20": 1453.227865796608,
     "high_52w": 3400.0,
     "low_52w": 1270.0,
-    "volume": 349055.0,
-    "avg_volume20": 2055390.8
+    "volume": 289653.0,
+    "avg_volume20": 1578652.1
   },
   "price_history": [
-    {
-      "date": "2026-07-07",
-      "close": 2652.3,
-      "ema50": 2814.79
-    },
     {
       "date": "2026-07-08",
       "close": 2572.3,
@@ -626,6 +621,11 @@
       "date": "2026-12-28",
       "close": 1291.2,
       "ema50": 1674.97
+    },
+    {
+      "date": "2026-12-29",
+      "close": 1270.0,
+      "ema50": 1659.09
     }
   ],
   "flags": {
@@ -634,23 +634,25 @@
       "ema20_above_ema50": false,
       "ema50_above_ema200": false,
       "rsi_above_50": false,
-      "macd_bullish": false,
+      "macd_bullish": true,
       "adx_trending_up": false,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,291.20 vs EMA20 1,430.44",
-      "ema20_above_ema50": "EMA20 1,430.44 vs EMA50 1,674.97",
-      "ema50_above_ema200": "EMA50 1,674.97 vs EMA200 2,343.79",
-      "rsi_above_50": "RSI(14) 27.32 vs 50",
-      "macd_bullish": "MACD -127.33 vs signal -126.17",
-      "adx_trending_up": "ADX(14) 50.76 vs 20, +DI 9.06 vs -DI 37.94",
-      "price_above_vwap20": "Close 1,291.20 vs 20d VWAP 1,495.96",
-      "price_above_bb_mid": "Close 1,291.20 vs BB mid 1,456.84"
+      "price_above_ema20": "Close 1,270.00 vs EMA20 1,415.16",
+      "ema20_above_ema50": "EMA20 1,415.16 vs EMA50 1,659.09",
+      "ema50_above_ema200": "EMA50 1,659.09 vs EMA200 2,333.10",
+      "rsi_above_50": "RSI(14) 26.07 vs 50",
+      "macd_bullish": "MACD -124.80 vs signal -125.90",
+      "adx_trending_up": "ADX(14) 51.43 vs 20, +DI 9.15 vs -DI 36.66",
+      "price_above_vwap20": "Close 1,270.00 vs 20d VWAP 1,453.23",
+      "price_above_bb_mid": "Close 1,270.00 vs BB mid 1,438.88"
     },
-    "flags_on": [],
-    "flag_count": 0,
+    "flags_on": [
+      "macd_bullish"
+    ],
+    "flag_count": 1,
     "flag_total": 8
   },
   "decision": {
@@ -659,7 +661,7 @@
       "label": "Quiet today",
       "rule": "\u22642/8 flags",
       "reasons": [
-        "0/8 bullish flags"
+        "1/8 bullish flags"
       ]
     },
     "risk": {
@@ -672,12 +674,12 @@
         "near_52w_low": true
       },
       "conditions_detail": {
-        "atr_high": "ATR 53.45 = 4.1% of price",
-        "rsi_extreme": "RSI(14) 27.3",
-        "below_ema200": "Close 1,291.20 vs EMA200 2,343.79",
-        "extended_above_ema20": "Close 1,291.20 vs EMA20 1,430.44 (-9.7%)",
-        "large_day_move": "Day change +1.0%",
-        "near_52w_low": "Close 1,291.20 vs 52w low 1,270.00"
+        "atr_high": "ATR 51.38 = 4.0% of price",
+        "rsi_extreme": "RSI(14) 26.1",
+        "below_ema200": "Close 1,270.00 vs EMA200 2,333.10",
+        "extended_above_ema20": "Close 1,270.00 vs EMA20 1,415.16 (-10.3%)",
+        "large_day_move": "Day change -1.6%",
+        "near_52w_low": "Close 1,270.00 vs 52w low 1,270.00"
       },
       "conditions_on": [
         "atr_high",
@@ -704,5 +706,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-28T20:51:05.475443+00:00"
+  "updated_at": "2026-12-29T17:59:35.859244+00:00"
 }

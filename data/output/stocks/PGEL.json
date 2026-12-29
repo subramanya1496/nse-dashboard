@@ -3,35 +3,30 @@
   "name": "PG Electroplast",
   "sector": "Electronics",
   "indicators": {
-    "date": "2026-12-28",
-    "close": 549.45,
-    "prev_close": 539.3,
-    "change_pct": 1.8820693491563307,
-    "ema20": 554.2489213758334,
-    "ema50": 551.8653244560512,
-    "ema200": 548.5988333075211,
-    "rsi14": 47.8501874520998,
-    "macd": -2.4964793832567693,
-    "macd_signal": 0.419197860364945,
-    "atr14": 20.110041094825956,
-    "adx14": 11.025843202698125,
-    "adx_pos": 19.77996071890989,
-    "adx_neg": 21.133781350607624,
-    "bb_high": 583.2679089275347,
-    "bb_low": 534.2520910724653,
-    "bb_mid": 558.76,
-    "vwap20": 561.215089596482,
+    "date": "2026-12-29",
+    "close": 545.0,
+    "prev_close": 549.45,
+    "change_pct": -0.8099008099008181,
+    "ema20": 553.3680717209921,
+    "ema50": 551.59609604601,
+    "ema200": 548.5630240208791,
+    "rsi14": 46.016132797166755,
+    "macd": -2.855601037747192,
+    "macd_signal": -0.23576191925748247,
+    "atr14": 19.452181016624102,
+    "adx14": 10.47463748173819,
+    "adx_pos": 18.98826994342457,
+    "adx_neg": 20.287904051649985,
+    "bb_high": 582.2940574916519,
+    "bb_low": 532.8259425083482,
+    "bb_mid": 557.5600000000001,
+    "vwap20": 560.2920430288867,
     "high_52w": 644.4,
     "low_52w": 436.55,
-    "volume": 1996531.0,
-    "avg_volume20": 1158412.3
+    "volume": 607408.0,
+    "avg_volume20": 1137296.45
   },
   "price_history": [
-    {
-      "date": "2026-07-07",
-      "close": 578.6,
-      "ema50": 525.29
-    },
     {
       "date": "2026-07-08",
       "close": 562.7,
@@ -626,6 +621,11 @@
       "date": "2026-12-28",
       "close": 549.45,
       "ema50": 551.87
+    },
+    {
+      "date": "2026-12-29",
+      "close": 545.0,
+      "ema50": 551.6
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 549.45 vs EMA20 554.25",
-      "ema20_above_ema50": "EMA20 554.25 vs EMA50 551.87",
-      "ema50_above_ema200": "EMA50 551.87 vs EMA200 548.60",
-      "rsi_above_50": "RSI(14) 47.85 vs 50",
-      "macd_bullish": "MACD -2.50 vs signal 0.42",
-      "adx_trending_up": "ADX(14) 11.03 vs 20, +DI 19.78 vs -DI 21.13",
-      "price_above_vwap20": "Close 549.45 vs 20d VWAP 561.22",
-      "price_above_bb_mid": "Close 549.45 vs BB mid 558.76"
+      "price_above_ema20": "Close 545.00 vs EMA20 553.37",
+      "ema20_above_ema50": "EMA20 553.37 vs EMA50 551.60",
+      "ema50_above_ema200": "EMA50 551.60 vs EMA200 548.56",
+      "rsi_above_50": "RSI(14) 46.02 vs 50",
+      "macd_bullish": "MACD -2.86 vs signal -0.24",
+      "adx_trending_up": "ADX(14) 10.47 vs 20, +DI 18.99 vs -DI 20.29",
+      "price_above_vwap20": "Close 545.00 vs 20d VWAP 560.29",
+      "price_above_bb_mid": "Close 545.00 vs BB mid 557.56"
     },
     "flags_on": [
       "ema20_above_ema50",
@@ -663,36 +663,37 @@
       "rule": "\u22642/8 flags",
       "reasons": [
         "2/8 bullish flags",
-        "patterns: volume surge, near buy zone"
+        "patterns: near buy zone"
       ]
     },
     "risk": {
       "conditions": {
         "atr_high": true,
         "rsi_extreme": false,
-        "below_ema200": false,
+        "below_ema200": true,
         "extended_above_ema20": false,
         "large_day_move": false,
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 20.11 = 3.7% of price",
-        "rsi_extreme": "RSI(14) 47.9",
-        "below_ema200": "Close 549.45 vs EMA200 548.60",
-        "extended_above_ema20": "Close 549.45 vs EMA20 554.25 (-0.9%)",
-        "large_day_move": "Day change +1.9%",
-        "near_52w_low": "Close 549.45 vs 52w low 436.55"
+        "atr_high": "ATR 19.45 = 3.6% of price",
+        "rsi_extreme": "RSI(14) 46.0",
+        "below_ema200": "Close 545.00 vs EMA200 548.56",
+        "extended_above_ema20": "Close 545.00 vs EMA20 553.37 (-1.5%)",
+        "large_day_move": "Day change -0.8%",
+        "near_52w_low": "Close 545.00 vs 52w low 436.55"
       },
       "conditions_on": [
-        "atr_high"
+        "atr_high",
+        "below_ema200"
       ],
-      "condition_count": 1,
+      "condition_count": 2,
       "condition_total": 6,
-      "level": "low"
+      "level": "elevated"
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": true,
+      "volume_surge": false,
       "silent_accumulation": false,
       "near_buy_zone": true
     },
@@ -706,5 +707,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-28T20:51:03.477623+00:00"
+  "updated_at": "2026-12-29T17:59:34.262943+00:00"
 }

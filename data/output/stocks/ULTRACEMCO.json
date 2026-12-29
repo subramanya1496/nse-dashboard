@@ -3,35 +3,30 @@
   "name": "UltraTech Cement",
   "sector": "Cement",
   "indicators": {
-    "date": "2026-12-28",
-    "close": 11823.0,
-    "prev_close": 11797.0,
-    "change_pct": 0.22039501568195305,
-    "ema20": 12052.743882224022,
-    "ema50": 11948.852460424312,
-    "ema200": 11722.691542361998,
-    "rsi14": 43.034830730201875,
-    "macd": -74.48325322660457,
-    "macd_signal": -9.389190147573519,
-    "atr14": 245.79828373027757,
-    "adx14": 20.473616286209598,
-    "adx_pos": 14.285916294417841,
-    "adx_neg": 20.706736022290485,
-    "bb_high": 12656.888935244822,
-    "bb_low": 11604.911064755177,
-    "bb_mid": 12130.9,
-    "vwap20": 12163.366134966309,
+    "date": "2026-12-29",
+    "close": 11715.0,
+    "prev_close": 11823.0,
+    "change_pct": -0.9134737376300432,
+    "ema20": 12020.577798202687,
+    "ema50": 11939.68177570179,
+    "ema200": 11722.615009602177,
+    "rsi14": 40.43032684499603,
+    "macd": -90.40584560260686,
+    "macd_signal": -25.59252123858019,
+    "atr14": 243.3841206066863,
+    "adx14": 20.765248438176496,
+    "adx_pos": 13.397076097863225,
+    "adx_neg": 22.118429237120818,
+    "bb_high": 12528.534182495632,
+    "bb_low": 11623.065817504366,
+    "bb_mid": 12075.8,
+    "vwap20": 12105.011829575571,
     "high_52w": 13110.0,
     "low_52w": 10325.0,
-    "volume": 128285.0,
-    "avg_volume20": 231822.3
+    "volume": 159739.0,
+    "avg_volume20": 223911.95
   },
   "price_history": [
-    {
-      "date": "2026-07-07",
-      "close": 11649.0,
-      "ema50": 11465.16
-    },
     {
       "date": "2026-07-08",
       "close": 11353.0,
@@ -626,6 +621,11 @@
       "date": "2026-12-28",
       "close": 11823.0,
       "ema50": 11948.85
+    },
+    {
+      "date": "2026-12-29",
+      "close": 11715.0,
+      "ema50": 11939.68
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 11,823.00 vs EMA20 12,052.74",
-      "ema20_above_ema50": "EMA20 12,052.74 vs EMA50 11,948.85",
-      "ema50_above_ema200": "EMA50 11,948.85 vs EMA200 11,722.69",
-      "rsi_above_50": "RSI(14) 43.03 vs 50",
-      "macd_bullish": "MACD -74.48 vs signal -9.39",
-      "adx_trending_up": "ADX(14) 20.47 vs 20, +DI 14.29 vs -DI 20.71",
-      "price_above_vwap20": "Close 11,823.00 vs 20d VWAP 12,163.37",
-      "price_above_bb_mid": "Close 11,823.00 vs BB mid 12,130.90"
+      "price_above_ema20": "Close 11,715.00 vs EMA20 12,020.58",
+      "ema20_above_ema50": "EMA20 12,020.58 vs EMA50 11,939.68",
+      "ema50_above_ema200": "EMA50 11,939.68 vs EMA200 11,722.62",
+      "rsi_above_50": "RSI(14) 40.43 vs 50",
+      "macd_bullish": "MACD -90.41 vs signal -25.59",
+      "adx_trending_up": "ADX(14) 20.77 vs 20, +DI 13.40 vs -DI 22.12",
+      "price_above_vwap20": "Close 11,715.00 vs 20d VWAP 12,105.01",
+      "price_above_bb_mid": "Close 11,715.00 vs BB mid 12,075.80"
     },
     "flags_on": [
       "ema20_above_ema50",
@@ -670,21 +670,23 @@
       "conditions": {
         "atr_high": false,
         "rsi_extreme": false,
-        "below_ema200": false,
+        "below_ema200": true,
         "extended_above_ema20": false,
         "large_day_move": false,
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 245.80 = 2.1% of price",
-        "rsi_extreme": "RSI(14) 43.0",
-        "below_ema200": "Close 11,823.00 vs EMA200 11,722.69",
-        "extended_above_ema20": "Close 11,823.00 vs EMA20 12,052.74 (-1.9%)",
-        "large_day_move": "Day change +0.2%",
-        "near_52w_low": "Close 11,823.00 vs 52w low 10,325.00"
+        "atr_high": "ATR 243.38 = 2.1% of price",
+        "rsi_extreme": "RSI(14) 40.4",
+        "below_ema200": "Close 11,715.00 vs EMA200 11,722.62",
+        "extended_above_ema20": "Close 11,715.00 vs EMA20 12,020.58 (-2.5%)",
+        "large_day_move": "Day change -0.9%",
+        "near_52w_low": "Close 11,715.00 vs 52w low 10,325.00"
       },
-      "conditions_on": [],
-      "condition_count": 0,
+      "conditions_on": [
+        "below_ema200"
+      ],
+      "condition_count": 1,
       "condition_total": 6,
       "level": "low"
     },
@@ -704,5 +706,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-28T20:52:05.659801+00:00"
+  "updated_at": "2026-12-29T18:00:35.707515+00:00"
 }
