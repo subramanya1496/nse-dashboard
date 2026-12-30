@@ -3,35 +3,30 @@
   "name": "Bharat Heavy Electricals",
   "sector": "Capital Goods",
   "indicators": {
-    "date": "2026-12-29",
-    "close": 454.0,
-    "prev_close": 453.4,
-    "change_pct": 0.13233348037053877,
-    "ema20": 443.60409538135275,
-    "ema50": 434.0610771828946,
-    "ema200": 392.92994112470444,
-    "rsi14": 60.8173303254046,
-    "macd": 6.982179794431545,
-    "macd_signal": 6.159348276191557,
-    "atr14": 11.867470665682555,
-    "adx14": 9.021345278427008,
-    "adx_pos": 21.01809421287951,
-    "adx_neg": 17.465633726805553,
-    "bb_high": 462.2498323427646,
-    "bb_low": 424.7851676572355,
-    "bb_mid": 443.51750000000004,
-    "vwap20": 443.0894513674582,
+    "date": "2026-12-30",
+    "close": 426.0,
+    "prev_close": 454.0,
+    "change_pct": -6.167400881057269,
+    "ema20": 441.92751486884293,
+    "ema50": 433.74495424903097,
+    "ema200": 393.2376854625891,
+    "rsi14": 41.891108380082066,
+    "macd": 4.712979599750099,
+    "macd_signal": 5.870074540939864,
+    "atr14": 13.176937046739711,
+    "adx14": 9.802453617275209,
+    "adx_pos": 17.577307356242287,
+    "adx_neg": 26.342278556354064,
+    "bb_high": 462.6625147241058,
+    "bb_low": 422.3374852758942,
+    "bb_mid": 442.5,
+    "vwap20": 442.31685486050196,
     "high_52w": 464.0,
     "low_52w": 239.17,
-    "volume": 7912524.0,
-    "avg_volume20": 7774171.25
+    "volume": 19789968.0,
+    "avg_volume20": 8229210.4
   },
   "price_history": [
-    {
-      "date": "2026-07-08",
-      "close": 377.8,
-      "ema50": 380.3
-    },
     {
       "date": "2026-07-09",
       "close": 381.6,
@@ -110,7 +105,7 @@
     {
       "date": "2026-07-30",
       "close": 403.0,
-      "ema50": 394.77
+      "ema50": 394.76
     },
     {
       "date": "2026-07-31",
@@ -140,7 +135,7 @@
     {
       "date": "2026-08-07",
       "close": 405.2,
-      "ema50": 397.86
+      "ema50": 397.85
     },
     {
       "date": "2026-08-10",
@@ -626,48 +621,49 @@
       "date": "2026-12-29",
       "close": 454.0,
       "ema50": 434.06
+    },
+    {
+      "date": "2026-12-30",
+      "close": 426.0,
+      "ema50": 433.74
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
-      "rsi_above_50": true,
-      "macd_bullish": true,
+      "rsi_above_50": false,
+      "macd_bullish": false,
       "adx_trending_up": false,
-      "price_above_vwap20": true,
-      "price_above_bb_mid": true
+      "price_above_vwap20": false,
+      "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 454.00 vs EMA20 443.60",
-      "ema20_above_ema50": "EMA20 443.60 vs EMA50 434.06",
-      "ema50_above_ema200": "EMA50 434.06 vs EMA200 392.93",
-      "rsi_above_50": "RSI(14) 60.82 vs 50",
-      "macd_bullish": "MACD 6.98 vs signal 6.16",
-      "adx_trending_up": "ADX(14) 9.02 vs 20, +DI 21.02 vs -DI 17.47",
-      "price_above_vwap20": "Close 454.00 vs 20d VWAP 443.09",
-      "price_above_bb_mid": "Close 454.00 vs BB mid 443.52"
+      "price_above_ema20": "Close 426.00 vs EMA20 441.93",
+      "ema20_above_ema50": "EMA20 441.93 vs EMA50 433.74",
+      "ema50_above_ema200": "EMA50 433.74 vs EMA200 393.24",
+      "rsi_above_50": "RSI(14) 41.89 vs 50",
+      "macd_bullish": "MACD 4.71 vs signal 5.87",
+      "adx_trending_up": "ADX(14) 9.80 vs 20, +DI 17.58 vs -DI 26.34",
+      "price_above_vwap20": "Close 426.00 vs 20d VWAP 442.32",
+      "price_above_bb_mid": "Close 426.00 vs BB mid 442.50"
     },
     "flags_on": [
-      "price_above_ema20",
       "ema20_above_ema50",
-      "ema50_above_ema200",
-      "rsi_above_50",
-      "macd_bullish",
-      "price_above_vwap20",
-      "price_above_bb_mid"
+      "ema50_above_ema200"
     ],
-    "flag_count": 7,
+    "flag_count": 2,
     "flag_total": 8
   },
   "decision": {
     "attention": {
-      "tier": 3,
-      "label": "Potential setup",
-      "rule": "\u22655/8 flags, or \u22654/8 flags with a named pattern",
+      "tier": 1,
+      "label": "Quiet today",
+      "rule": "\u22642/8 flags",
       "reasons": [
-        "7/8 bullish flags"
+        "2/8 bullish flags",
+        "patterns: volume surge, near buy zone"
       ]
     },
     "risk": {
@@ -676,33 +672,34 @@
         "rsi_extreme": false,
         "below_ema200": false,
         "extended_above_ema20": false,
-        "large_day_move": false,
+        "large_day_move": true,
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 11.87 = 2.6% of price",
-        "rsi_extreme": "RSI(14) 60.8",
-        "below_ema200": "Close 454.00 vs EMA200 392.93",
-        "extended_above_ema20": "Close 454.00 vs EMA20 443.60 (+2.3%)",
-        "large_day_move": "Day change +0.1%",
-        "near_52w_low": "Close 454.00 vs 52w low 239.17"
+        "atr_high": "ATR 13.18 = 3.1% of price",
+        "rsi_extreme": "RSI(14) 41.9",
+        "below_ema200": "Close 426.00 vs EMA200 393.24",
+        "extended_above_ema20": "Close 426.00 vs EMA20 441.93 (-3.6%)",
+        "large_day_move": "Day change -6.2%",
+        "near_52w_low": "Close 426.00 vs 52w low 239.17"
       },
       "conditions_on": [
-        "atr_high"
+        "atr_high",
+        "large_day_move"
       ],
-      "condition_count": 1,
+      "condition_count": 2,
       "condition_total": 6,
-      "level": "low"
+      "level": "elevated"
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": false,
+      "volume_surge": true,
       "silent_accumulation": false,
-      "near_buy_zone": false
+      "near_buy_zone": true
     },
     "trend": {
-      "daily": "bullish",
-      "weekly": "bullish",
+      "daily": "neutral",
+      "weekly": "neutral",
       "intraday": null
     }
   },
@@ -710,5 +707,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-29T17:56:47.356793+00:00"
+  "updated_at": "2026-12-30T17:39:52.345274+00:00"
 }
