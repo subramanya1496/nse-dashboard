@@ -3,40 +3,30 @@
   "name": "Multi Commodity Exchange of India",
   "sector": "Capital Markets",
   "indicators": {
-    "date": "2026-12-29",
-    "close": 3869.0,
-    "prev_close": 3827.8,
-    "change_pct": 1.0763362767124671,
-    "ema20": 3947.93457203912,
-    "ema50": 3755.3836868043277,
-    "ema200": 3162.8237898852412,
-    "rsi14": 47.823027540761146,
-    "macd": 53.0476934499884,
-    "macd_signal": 101.21250905932202,
-    "atr14": 125.92385753946623,
-    "adx14": 26.573764195421784,
-    "adx_pos": 18.602997893114427,
-    "adx_neg": 22.369140768513258,
-    "bb_high": 4209.174663582176,
-    "bb_low": 3847.6453364178233,
-    "bb_mid": 4028.41,
-    "vwap20": 4034.863872608615,
+    "date": "2026-12-31",
+    "close": 3908.5,
+    "prev_close": 3809.8,
+    "change_pct": 2.5906871751797946,
+    "ema20": 3932.2761462723865,
+    "ema50": 3763.438532271318,
+    "ema200": 3176.5869556483485,
+    "rsi14": 50.44561178986593,
+    "macd": 31.220327681411618,
+    "macd_signal": 76.88061171114103,
+    "atr14": 123.19965267591682,
+    "adx14": 24.001917451624855,
+    "adx_pos": 19.21275180083546,
+    "adx_neg": 20.860888875208275,
+    "bb_high": 4224.409476610871,
+    "bb_low": 3812.240523389128,
+    "bb_mid": 4018.325,
+    "vwap20": 4019.8007448728717,
     "high_52w": 4178.9,
-    "low_52w": 2062.8,
-    "volume": 1509134.0,
-    "avg_volume20": 1959290.0
+    "low_52w": 2068.5,
+    "volume": 1062003.0,
+    "avg_volume20": 1953991.15
   },
   "price_history": [
-    {
-      "date": "2026-07-08",
-      "close": 2742.0,
-      "ema50": 2863.03
-    },
-    {
-      "date": "2026-07-09",
-      "close": 2785.4,
-      "ema50": 2859.98
-    },
     {
       "date": "2026-07-10",
       "close": 2770.7,
@@ -45,7 +35,7 @@
     {
       "date": "2026-07-13",
       "close": 2782.1,
-      "ema50": 2853.57
+      "ema50": 2853.56
     },
     {
       "date": "2026-07-14",
@@ -626,6 +616,16 @@
       "date": "2026-12-29",
       "close": 3869.0,
       "ema50": 3755.38
+    },
+    {
+      "date": "2026-12-30",
+      "close": 3809.8,
+      "ema50": 3757.52
+    },
+    {
+      "date": "2026-12-31",
+      "close": 3908.5,
+      "ema50": 3763.44
     }
   ],
   "flags": {
@@ -633,36 +633,37 @@
       "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
-      "rsi_above_50": false,
+      "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": false,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 3,869.00 vs EMA20 3,947.93",
-      "ema20_above_ema50": "EMA20 3,947.93 vs EMA50 3,755.38",
-      "ema50_above_ema200": "EMA50 3,755.38 vs EMA200 3,162.82",
-      "rsi_above_50": "RSI(14) 47.82 vs 50",
-      "macd_bullish": "MACD 53.05 vs signal 101.21",
-      "adx_trending_up": "ADX(14) 26.57 vs 20, +DI 18.60 vs -DI 22.37",
-      "price_above_vwap20": "Close 3,869.00 vs 20d VWAP 4,034.86",
-      "price_above_bb_mid": "Close 3,869.00 vs BB mid 4,028.41"
+      "price_above_ema20": "Close 3,908.50 vs EMA20 3,932.28",
+      "ema20_above_ema50": "EMA20 3,932.28 vs EMA50 3,763.44",
+      "ema50_above_ema200": "EMA50 3,763.44 vs EMA200 3,176.59",
+      "rsi_above_50": "RSI(14) 50.45 vs 50",
+      "macd_bullish": "MACD 31.22 vs signal 76.88",
+      "adx_trending_up": "ADX(14) 24.00 vs 20, +DI 19.21 vs -DI 20.86",
+      "price_above_vwap20": "Close 3,908.50 vs 20d VWAP 4,019.80",
+      "price_above_bb_mid": "Close 3,908.50 vs BB mid 4,018.32"
     },
     "flags_on": [
       "ema20_above_ema50",
-      "ema50_above_ema200"
+      "ema50_above_ema200",
+      "rsi_above_50"
     ],
-    "flag_count": 2,
+    "flag_count": 3,
     "flag_total": 8
   },
   "decision": {
     "attention": {
-      "tier": 1,
-      "label": "Quiet today",
-      "rule": "\u22642/8 flags",
+      "tier": 2,
+      "label": "Monitor",
+      "rule": "3\u20134/8 flags",
       "reasons": [
-        "2/8 bullish flags",
+        "3/8 bullish flags",
         "patterns: near buy zone"
       ]
     },
@@ -676,12 +677,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 125.92 = 3.3% of price",
-        "rsi_extreme": "RSI(14) 47.8",
-        "below_ema200": "Close 3,869.00 vs EMA200 3,162.82",
-        "extended_above_ema20": "Close 3,869.00 vs EMA20 3,947.93 (-2.0%)",
-        "large_day_move": "Day change +1.1%",
-        "near_52w_low": "Close 3,869.00 vs 52w low 2,062.80"
+        "atr_high": "ATR 123.20 = 3.2% of price",
+        "rsi_extreme": "RSI(14) 50.4",
+        "below_ema200": "Close 3,908.50 vs EMA200 3,176.59",
+        "extended_above_ema20": "Close 3,908.50 vs EMA20 3,932.28 (-0.6%)",
+        "large_day_move": "Day change +2.6%",
+        "near_52w_low": "Close 3,908.50 vs 52w low 2,068.50"
       },
       "conditions_on": [
         "atr_high"
@@ -706,5 +707,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-29T17:58:49.758215+00:00"
+  "updated_at": "2026-12-31T17:54:17.735515+00:00"
 }

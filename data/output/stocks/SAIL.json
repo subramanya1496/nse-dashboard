@@ -3,35 +3,30 @@
   "name": "Steel Authority of India",
   "sector": "Metals",
   "indicators": {
-    "date": "2026-12-30",
-    "close": 140.5,
-    "prev_close": 150.6,
-    "change_pct": -6.706507304116863,
-    "ema20": 154.90337723025547,
-    "ema50": 161.5191367885203,
-    "ema200": 166.15917142055656,
-    "rsi14": 22.58654407708481,
-    "macd": -4.498081336176654,
-    "macd_signal": -3.59968723491647,
-    "atr14": 4.570095057138324,
-    "adx14": 36.26790227848252,
-    "adx_pos": 8.873121633872758,
-    "adx_neg": 34.47636220188253,
-    "bb_high": 165.94515271045086,
-    "bb_low": 145.58784728954916,
-    "bb_mid": 155.7665,
-    "vwap20": 154.55346304283978,
+    "date": "2026-12-31",
+    "close": 145.9,
+    "prev_close": 140.5,
+    "change_pct": 3.8434163701067656,
+    "ema20": 154.0459127321358,
+    "ema50": 160.90661579450122,
+    "ema200": 165.90265266933557,
+    "rsi14": 34.45588225873061,
+    "macd": -4.658923539828862,
+    "macd_signal": -3.811534495804684,
+    "atr14": 4.72223112450108,
+    "adx14": 37.896079867545225,
+    "adx_pos": 7.973880918570468,
+    "adx_neg": 30.98237779511376,
+    "bb_high": 165.6406507164684,
+    "bb_low": 144.31734928353157,
+    "bb_mid": 154.97899999999998,
+    "vwap20": 154.13191306151714,
     "high_52w": 209.7,
-    "low_52w": 129.91,
-    "volume": 51631221.0,
-    "avg_volume20": 24854062.4
+    "low_52w": 130.6,
+    "volume": 17989867.0,
+    "avg_volume20": 25466748.75
   },
   "price_history": [
-    {
-      "date": "2026-07-09",
-      "close": 165.9,
-      "ema50": 177.61
-    },
     {
       "date": "2026-07-10",
       "close": 167.95,
@@ -626,6 +621,11 @@
       "date": "2026-12-30",
       "close": 140.5,
       "ema50": 161.52
+    },
+    {
+      "date": "2026-12-31",
+      "close": 145.9,
+      "ema50": 160.91
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 140.50 vs EMA20 154.90",
-      "ema20_above_ema50": "EMA20 154.90 vs EMA50 161.52",
-      "ema50_above_ema200": "EMA50 161.52 vs EMA200 166.16",
-      "rsi_above_50": "RSI(14) 22.59 vs 50",
-      "macd_bullish": "MACD -4.50 vs signal -3.60",
-      "adx_trending_up": "ADX(14) 36.27 vs 20, +DI 8.87 vs -DI 34.48",
-      "price_above_vwap20": "Close 140.50 vs 20d VWAP 154.55",
-      "price_above_bb_mid": "Close 140.50 vs BB mid 155.77"
+      "price_above_ema20": "Close 145.90 vs EMA20 154.05",
+      "ema20_above_ema50": "EMA20 154.05 vs EMA50 160.91",
+      "ema50_above_ema200": "EMA50 160.91 vs EMA200 165.90",
+      "rsi_above_50": "RSI(14) 34.46 vs 50",
+      "macd_bullish": "MACD -4.66 vs signal -3.81",
+      "adx_trending_up": "ADX(14) 37.90 vs 20, +DI 7.97 vs -DI 30.98",
+      "price_above_vwap20": "Close 145.90 vs 20d VWAP 154.13",
+      "price_above_bb_mid": "Close 145.90 vs BB mid 154.98"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -659,40 +659,37 @@
       "label": "Quiet today",
       "rule": "\u22642/8 flags",
       "reasons": [
-        "0/8 bullish flags",
-        "patterns: volume surge"
+        "0/8 bullish flags"
       ]
     },
     "risk": {
       "conditions": {
         "atr_high": true,
-        "rsi_extreme": true,
+        "rsi_extreme": false,
         "below_ema200": true,
         "extended_above_ema20": false,
-        "large_day_move": true,
+        "large_day_move": false,
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 4.57 = 3.3% of price",
-        "rsi_extreme": "RSI(14) 22.6",
-        "below_ema200": "Close 140.50 vs EMA200 166.16",
-        "extended_above_ema20": "Close 140.50 vs EMA20 154.90 (-9.3%)",
-        "large_day_move": "Day change -6.7%",
-        "near_52w_low": "Close 140.50 vs 52w low 129.91"
+        "atr_high": "ATR 4.72 = 3.2% of price",
+        "rsi_extreme": "RSI(14) 34.5",
+        "below_ema200": "Close 145.90 vs EMA200 165.90",
+        "extended_above_ema20": "Close 145.90 vs EMA20 154.05 (-5.3%)",
+        "large_day_move": "Day change +3.8%",
+        "near_52w_low": "Close 145.90 vs 52w low 130.60"
       },
       "conditions_on": [
         "atr_high",
-        "rsi_extreme",
-        "below_ema200",
-        "large_day_move"
+        "below_ema200"
       ],
-      "condition_count": 4,
+      "condition_count": 2,
       "condition_total": 6,
-      "level": "high"
+      "level": "elevated"
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": true,
+      "volume_surge": false,
       "silent_accumulation": false,
       "near_buy_zone": false
     },
@@ -706,5 +703,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-30T17:42:52.337354+00:00"
+  "updated_at": "2026-12-31T17:55:13.639911+00:00"
 }

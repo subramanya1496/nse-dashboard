@@ -3,35 +3,30 @@
   "name": "KEC International",
   "sector": "Infrastructure",
   "indicators": {
-    "date": "2026-12-30",
-    "close": 295.05,
-    "prev_close": 303.45,
-    "change_pct": -2.7681660899653906,
-    "ema20": 303.976348260036,
-    "ema50": 320.3987869935661,
-    "ema200": 439.80244234367075,
-    "rsi14": 42.71410615192675,
-    "macd": -2.3686700399422875,
-    "macd_signal": -4.121445399047111,
-    "atr14": 11.744634667279167,
-    "adx14": 19.29422797682934,
-    "adx_pos": 22.590990185767744,
-    "adx_neg": 23.539350312096563,
-    "bb_high": 319.74432190646877,
-    "bb_low": 279.59567809353126,
-    "bb_mid": 299.67,
-    "vwap20": 307.5121951290264,
+    "date": "2026-12-31",
+    "close": 302.55,
+    "prev_close": 295.05,
+    "change_pct": 2.541942043721403,
+    "ema20": 303.840505568604,
+    "ema50": 319.6988333068765,
+    "ema200": 438.42490696978234,
+    "rsi14": 47.808298435755304,
+    "macd": -2.2664316046734143,
+    "macd_signal": -3.7504426401520474,
+    "atr14": 11.816446476840104,
+    "adx14": 18.156021393600604,
+    "adx_pos": 20.84986289147205,
+    "adx_neg": 22.29939138308205,
+    "bb_high": 319.9626734563273,
+    "bb_low": 280.5073265436727,
+    "bb_mid": 300.235,
+    "vwap20": 307.7015169629694,
     "high_52w": 759.0,
     "low_52w": 281.15,
-    "volume": 970828.0,
-    "avg_volume20": 3269207.45
+    "volume": 743741.0,
+    "avg_volume20": 3246094.4
   },
   "price_history": [
-    {
-      "date": "2026-07-09",
-      "close": 495.25,
-      "ema50": 524.26
-    },
     {
       "date": "2026-07-10",
       "close": 504.85,
@@ -626,6 +621,11 @@
       "date": "2026-12-30",
       "close": 295.05,
       "ema50": 320.4
+    },
+    {
+      "date": "2026-12-31",
+      "close": 302.55,
+      "ema50": 319.7
     }
   ],
   "flags": {
@@ -637,22 +637,23 @@
       "macd_bullish": true,
       "adx_trending_up": false,
       "price_above_vwap20": false,
-      "price_above_bb_mid": false
+      "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 295.05 vs EMA20 303.98",
-      "ema20_above_ema50": "EMA20 303.98 vs EMA50 320.40",
-      "ema50_above_ema200": "EMA50 320.40 vs EMA200 439.80",
-      "rsi_above_50": "RSI(14) 42.71 vs 50",
-      "macd_bullish": "MACD -2.37 vs signal -4.12",
-      "adx_trending_up": "ADX(14) 19.29 vs 20, +DI 22.59 vs -DI 23.54",
-      "price_above_vwap20": "Close 295.05 vs 20d VWAP 307.51",
-      "price_above_bb_mid": "Close 295.05 vs BB mid 299.67"
+      "price_above_ema20": "Close 302.55 vs EMA20 303.84",
+      "ema20_above_ema50": "EMA20 303.84 vs EMA50 319.70",
+      "ema50_above_ema200": "EMA50 319.70 vs EMA200 438.42",
+      "rsi_above_50": "RSI(14) 47.81 vs 50",
+      "macd_bullish": "MACD -2.27 vs signal -3.75",
+      "adx_trending_up": "ADX(14) 18.16 vs 20, +DI 20.85 vs -DI 22.30",
+      "price_above_vwap20": "Close 302.55 vs 20d VWAP 307.70",
+      "price_above_bb_mid": "Close 302.55 vs BB mid 300.24"
     },
     "flags_on": [
-      "macd_bullish"
+      "macd_bullish",
+      "price_above_bb_mid"
     ],
-    "flag_count": 1,
+    "flag_count": 2,
     "flag_total": 8
   },
   "decision": {
@@ -661,7 +662,7 @@
       "label": "Quiet today",
       "rule": "\u22642/8 flags",
       "reasons": [
-        "1/8 bullish flags"
+        "2/8 bullish flags"
       ]
     },
     "risk": {
@@ -671,22 +672,21 @@
         "below_ema200": true,
         "extended_above_ema20": false,
         "large_day_move": false,
-        "near_52w_low": true
+        "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 11.74 = 4.0% of price",
-        "rsi_extreme": "RSI(14) 42.7",
-        "below_ema200": "Close 295.05 vs EMA200 439.80",
-        "extended_above_ema20": "Close 295.05 vs EMA20 303.98 (-2.9%)",
-        "large_day_move": "Day change -2.8%",
-        "near_52w_low": "Close 295.05 vs 52w low 281.15"
+        "atr_high": "ATR 11.82 = 3.9% of price",
+        "rsi_extreme": "RSI(14) 47.8",
+        "below_ema200": "Close 302.55 vs EMA200 438.42",
+        "extended_above_ema20": "Close 302.55 vs EMA20 303.84 (-0.4%)",
+        "large_day_move": "Day change +2.5%",
+        "near_52w_low": "Close 302.55 vs 52w low 281.15"
       },
       "conditions_on": [
         "atr_high",
-        "below_ema200",
-        "near_52w_low"
+        "below_ema200"
       ],
-      "condition_count": 3,
+      "condition_count": 2,
       "condition_total": 6,
       "level": "elevated"
     },
@@ -706,5 +706,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-30T17:41:42.630469+00:00"
+  "updated_at": "2026-12-31T17:54:06.525717+00:00"
 }

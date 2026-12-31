@@ -3,35 +3,30 @@
   "name": "Chambal Fertilisers and Chemicals",
   "sector": "Agri & Fertilizers",
   "indicators": {
-    "date": "2026-12-30",
-    "close": 315.8,
-    "prev_close": 333.25,
-    "change_pct": -5.236309077269314,
-    "ema20": 342.92325730909533,
-    "ema50": 361.34578282217336,
-    "ema200": 410.23951597945666,
-    "rsi14": 21.77121999830878,
-    "macd": -10.833180856321121,
-    "macd_signal": -9.61888265820882,
-    "atr14": 8.45562766428564,
-    "adx14": 30.369612087281833,
-    "adx_pos": 10.231385051524171,
-    "adx_neg": 35.93105632083527,
-    "bb_high": 364.2009634282618,
-    "bb_low": 322.7140365717383,
-    "bb_mid": 343.45750000000004,
-    "vwap20": 344.0777610890621,
+    "date": "2026-12-31",
+    "close": 318.7,
+    "prev_close": 315.8,
+    "change_pct": 0.9183027232425512,
+    "ema20": 340.6162804225148,
+    "ema50": 359.67339767540494,
+    "ema200": 409.31446770823214,
+    "rsi14": 25.575771844120325,
+    "macd": -11.437078069829397,
+    "macd_signal": -9.982521740508597,
+    "atr14": 8.308797116812926,
+    "adx14": 32.1769435917812,
+    "adx_pos": 9.668463063524374,
+    "adx_neg": 33.95416056684202,
+    "bb_high": 364.1906725345437,
+    "bb_low": 319.03432746545633,
+    "bb_mid": 341.6125,
+    "vwap20": 342.0870751725933,
     "high_52w": 497.8,
     "low_52w": 314.2,
-    "volume": 880364.0,
-    "avg_volume20": 549256.7
+    "volume": 614880.0,
+    "avg_volume20": 557213.05
   },
   "price_history": [
-    {
-      "date": "2026-07-09",
-      "close": 453.85,
-      "ema50": 464.1
-    },
     {
       "date": "2026-07-10",
       "close": 453.75,
@@ -626,6 +621,11 @@
       "date": "2026-12-30",
       "close": 315.8,
       "ema50": 361.35
+    },
+    {
+      "date": "2026-12-31",
+      "close": 318.7,
+      "ema50": 359.67
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 315.80 vs EMA20 342.92",
-      "ema20_above_ema50": "EMA20 342.92 vs EMA50 361.35",
-      "ema50_above_ema200": "EMA50 361.35 vs EMA200 410.24",
-      "rsi_above_50": "RSI(14) 21.77 vs 50",
-      "macd_bullish": "MACD -10.83 vs signal -9.62",
-      "adx_trending_up": "ADX(14) 30.37 vs 20, +DI 10.23 vs -DI 35.93",
-      "price_above_vwap20": "Close 315.80 vs 20d VWAP 344.08",
-      "price_above_bb_mid": "Close 315.80 vs BB mid 343.46"
+      "price_above_ema20": "Close 318.70 vs EMA20 340.62",
+      "ema20_above_ema50": "EMA20 340.62 vs EMA50 359.67",
+      "ema50_above_ema200": "EMA50 359.67 vs EMA200 409.31",
+      "rsi_above_50": "RSI(14) 25.58 vs 50",
+      "macd_bullish": "MACD -11.44 vs signal -9.98",
+      "adx_trending_up": "ADX(14) 32.18 vs 20, +DI 9.67 vs -DI 33.95",
+      "price_above_vwap20": "Close 318.70 vs 20d VWAP 342.09",
+      "price_above_bb_mid": "Close 318.70 vs BB mid 341.61"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -659,41 +659,38 @@
       "label": "Quiet today",
       "rule": "\u22642/8 flags",
       "reasons": [
-        "0/8 bullish flags",
-        "patterns: volume surge"
+        "0/8 bullish flags"
       ]
     },
     "risk": {
       "conditions": {
         "atr_high": true,
-        "rsi_extreme": true,
+        "rsi_extreme": false,
         "below_ema200": true,
         "extended_above_ema20": false,
-        "large_day_move": true,
+        "large_day_move": false,
         "near_52w_low": true
       },
       "conditions_detail": {
-        "atr_high": "ATR 8.46 = 2.7% of price",
-        "rsi_extreme": "RSI(14) 21.8",
-        "below_ema200": "Close 315.80 vs EMA200 410.24",
-        "extended_above_ema20": "Close 315.80 vs EMA20 342.92 (-7.9%)",
-        "large_day_move": "Day change -5.2%",
-        "near_52w_low": "Close 315.80 vs 52w low 314.20"
+        "atr_high": "ATR 8.31 = 2.6% of price",
+        "rsi_extreme": "RSI(14) 25.6",
+        "below_ema200": "Close 318.70 vs EMA200 409.31",
+        "extended_above_ema20": "Close 318.70 vs EMA20 340.62 (-6.4%)",
+        "large_day_move": "Day change +0.9%",
+        "near_52w_low": "Close 318.70 vs 52w low 314.20"
       },
       "conditions_on": [
         "atr_high",
-        "rsi_extreme",
         "below_ema200",
-        "large_day_move",
         "near_52w_low"
       ],
-      "condition_count": 5,
+      "condition_count": 3,
       "condition_total": 6,
-      "level": "high"
+      "level": "elevated"
     },
     "patterns": {
       "breakout": false,
-      "volume_surge": true,
+      "volume_surge": false,
       "silent_accumulation": false,
       "near_buy_zone": false
     },
@@ -707,5 +704,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-30T17:40:10.008166+00:00"
+  "updated_at": "2026-12-31T17:52:34.896614+00:00"
 }
