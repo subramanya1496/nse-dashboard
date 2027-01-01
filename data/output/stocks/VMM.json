@@ -3,35 +3,30 @@
   "name": "Vishal Mega Mart",
   "sector": "Retail",
   "indicators": {
-    "date": "2026-12-31",
-    "close": 84.9,
-    "prev_close": 84.1,
-    "change_pct": 0.951248513674211,
-    "ema20": 85.64016021991769,
-    "ema50": 89.70646250869964,
-    "ema200": 104.95702934181686,
-    "rsi14": 46.49923072530921,
-    "macd": -1.8460735204526344,
-    "macd_signal": -2.32851719295817,
-    "atr14": 3.2135149110221044,
-    "adx14": 17.602535397623008,
-    "adx_pos": 17.939471342415874,
-    "adx_neg": 20.242501932432234,
-    "bb_high": 90.52807999521846,
-    "bb_low": 78.74292000478155,
-    "bb_mid": 84.63550000000001,
-    "vwap20": 83.49481114104377,
+    "date": "2027-01-01",
+    "close": 83.0,
+    "prev_close": 84.9,
+    "change_pct": -2.2379269729093116,
+    "ema20": 85.38871638944923,
+    "ema50": 89.4434539343919,
+    "ema200": 104.64383599655338,
+    "rsi14": 43.17367424816741,
+    "macd": -1.8402303489548615,
+    "macd_signal": -2.230859823995012,
+    "atr14": 3.1575495602639547,
+    "adx14": 16.98795426227741,
+    "adx_pos": 16.95333332368896,
+    "adx_neg": 20.306084698576115,
+    "bb_high": 89.43422740566972,
+    "bb_low": 79.05277259433028,
+    "bb_mid": 84.2435,
+    "vwap20": 83.35532797427663,
     "high_52w": 137.82,
     "low_52w": 76.1,
-    "volume": 5238645.0,
-    "avg_volume20": 21189726.25
+    "volume": 11140595.0,
+    "avg_volume20": 21389697.05
   },
   "price_history": [
-    {
-      "date": "2026-07-10",
-      "close": 118.79,
-      "ema50": 118.78
-    },
     {
       "date": "2026-07-13",
       "close": 116.21,
@@ -60,7 +55,7 @@
     {
       "date": "2026-07-20",
       "close": 111.21,
-      "ema50": 117.54
+      "ema50": 117.53
     },
     {
       "date": "2026-07-21",
@@ -80,7 +75,7 @@
     {
       "date": "2026-07-24",
       "close": 108.04,
-      "ema50": 116.54
+      "ema50": 116.53
     },
     {
       "date": "2026-07-27",
@@ -100,7 +95,7 @@
     {
       "date": "2026-07-30",
       "close": 107.89,
-      "ema50": 115.42
+      "ema50": 115.41
     },
     {
       "date": "2026-07-31",
@@ -120,7 +115,7 @@
     {
       "date": "2026-08-05",
       "close": 111.0,
-      "ema50": 114.65
+      "ema50": 114.64
     },
     {
       "date": "2026-08-06",
@@ -626,6 +621,11 @@
       "date": "2026-12-31",
       "close": 84.9,
       "ema50": 89.71
+    },
+    {
+      "date": "2027-01-01",
+      "close": 83.0,
+      "ema50": 89.44
     }
   ],
   "flags": {
@@ -636,34 +636,32 @@
       "rsi_above_50": false,
       "macd_bullish": true,
       "adx_trending_up": false,
-      "price_above_vwap20": true,
-      "price_above_bb_mid": true
+      "price_above_vwap20": false,
+      "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 84.90 vs EMA20 85.64",
-      "ema20_above_ema50": "EMA20 85.64 vs EMA50 89.71",
-      "ema50_above_ema200": "EMA50 89.71 vs EMA200 104.96",
-      "rsi_above_50": "RSI(14) 46.50 vs 50",
-      "macd_bullish": "MACD -1.85 vs signal -2.33",
-      "adx_trending_up": "ADX(14) 17.60 vs 20, +DI 17.94 vs -DI 20.24",
-      "price_above_vwap20": "Close 84.90 vs 20d VWAP 83.49",
-      "price_above_bb_mid": "Close 84.90 vs BB mid 84.64"
+      "price_above_ema20": "Close 83.00 vs EMA20 85.39",
+      "ema20_above_ema50": "EMA20 85.39 vs EMA50 89.44",
+      "ema50_above_ema200": "EMA50 89.44 vs EMA200 104.64",
+      "rsi_above_50": "RSI(14) 43.17 vs 50",
+      "macd_bullish": "MACD -1.84 vs signal -2.23",
+      "adx_trending_up": "ADX(14) 16.99 vs 20, +DI 16.95 vs -DI 20.31",
+      "price_above_vwap20": "Close 83.00 vs 20d VWAP 83.36",
+      "price_above_bb_mid": "Close 83.00 vs BB mid 84.24"
     },
     "flags_on": [
-      "macd_bullish",
-      "price_above_vwap20",
-      "price_above_bb_mid"
+      "macd_bullish"
     ],
-    "flag_count": 3,
+    "flag_count": 1,
     "flag_total": 8
   },
   "decision": {
     "attention": {
-      "tier": 2,
-      "label": "Monitor",
-      "rule": "3\u20134/8 flags",
+      "tier": 1,
+      "label": "Quiet today",
+      "rule": "\u22642/8 flags",
       "reasons": [
-        "3/8 bullish flags"
+        "1/8 bullish flags"
       ]
     },
     "risk": {
@@ -676,12 +674,12 @@
         "near_52w_low": false
       },
       "conditions_detail": {
-        "atr_high": "ATR 3.21 = 3.8% of price",
-        "rsi_extreme": "RSI(14) 46.5",
-        "below_ema200": "Close 84.90 vs EMA200 104.96",
-        "extended_above_ema20": "Close 84.90 vs EMA20 85.64 (-0.9%)",
-        "large_day_move": "Day change +1.0%",
-        "near_52w_low": "Close 84.90 vs 52w low 76.10"
+        "atr_high": "ATR 3.16 = 3.8% of price",
+        "rsi_extreme": "RSI(14) 43.2",
+        "below_ema200": "Close 83.00 vs EMA200 104.64",
+        "extended_above_ema20": "Close 83.00 vs EMA20 85.39 (-2.8%)",
+        "large_day_move": "Day change -2.2%",
+        "near_52w_low": "Close 83.00 vs 52w low 76.10"
       },
       "conditions_on": [
         "atr_high",
@@ -707,5 +705,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-31T17:56:08.889436+00:00"
+  "updated_at": "2027-01-01T18:13:33.415613+00:00"
 }
